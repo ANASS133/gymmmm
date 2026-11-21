@@ -1,0 +1,13 @@
+{
+  "version": "3.1.0",
+  "changes": {
+    "gym_push": "All 80 levels: 3 sets triceps_pushdown + 2 sets overhead_triceps_extension.",
+    "gym_pull": "All 80 levels: 3 sets original curl plus 2 sets complementary curl."
+  },
+  "unchanged_tracks": [
+    "home_pushups",
+    "home_pullups",
+    "gym_legs"
+  ],
+  "migration_warning": "Do not retroactively replace completed level definitions or overwrite active session targets."
+}

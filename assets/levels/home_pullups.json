@@ -1,0 +1,3762 @@
+{
+  "schema_version": 1,
+  "program_version": "1.0.0",
+  "track_id": "home_pullups",
+  "title": "Home Pullups",
+  "environment": "home",
+  "suggested_schedule": [
+    "tuesday",
+    "friday_optional_light"
+  ],
+  "level_count": 80,
+  "sections": [
+    {
+      "id": "home_pullups_S01",
+      "title": "Grip & Scapular Control",
+      "start_level": 1,
+      "end_level": 10
+    },
+    {
+      "id": "home_pullups_S02",
+      "title": "Assisted Pull-up Base",
+      "start_level": 11,
+      "end_level": 20
+    },
+    {
+      "id": "home_pullups_S03",
+      "title": "Assisted Strength",
+      "start_level": 21,
+      "end_level": 30
+    },
+    {
+      "id": "home_pullups_S04",
+      "title": "First Strict Reps",
+      "start_level": 31,
+      "end_level": 40
+    },
+    {
+      "id": "home_pullups_S05",
+      "title": "Strict Pull-up Volume",
+      "start_level": 41,
+      "end_level": 50
+    },
+    {
+      "id": "home_pullups_S06",
+      "title": "Grip Variations",
+      "start_level": 51,
+      "end_level": 60
+    },
+    {
+      "id": "home_pullups_S07",
+      "title": "Chest-to-bar Preparation",
+      "start_level": 61,
+      "end_level": 70
+    },
+    {
+      "id": "home_pullups_S08",
+      "title": "Advanced Pulling",
+      "start_level": 71,
+      "end_level": 80
+    }
+  ],
+  "unlock_rule": {
+    "first_level_open": true,
+    "sequential": true,
+    "all_exercises_required": true,
+    "every_set_required": true,
+    "same_completed_attempt": true,
+    "failed_attempt_retry_full_level": true,
+    "no_cross_attempt_combining": true,
+    "workout_logging_unrestricted_outside_challenges": true
+  },
+  "levels": [
+    {
+      "id": "home_pullups_L001",
+      "number": 1,
+      "section_id": "home_pullups_S01",
+      "name": "Level 01 — Grip & Scapular Control",
+      "focus": "Grip & Scapular Control",
+      "exercises": [
+        {
+          "exercise_id": "dead_hang",
+          "name": "Dead Hang",
+          "sets": 2,
+          "target": {
+            "hold_seconds_per_set": 12
+          },
+          "technique_note": "Enter achieved seconds manually; use secure bar"
+        },
+        {
+          "exercise_id": "scapular_pullup",
+          "name": "Scapular Pull-ups",
+          "sets": 2,
+          "target": {
+            "reps_per_set": 3
+          }
+        },
+        {
+          "exercise_id": "foot_assisted_pullup",
+          "name": "Foot-assisted Pull-ups",
+          "sets": 2,
+          "target": {
+            "reps_per_set": 4,
+            "assistance": {
+              "mode": "variation",
+              "variation": "foot_assisted"
+            }
+          },
+          "technique_note": "Use stable stool and controlled leg assistance"
+        },
+        {
+          "exercise_id": "hollow_hold",
+          "name": "Hollow Body Hold",
+          "sets": 2,
+          "target": {
+            "hold_seconds_per_set": 15
+          }
+        }
+      ],
+      "notes": "Progression assumes a safely installed pull-up bar and suitable assistance equipment. Some levels may take many weeks."
+    },
+    {
+      "id": "home_pullups_L002",
+      "number": 2,
+      "section_id": "home_pullups_S01",
+      "name": "Level 02 — Grip & Scapular Control",
+      "focus": "Grip & Scapular Control",
+      "exercises": [
+        {
+          "exercise_id": "dead_hang",
+          "name": "Dead Hang",
+          "sets": 2,
+          "target": {
+            "hold_seconds_per_set": 14
+          },
+          "technique_note": "Enter achieved seconds manually; use secure bar"
+        },
+        {
+          "exercise_id": "scapular_pullup",
+          "name": "Scapular Pull-ups",
+          "sets": 2,
+          "target": {
+            "reps_per_set": 3
+          }
+        },
+        {
+          "exercise_id": "foot_assisted_pullup",
+          "name": "Foot-assisted Pull-ups",
+          "sets": 2,
+          "target": {
+            "reps_per_set": 4,
+            "assistance": {
+              "mode": "variation",
+              "variation": "foot_assisted"
+            }
+          },
+          "technique_note": "Use stable stool and controlled leg assistance"
+        },
+        {
+          "exercise_id": "hollow_hold",
+          "name": "Hollow Body Hold",
+          "sets": 2,
+          "target": {
+            "hold_seconds_per_set": 16
+          }
+        }
+      ],
+      "notes": "Progression assumes a safely installed pull-up bar and suitable assistance equipment. Some levels may take many weeks."
+    },
+    {
+      "id": "home_pullups_L003",
+      "number": 3,
+      "section_id": "home_pullups_S01",
+      "name": "Level 03 — Grip & Scapular Control",
+      "focus": "Grip & Scapular Control",
+      "exercises": [
+        {
+          "exercise_id": "dead_hang",
+          "name": "Dead Hang",
+          "sets": 2,
+          "target": {
+            "hold_seconds_per_set": 16
+          },
+          "technique_note": "Enter achieved seconds manually; use secure bar"
+        },
+        {
+          "exercise_id": "scapular_pullup",
+          "name": "Scapular Pull-ups",
+          "sets": 2,
+          "target": {
+            "reps_per_set": 4
+          }
+        },
+        {
+          "exercise_id": "foot_assisted_pullup",
+          "name": "Foot-assisted Pull-ups",
+          "sets": 2,
+          "target": {
+            "reps_per_set": 5,
+            "assistance": {
+              "mode": "variation",
+              "variation": "foot_assisted"
+            }
+          },
+          "technique_note": "Use stable stool and controlled leg assistance"
+        },
+        {
+          "exercise_id": "hollow_hold",
+          "name": "Hollow Body Hold",
+          "sets": 2,
+          "target": {
+            "hold_seconds_per_set": 17
+          }
+        }
+      ],
+      "notes": "Progression assumes a safely installed pull-up bar and suitable assistance equipment. Some levels may take many weeks."
+    },
+    {
+      "id": "home_pullups_L004",
+      "number": 4,
+      "section_id": "home_pullups_S01",
+      "name": "Level 04 — Grip & Scapular Control",
+      "focus": "Grip & Scapular Control",
+      "exercises": [
+        {
+          "exercise_id": "dead_hang",
+          "name": "Dead Hang",
+          "sets": 2,
+          "target": {
+            "hold_seconds_per_set": 18
+          },
+          "technique_note": "Enter achieved seconds manually; use secure bar"
+        },
+        {
+          "exercise_id": "scapular_pullup",
+          "name": "Scapular Pull-ups",
+          "sets": 2,
+          "target": {
+            "reps_per_set": 4
+          }
+        },
+        {
+          "exercise_id": "foot_assisted_pullup",
+          "name": "Foot-assisted Pull-ups",
+          "sets": 2,
+          "target": {
+            "reps_per_set": 5,
+            "assistance": {
+              "mode": "variation",
+              "variation": "foot_assisted"
+            }
+          },
+          "technique_note": "Use stable stool and controlled leg assistance"
+        },
+        {
+          "exercise_id": "hollow_hold",
+          "name": "Hollow Body Hold",
+          "sets": 2,
+          "target": {
+            "hold_seconds_per_set": 18
+          }
+        }
+      ],
+      "notes": "Progression assumes a safely installed pull-up bar and suitable assistance equipment. Some levels may take many weeks."
+    },
+    {
+      "id": "home_pullups_L005",
+      "number": 5,
+      "section_id": "home_pullups_S01",
+      "name": "Level 05 — Grip & Scapular Control",
+      "focus": "Grip & Scapular Control",
+      "exercises": [
+        {
+          "exercise_id": "dead_hang",
+          "name": "Dead Hang",
+          "sets": 2,
+          "target": {
+            "hold_seconds_per_set": 20
+          },
+          "technique_note": "Enter achieved seconds manually; use secure bar"
+        },
+        {
+          "exercise_id": "scapular_pullup",
+          "name": "Scapular Pull-ups",
+          "sets": 2,
+          "target": {
+            "reps_per_set": 5
+          }
+        },
+        {
+          "exercise_id": "foot_assisted_pullup",
+          "name": "Foot-assisted Pull-ups",
+          "sets": 2,
+          "target": {
+            "reps_per_set": 6,
+            "assistance": {
+              "mode": "variation",
+              "variation": "foot_assisted"
+            }
+          },
+          "technique_note": "Use stable stool and controlled leg assistance"
+        },
+        {
+          "exercise_id": "hollow_hold",
+          "name": "Hollow Body Hold",
+          "sets": 2,
+          "target": {
+            "hold_seconds_per_set": 19
+          }
+        }
+      ],
+      "notes": "Progression assumes a safely installed pull-up bar and suitable assistance equipment. Some levels may take many weeks."
+    },
+    {
+      "id": "home_pullups_L006",
+      "number": 6,
+      "section_id": "home_pullups_S01",
+      "name": "Level 06 — Grip & Scapular Control",
+      "focus": "Grip & Scapular Control",
+      "exercises": [
+        {
+          "exercise_id": "dead_hang",
+          "name": "Dead Hang",
+          "sets": 2,
+          "target": {
+            "hold_seconds_per_set": 22
+          },
+          "technique_note": "Enter achieved seconds manually; use secure bar"
+        },
+        {
+          "exercise_id": "scapular_pullup",
+          "name": "Scapular Pull-ups",
+          "sets": 2,
+          "target": {
+            "reps_per_set": 5
+          }
+        },
+        {
+          "exercise_id": "foot_assisted_pullup",
+          "name": "Foot-assisted Pull-ups",
+          "sets": 2,
+          "target": {
+            "reps_per_set": 6,
+            "assistance": {
+              "mode": "variation",
+              "variation": "foot_assisted"
+            }
+          },
+          "technique_note": "Use stable stool and controlled leg assistance"
+        },
+        {
+          "exercise_id": "hollow_hold",
+          "name": "Hollow Body Hold",
+          "sets": 2,
+          "target": {
+            "hold_seconds_per_set": 20
+          }
+        }
+      ],
+      "notes": "Progression assumes a safely installed pull-up bar and suitable assistance equipment. Some levels may take many weeks."
+    },
+    {
+      "id": "home_pullups_L007",
+      "number": 7,
+      "section_id": "home_pullups_S01",
+      "name": "Level 07 — Grip & Scapular Control",
+      "focus": "Grip & Scapular Control",
+      "exercises": [
+        {
+          "exercise_id": "dead_hang",
+          "name": "Dead Hang",
+          "sets": 2,
+          "target": {
+            "hold_seconds_per_set": 24
+          },
+          "technique_note": "Enter achieved seconds manually; use secure bar"
+        },
+        {
+          "exercise_id": "scapular_pullup",
+          "name": "Scapular Pull-ups",
+          "sets": 2,
+          "target": {
+            "reps_per_set": 6
+          }
+        },
+        {
+          "exercise_id": "foot_assisted_pullup",
+          "name": "Foot-assisted Pull-ups",
+          "sets": 2,
+          "target": {
+            "reps_per_set": 7,
+            "assistance": {
+              "mode": "variation",
+              "variation": "foot_assisted"
+            }
+          },
+          "technique_note": "Use stable stool and controlled leg assistance"
+        },
+        {
+          "exercise_id": "hollow_hold",
+          "name": "Hollow Body Hold",
+          "sets": 2,
+          "target": {
+            "hold_seconds_per_set": 21
+          }
+        }
+      ],
+      "notes": "Progression assumes a safely installed pull-up bar and suitable assistance equipment. Some levels may take many weeks."
+    },
+    {
+      "id": "home_pullups_L008",
+      "number": 8,
+      "section_id": "home_pullups_S01",
+      "name": "Level 08 — Grip & Scapular Control",
+      "focus": "Grip & Scapular Control",
+      "exercises": [
+        {
+          "exercise_id": "dead_hang",
+          "name": "Dead Hang",
+          "sets": 2,
+          "target": {
+            "hold_seconds_per_set": 26
+          },
+          "technique_note": "Enter achieved seconds manually; use secure bar"
+        },
+        {
+          "exercise_id": "scapular_pullup",
+          "name": "Scapular Pull-ups",
+          "sets": 2,
+          "target": {
+            "reps_per_set": 6
+          }
+        },
+        {
+          "exercise_id": "foot_assisted_pullup",
+          "name": "Foot-assisted Pull-ups",
+          "sets": 2,
+          "target": {
+            "reps_per_set": 7,
+            "assistance": {
+              "mode": "variation",
+              "variation": "foot_assisted"
+            }
+          },
+          "technique_note": "Use stable stool and controlled leg assistance"
+        },
+        {
+          "exercise_id": "hollow_hold",
+          "name": "Hollow Body Hold",
+          "sets": 2,
+          "target": {
+            "hold_seconds_per_set": 22
+          }
+        }
+      ],
+      "notes": "Progression assumes a safely installed pull-up bar and suitable assistance equipment. Some levels may take many weeks."
+    },
+    {
+      "id": "home_pullups_L009",
+      "number": 9,
+      "section_id": "home_pullups_S01",
+      "name": "Level 09 — Grip & Scapular Control",
+      "focus": "Grip & Scapular Control",
+      "exercises": [
+        {
+          "exercise_id": "dead_hang",
+          "name": "Dead Hang",
+          "sets": 2,
+          "target": {
+            "hold_seconds_per_set": 28
+          },
+          "technique_note": "Enter achieved seconds manually; use secure bar"
+        },
+        {
+          "exercise_id": "scapular_pullup",
+          "name": "Scapular Pull-ups",
+          "sets": 2,
+          "target": {
+            "reps_per_set": 7
+          }
+        },
+        {
+          "exercise_id": "foot_assisted_pullup",
+          "name": "Foot-assisted Pull-ups",
+          "sets": 2,
+          "target": {
+            "reps_per_set": 8,
+            "assistance": {
+              "mode": "variation",
+              "variation": "foot_assisted"
+            }
+          },
+          "technique_note": "Use stable stool and controlled leg assistance"
+        },
+        {
+          "exercise_id": "hollow_hold",
+          "name": "Hollow Body Hold",
+          "sets": 2,
+          "target": {
+            "hold_seconds_per_set": 23
+          }
+        }
+      ],
+      "notes": "Progression assumes a safely installed pull-up bar and suitable assistance equipment. Some levels may take many weeks."
+    },
+    {
+      "id": "home_pullups_L010",
+      "number": 10,
+      "section_id": "home_pullups_S01",
+      "name": "Level 10 — Grip & Scapular Control",
+      "focus": "Grip & Scapular Control",
+      "exercises": [
+        {
+          "exercise_id": "dead_hang",
+          "name": "Dead Hang",
+          "sets": 2,
+          "target": {
+            "hold_seconds_per_set": 30
+          },
+          "technique_note": "Enter achieved seconds manually; use secure bar"
+        },
+        {
+          "exercise_id": "scapular_pullup",
+          "name": "Scapular Pull-ups",
+          "sets": 2,
+          "target": {
+            "reps_per_set": 7
+          }
+        },
+        {
+          "exercise_id": "foot_assisted_pullup",
+          "name": "Foot-assisted Pull-ups",
+          "sets": 2,
+          "target": {
+            "reps_per_set": 8,
+            "assistance": {
+              "mode": "variation",
+              "variation": "foot_assisted"
+            }
+          },
+          "technique_note": "Use stable stool and controlled leg assistance"
+        },
+        {
+          "exercise_id": "hollow_hold",
+          "name": "Hollow Body Hold",
+          "sets": 2,
+          "target": {
+            "hold_seconds_per_set": 24
+          }
+        }
+      ],
+      "notes": "Progression assumes a safely installed pull-up bar and suitable assistance equipment. Some levels may take many weeks."
+    },
+    {
+      "id": "home_pullups_L011",
+      "number": 11,
+      "section_id": "home_pullups_S02",
+      "name": "Level 11 — Assisted Pull-up Base",
+      "focus": "Assisted Pull-up Base",
+      "exercises": [
+        {
+          "exercise_id": "foot_assisted_pullup",
+          "name": "Foot-assisted Pull-ups",
+          "sets": 3,
+          "target": {
+            "reps_per_set": 5,
+            "assistance": {
+              "mode": "variation",
+              "variation": "foot_assisted"
+            }
+          }
+        },
+        {
+          "exercise_id": "negative_pullup",
+          "name": "Negative Pull-ups",
+          "sets": 2,
+          "target": {
+            "reps_per_set": 2
+          },
+          "technique_note": "Controlled lowering; step back to starting position"
+        },
+        {
+          "exercise_id": "scapular_pullup",
+          "name": "Scapular Pull-ups",
+          "sets": 2,
+          "target": {
+            "reps_per_set": 5
+          }
+        },
+        {
+          "exercise_id": "dead_hang",
+          "name": "Dead Hang",
+          "sets": 2,
+          "target": {
+            "hold_seconds_per_set": 20
+          }
+        }
+      ],
+      "notes": "Progression assumes a safely installed pull-up bar and suitable assistance equipment. Some levels may take many weeks."
+    },
+    {
+      "id": "home_pullups_L012",
+      "number": 12,
+      "section_id": "home_pullups_S02",
+      "name": "Level 12 — Assisted Pull-up Base",
+      "focus": "Assisted Pull-up Base",
+      "exercises": [
+        {
+          "exercise_id": "foot_assisted_pullup",
+          "name": "Foot-assisted Pull-ups",
+          "sets": 3,
+          "target": {
+            "reps_per_set": 5,
+            "assistance": {
+              "mode": "variation",
+              "variation": "foot_assisted"
+            }
+          }
+        },
+        {
+          "exercise_id": "negative_pullup",
+          "name": "Negative Pull-ups",
+          "sets": 2,
+          "target": {
+            "reps_per_set": 2
+          },
+          "technique_note": "Controlled lowering; step back to starting position"
+        },
+        {
+          "exercise_id": "scapular_pullup",
+          "name": "Scapular Pull-ups",
+          "sets": 2,
+          "target": {
+            "reps_per_set": 5
+          }
+        },
+        {
+          "exercise_id": "dead_hang",
+          "name": "Dead Hang",
+          "sets": 2,
+          "target": {
+            "hold_seconds_per_set": 21
+          }
+        }
+      ],
+      "notes": "Progression assumes a safely installed pull-up bar and suitable assistance equipment. Some levels may take many weeks."
+    },
+    {
+      "id": "home_pullups_L013",
+      "number": 13,
+      "section_id": "home_pullups_S02",
+      "name": "Level 13 — Assisted Pull-up Base",
+      "focus": "Assisted Pull-up Base",
+      "exercises": [
+        {
+          "exercise_id": "foot_assisted_pullup",
+          "name": "Foot-assisted Pull-ups",
+          "sets": 3,
+          "target": {
+            "reps_per_set": 6,
+            "assistance": {
+              "mode": "variation",
+              "variation": "foot_assisted"
+            }
+          }
+        },
+        {
+          "exercise_id": "negative_pullup",
+          "name": "Negative Pull-ups",
+          "sets": 2,
+          "target": {
+            "reps_per_set": 2
+          },
+          "technique_note": "Controlled lowering; step back to starting position"
+        },
+        {
+          "exercise_id": "scapular_pullup",
+          "name": "Scapular Pull-ups",
+          "sets": 2,
+          "target": {
+            "reps_per_set": 6
+          }
+        },
+        {
+          "exercise_id": "dead_hang",
+          "name": "Dead Hang",
+          "sets": 2,
+          "target": {
+            "hold_seconds_per_set": 22
+          }
+        }
+      ],
+      "notes": "Progression assumes a safely installed pull-up bar and suitable assistance equipment. Some levels may take many weeks."
+    },
+    {
+      "id": "home_pullups_L014",
+      "number": 14,
+      "section_id": "home_pullups_S02",
+      "name": "Level 14 — Assisted Pull-up Base",
+      "focus": "Assisted Pull-up Base",
+      "exercises": [
+        {
+          "exercise_id": "foot_assisted_pullup",
+          "name": "Foot-assisted Pull-ups",
+          "sets": 3,
+          "target": {
+            "reps_per_set": 6,
+            "assistance": {
+              "mode": "variation",
+              "variation": "foot_assisted"
+            }
+          }
+        },
+        {
+          "exercise_id": "negative_pullup",
+          "name": "Negative Pull-ups",
+          "sets": 2,
+          "target": {
+            "reps_per_set": 3
+          },
+          "technique_note": "Controlled lowering; step back to starting position"
+        },
+        {
+          "exercise_id": "scapular_pullup",
+          "name": "Scapular Pull-ups",
+          "sets": 2,
+          "target": {
+            "reps_per_set": 6
+          }
+        },
+        {
+          "exercise_id": "dead_hang",
+          "name": "Dead Hang",
+          "sets": 2,
+          "target": {
+            "hold_seconds_per_set": 23
+          }
+        }
+      ],
+      "notes": "Progression assumes a safely installed pull-up bar and suitable assistance equipment. Some levels may take many weeks."
+    },
+    {
+      "id": "home_pullups_L015",
+      "number": 15,
+      "section_id": "home_pullups_S02",
+      "name": "Level 15 — Assisted Pull-up Base",
+      "focus": "Assisted Pull-up Base",
+      "exercises": [
+        {
+          "exercise_id": "foot_assisted_pullup",
+          "name": "Foot-assisted Pull-ups",
+          "sets": 3,
+          "target": {
+            "reps_per_set": 7,
+            "assistance": {
+              "mode": "variation",
+              "variation": "foot_assisted"
+            }
+          }
+        },
+        {
+          "exercise_id": "negative_pullup",
+          "name": "Negative Pull-ups",
+          "sets": 2,
+          "target": {
+            "reps_per_set": 3
+          },
+          "technique_note": "Controlled lowering; step back to starting position"
+        },
+        {
+          "exercise_id": "scapular_pullup",
+          "name": "Scapular Pull-ups",
+          "sets": 2,
+          "target": {
+            "reps_per_set": 7
+          }
+        },
+        {
+          "exercise_id": "dead_hang",
+          "name": "Dead Hang",
+          "sets": 2,
+          "target": {
+            "hold_seconds_per_set": 24
+          }
+        }
+      ],
+      "notes": "Progression assumes a safely installed pull-up bar and suitable assistance equipment. Some levels may take many weeks."
+    },
+    {
+      "id": "home_pullups_L016",
+      "number": 16,
+      "section_id": "home_pullups_S02",
+      "name": "Level 16 — Assisted Pull-up Base",
+      "focus": "Assisted Pull-up Base",
+      "exercises": [
+        {
+          "exercise_id": "foot_assisted_pullup",
+          "name": "Foot-assisted Pull-ups",
+          "sets": 3,
+          "target": {
+            "reps_per_set": 7,
+            "assistance": {
+              "mode": "variation",
+              "variation": "foot_assisted"
+            }
+          }
+        },
+        {
+          "exercise_id": "negative_pullup",
+          "name": "Negative Pull-ups",
+          "sets": 2,
+          "target": {
+            "reps_per_set": 3
+          },
+          "technique_note": "Controlled lowering; step back to starting position"
+        },
+        {
+          "exercise_id": "scapular_pullup",
+          "name": "Scapular Pull-ups",
+          "sets": 2,
+          "target": {
+            "reps_per_set": 7
+          }
+        },
+        {
+          "exercise_id": "dead_hang",
+          "name": "Dead Hang",
+          "sets": 2,
+          "target": {
+            "hold_seconds_per_set": 25
+          }
+        }
+      ],
+      "notes": "Progression assumes a safely installed pull-up bar and suitable assistance equipment. Some levels may take many weeks."
+    },
+    {
+      "id": "home_pullups_L017",
+      "number": 17,
+      "section_id": "home_pullups_S02",
+      "name": "Level 17 — Assisted Pull-up Base",
+      "focus": "Assisted Pull-up Base",
+      "exercises": [
+        {
+          "exercise_id": "foot_assisted_pullup",
+          "name": "Foot-assisted Pull-ups",
+          "sets": 3,
+          "target": {
+            "reps_per_set": 8,
+            "assistance": {
+              "mode": "variation",
+              "variation": "foot_assisted"
+            }
+          }
+        },
+        {
+          "exercise_id": "negative_pullup",
+          "name": "Negative Pull-ups",
+          "sets": 2,
+          "target": {
+            "reps_per_set": 4
+          },
+          "technique_note": "Controlled lowering; step back to starting position"
+        },
+        {
+          "exercise_id": "scapular_pullup",
+          "name": "Scapular Pull-ups",
+          "sets": 2,
+          "target": {
+            "reps_per_set": 8
+          }
+        },
+        {
+          "exercise_id": "dead_hang",
+          "name": "Dead Hang",
+          "sets": 2,
+          "target": {
+            "hold_seconds_per_set": 26
+          }
+        }
+      ],
+      "notes": "Progression assumes a safely installed pull-up bar and suitable assistance equipment. Some levels may take many weeks."
+    },
+    {
+      "id": "home_pullups_L018",
+      "number": 18,
+      "section_id": "home_pullups_S02",
+      "name": "Level 18 — Assisted Pull-up Base",
+      "focus": "Assisted Pull-up Base",
+      "exercises": [
+        {
+          "exercise_id": "foot_assisted_pullup",
+          "name": "Foot-assisted Pull-ups",
+          "sets": 3,
+          "target": {
+            "reps_per_set": 8,
+            "assistance": {
+              "mode": "variation",
+              "variation": "foot_assisted"
+            }
+          }
+        },
+        {
+          "exercise_id": "negative_pullup",
+          "name": "Negative Pull-ups",
+          "sets": 2,
+          "target": {
+            "reps_per_set": 4
+          },
+          "technique_note": "Controlled lowering; step back to starting position"
+        },
+        {
+          "exercise_id": "scapular_pullup",
+          "name": "Scapular Pull-ups",
+          "sets": 2,
+          "target": {
+            "reps_per_set": 8
+          }
+        },
+        {
+          "exercise_id": "dead_hang",
+          "name": "Dead Hang",
+          "sets": 2,
+          "target": {
+            "hold_seconds_per_set": 27
+          }
+        }
+      ],
+      "notes": "Progression assumes a safely installed pull-up bar and suitable assistance equipment. Some levels may take many weeks."
+    },
+    {
+      "id": "home_pullups_L019",
+      "number": 19,
+      "section_id": "home_pullups_S02",
+      "name": "Level 19 — Assisted Pull-up Base",
+      "focus": "Assisted Pull-up Base",
+      "exercises": [
+        {
+          "exercise_id": "foot_assisted_pullup",
+          "name": "Foot-assisted Pull-ups",
+          "sets": 3,
+          "target": {
+            "reps_per_set": 9,
+            "assistance": {
+              "mode": "variation",
+              "variation": "foot_assisted"
+            }
+          }
+        },
+        {
+          "exercise_id": "negative_pullup",
+          "name": "Negative Pull-ups",
+          "sets": 2,
+          "target": {
+            "reps_per_set": 4
+          },
+          "technique_note": "Controlled lowering; step back to starting position"
+        },
+        {
+          "exercise_id": "scapular_pullup",
+          "name": "Scapular Pull-ups",
+          "sets": 2,
+          "target": {
+            "reps_per_set": 9
+          }
+        },
+        {
+          "exercise_id": "dead_hang",
+          "name": "Dead Hang",
+          "sets": 2,
+          "target": {
+            "hold_seconds_per_set": 28
+          }
+        }
+      ],
+      "notes": "Progression assumes a safely installed pull-up bar and suitable assistance equipment. Some levels may take many weeks."
+    },
+    {
+      "id": "home_pullups_L020",
+      "number": 20,
+      "section_id": "home_pullups_S02",
+      "name": "Level 20 — Assisted Pull-up Base",
+      "focus": "Assisted Pull-up Base",
+      "exercises": [
+        {
+          "exercise_id": "foot_assisted_pullup",
+          "name": "Foot-assisted Pull-ups",
+          "sets": 3,
+          "target": {
+            "reps_per_set": 9,
+            "assistance": {
+              "mode": "variation",
+              "variation": "foot_assisted"
+            }
+          }
+        },
+        {
+          "exercise_id": "negative_pullup",
+          "name": "Negative Pull-ups",
+          "sets": 2,
+          "target": {
+            "reps_per_set": 5
+          },
+          "technique_note": "Controlled lowering; step back to starting position"
+        },
+        {
+          "exercise_id": "scapular_pullup",
+          "name": "Scapular Pull-ups",
+          "sets": 2,
+          "target": {
+            "reps_per_set": 9
+          }
+        },
+        {
+          "exercise_id": "dead_hang",
+          "name": "Dead Hang",
+          "sets": 2,
+          "target": {
+            "hold_seconds_per_set": 29
+          }
+        }
+      ],
+      "notes": "Progression assumes a safely installed pull-up bar and suitable assistance equipment. Some levels may take many weeks."
+    },
+    {
+      "id": "home_pullups_L021",
+      "number": 21,
+      "section_id": "home_pullups_S03",
+      "name": "Level 21 — Assisted Strength",
+      "focus": "Assisted Strength",
+      "exercises": [
+        {
+          "exercise_id": "band_assisted_pullup",
+          "name": "Band-assisted Pull-ups",
+          "sets": 3,
+          "target": {
+            "reps_per_set": 4,
+            "assistance": {
+              "mode": "variation",
+              "variation": "band_assisted"
+            }
+          },
+          "technique_note": "Record band used; use reliable mounted band"
+        },
+        {
+          "exercise_id": "negative_pullup",
+          "name": "Negative Pull-ups",
+          "sets": 2,
+          "target": {
+            "reps_per_set": 3
+          }
+        },
+        {
+          "exercise_id": "foot_assisted_chinup",
+          "name": "Foot-assisted Chin-ups",
+          "sets": 2,
+          "target": {
+            "reps_per_set": 4,
+            "assistance": {
+              "mode": "variation",
+              "variation": "foot_assisted"
+            }
+          }
+        },
+        {
+          "exercise_id": "scapular_pullup",
+          "name": "Scapular Pull-ups",
+          "sets": 2,
+          "target": {
+            "reps_per_set": 7
+          }
+        }
+      ],
+      "notes": "Progression assumes a safely installed pull-up bar and suitable assistance equipment. Some levels may take many weeks."
+    },
+    {
+      "id": "home_pullups_L022",
+      "number": 22,
+      "section_id": "home_pullups_S03",
+      "name": "Level 22 — Assisted Strength",
+      "focus": "Assisted Strength",
+      "exercises": [
+        {
+          "exercise_id": "band_assisted_pullup",
+          "name": "Band-assisted Pull-ups",
+          "sets": 3,
+          "target": {
+            "reps_per_set": 4,
+            "assistance": {
+              "mode": "variation",
+              "variation": "band_assisted"
+            }
+          },
+          "technique_note": "Record band used; use reliable mounted band"
+        },
+        {
+          "exercise_id": "negative_pullup",
+          "name": "Negative Pull-ups",
+          "sets": 2,
+          "target": {
+            "reps_per_set": 3
+          }
+        },
+        {
+          "exercise_id": "foot_assisted_chinup",
+          "name": "Foot-assisted Chin-ups",
+          "sets": 2,
+          "target": {
+            "reps_per_set": 4,
+            "assistance": {
+              "mode": "variation",
+              "variation": "foot_assisted"
+            }
+          }
+        },
+        {
+          "exercise_id": "scapular_pullup",
+          "name": "Scapular Pull-ups",
+          "sets": 2,
+          "target": {
+            "reps_per_set": 7
+          }
+        }
+      ],
+      "notes": "Progression assumes a safely installed pull-up bar and suitable assistance equipment. Some levels may take many weeks."
+    },
+    {
+      "id": "home_pullups_L023",
+      "number": 23,
+      "section_id": "home_pullups_S03",
+      "name": "Level 23 — Assisted Strength",
+      "focus": "Assisted Strength",
+      "exercises": [
+        {
+          "exercise_id": "band_assisted_pullup",
+          "name": "Band-assisted Pull-ups",
+          "sets": 3,
+          "target": {
+            "reps_per_set": 5,
+            "assistance": {
+              "mode": "variation",
+              "variation": "band_assisted"
+            }
+          },
+          "technique_note": "Record band used; use reliable mounted band"
+        },
+        {
+          "exercise_id": "negative_pullup",
+          "name": "Negative Pull-ups",
+          "sets": 2,
+          "target": {
+            "reps_per_set": 3
+          }
+        },
+        {
+          "exercise_id": "foot_assisted_chinup",
+          "name": "Foot-assisted Chin-ups",
+          "sets": 2,
+          "target": {
+            "reps_per_set": 4,
+            "assistance": {
+              "mode": "variation",
+              "variation": "foot_assisted"
+            }
+          }
+        },
+        {
+          "exercise_id": "scapular_pullup",
+          "name": "Scapular Pull-ups",
+          "sets": 2,
+          "target": {
+            "reps_per_set": 7
+          }
+        }
+      ],
+      "notes": "Progression assumes a safely installed pull-up bar and suitable assistance equipment. Some levels may take many weeks."
+    },
+    {
+      "id": "home_pullups_L024",
+      "number": 24,
+      "section_id": "home_pullups_S03",
+      "name": "Level 24 — Assisted Strength",
+      "focus": "Assisted Strength",
+      "exercises": [
+        {
+          "exercise_id": "band_assisted_pullup",
+          "name": "Band-assisted Pull-ups",
+          "sets": 3,
+          "target": {
+            "reps_per_set": 5,
+            "assistance": {
+              "mode": "variation",
+              "variation": "band_assisted"
+            }
+          },
+          "technique_note": "Record band used; use reliable mounted band"
+        },
+        {
+          "exercise_id": "negative_pullup",
+          "name": "Negative Pull-ups",
+          "sets": 2,
+          "target": {
+            "reps_per_set": 4
+          }
+        },
+        {
+          "exercise_id": "foot_assisted_chinup",
+          "name": "Foot-assisted Chin-ups",
+          "sets": 2,
+          "target": {
+            "reps_per_set": 5,
+            "assistance": {
+              "mode": "variation",
+              "variation": "foot_assisted"
+            }
+          }
+        },
+        {
+          "exercise_id": "scapular_pullup",
+          "name": "Scapular Pull-ups",
+          "sets": 2,
+          "target": {
+            "reps_per_set": 8
+          }
+        }
+      ],
+      "notes": "Progression assumes a safely installed pull-up bar and suitable assistance equipment. Some levels may take many weeks."
+    },
+    {
+      "id": "home_pullups_L025",
+      "number": 25,
+      "section_id": "home_pullups_S03",
+      "name": "Level 25 — Assisted Strength",
+      "focus": "Assisted Strength",
+      "exercises": [
+        {
+          "exercise_id": "band_assisted_pullup",
+          "name": "Band-assisted Pull-ups",
+          "sets": 3,
+          "target": {
+            "reps_per_set": 6,
+            "assistance": {
+              "mode": "variation",
+              "variation": "band_assisted"
+            }
+          },
+          "technique_note": "Record band used; use reliable mounted band"
+        },
+        {
+          "exercise_id": "negative_pullup",
+          "name": "Negative Pull-ups",
+          "sets": 2,
+          "target": {
+            "reps_per_set": 4
+          }
+        },
+        {
+          "exercise_id": "foot_assisted_chinup",
+          "name": "Foot-assisted Chin-ups",
+          "sets": 2,
+          "target": {
+            "reps_per_set": 5,
+            "assistance": {
+              "mode": "variation",
+              "variation": "foot_assisted"
+            }
+          }
+        },
+        {
+          "exercise_id": "scapular_pullup",
+          "name": "Scapular Pull-ups",
+          "sets": 2,
+          "target": {
+            "reps_per_set": 8
+          }
+        }
+      ],
+      "notes": "Progression assumes a safely installed pull-up bar and suitable assistance equipment. Some levels may take many weeks."
+    },
+    {
+      "id": "home_pullups_L026",
+      "number": 26,
+      "section_id": "home_pullups_S03",
+      "name": "Level 26 — Assisted Strength",
+      "focus": "Assisted Strength",
+      "exercises": [
+        {
+          "exercise_id": "band_assisted_pullup",
+          "name": "Band-assisted Pull-ups",
+          "sets": 3,
+          "target": {
+            "reps_per_set": 6,
+            "assistance": {
+              "mode": "variation",
+              "variation": "band_assisted"
+            }
+          },
+          "technique_note": "Record band used; use reliable mounted band"
+        },
+        {
+          "exercise_id": "negative_pullup",
+          "name": "Negative Pull-ups",
+          "sets": 2,
+          "target": {
+            "reps_per_set": 4
+          }
+        },
+        {
+          "exercise_id": "foot_assisted_chinup",
+          "name": "Foot-assisted Chin-ups",
+          "sets": 2,
+          "target": {
+            "reps_per_set": 5,
+            "assistance": {
+              "mode": "variation",
+              "variation": "foot_assisted"
+            }
+          }
+        },
+        {
+          "exercise_id": "scapular_pullup",
+          "name": "Scapular Pull-ups",
+          "sets": 2,
+          "target": {
+            "reps_per_set": 8
+          }
+        }
+      ],
+      "notes": "Progression assumes a safely installed pull-up bar and suitable assistance equipment. Some levels may take many weeks."
+    },
+    {
+      "id": "home_pullups_L027",
+      "number": 27,
+      "section_id": "home_pullups_S03",
+      "name": "Level 27 — Assisted Strength",
+      "focus": "Assisted Strength",
+      "exercises": [
+        {
+          "exercise_id": "band_assisted_pullup",
+          "name": "Band-assisted Pull-ups",
+          "sets": 3,
+          "target": {
+            "reps_per_set": 7,
+            "assistance": {
+              "mode": "variation",
+              "variation": "band_assisted"
+            }
+          },
+          "technique_note": "Record band used; use reliable mounted band"
+        },
+        {
+          "exercise_id": "negative_pullup",
+          "name": "Negative Pull-ups",
+          "sets": 2,
+          "target": {
+            "reps_per_set": 5
+          }
+        },
+        {
+          "exercise_id": "foot_assisted_chinup",
+          "name": "Foot-assisted Chin-ups",
+          "sets": 2,
+          "target": {
+            "reps_per_set": 6,
+            "assistance": {
+              "mode": "variation",
+              "variation": "foot_assisted"
+            }
+          }
+        },
+        {
+          "exercise_id": "scapular_pullup",
+          "name": "Scapular Pull-ups",
+          "sets": 2,
+          "target": {
+            "reps_per_set": 9
+          }
+        }
+      ],
+      "notes": "Progression assumes a safely installed pull-up bar and suitable assistance equipment. Some levels may take many weeks."
+    },
+    {
+      "id": "home_pullups_L028",
+      "number": 28,
+      "section_id": "home_pullups_S03",
+      "name": "Level 28 — Assisted Strength",
+      "focus": "Assisted Strength",
+      "exercises": [
+        {
+          "exercise_id": "band_assisted_pullup",
+          "name": "Band-assisted Pull-ups",
+          "sets": 3,
+          "target": {
+            "reps_per_set": 7,
+            "assistance": {
+              "mode": "variation",
+              "variation": "band_assisted"
+            }
+          },
+          "technique_note": "Record band used; use reliable mounted band"
+        },
+        {
+          "exercise_id": "negative_pullup",
+          "name": "Negative Pull-ups",
+          "sets": 2,
+          "target": {
+            "reps_per_set": 5
+          }
+        },
+        {
+          "exercise_id": "foot_assisted_chinup",
+          "name": "Foot-assisted Chin-ups",
+          "sets": 2,
+          "target": {
+            "reps_per_set": 6,
+            "assistance": {
+              "mode": "variation",
+              "variation": "foot_assisted"
+            }
+          }
+        },
+        {
+          "exercise_id": "scapular_pullup",
+          "name": "Scapular Pull-ups",
+          "sets": 2,
+          "target": {
+            "reps_per_set": 9
+          }
+        }
+      ],
+      "notes": "Progression assumes a safely installed pull-up bar and suitable assistance equipment. Some levels may take many weeks."
+    },
+    {
+      "id": "home_pullups_L029",
+      "number": 29,
+      "section_id": "home_pullups_S03",
+      "name": "Level 29 — Assisted Strength",
+      "focus": "Assisted Strength",
+      "exercises": [
+        {
+          "exercise_id": "band_assisted_pullup",
+          "name": "Band-assisted Pull-ups",
+          "sets": 3,
+          "target": {
+            "reps_per_set": 8,
+            "assistance": {
+              "mode": "variation",
+              "variation": "band_assisted"
+            }
+          },
+          "technique_note": "Record band used; use reliable mounted band"
+        },
+        {
+          "exercise_id": "negative_pullup",
+          "name": "Negative Pull-ups",
+          "sets": 2,
+          "target": {
+            "reps_per_set": 5
+          }
+        },
+        {
+          "exercise_id": "foot_assisted_chinup",
+          "name": "Foot-assisted Chin-ups",
+          "sets": 2,
+          "target": {
+            "reps_per_set": 6,
+            "assistance": {
+              "mode": "variation",
+              "variation": "foot_assisted"
+            }
+          }
+        },
+        {
+          "exercise_id": "scapular_pullup",
+          "name": "Scapular Pull-ups",
+          "sets": 2,
+          "target": {
+            "reps_per_set": 9
+          }
+        }
+      ],
+      "notes": "Progression assumes a safely installed pull-up bar and suitable assistance equipment. Some levels may take many weeks."
+    },
+    {
+      "id": "home_pullups_L030",
+      "number": 30,
+      "section_id": "home_pullups_S03",
+      "name": "Level 30 — Assisted Strength",
+      "focus": "Assisted Strength",
+      "exercises": [
+        {
+          "exercise_id": "band_assisted_pullup",
+          "name": "Band-assisted Pull-ups",
+          "sets": 3,
+          "target": {
+            "reps_per_set": 8,
+            "assistance": {
+              "mode": "variation",
+              "variation": "band_assisted"
+            }
+          },
+          "technique_note": "Record band used; use reliable mounted band"
+        },
+        {
+          "exercise_id": "negative_pullup",
+          "name": "Negative Pull-ups",
+          "sets": 2,
+          "target": {
+            "reps_per_set": 6
+          }
+        },
+        {
+          "exercise_id": "foot_assisted_chinup",
+          "name": "Foot-assisted Chin-ups",
+          "sets": 2,
+          "target": {
+            "reps_per_set": 7,
+            "assistance": {
+              "mode": "variation",
+              "variation": "foot_assisted"
+            }
+          }
+        },
+        {
+          "exercise_id": "scapular_pullup",
+          "name": "Scapular Pull-ups",
+          "sets": 2,
+          "target": {
+            "reps_per_set": 10
+          }
+        }
+      ],
+      "notes": "Progression assumes a safely installed pull-up bar and suitable assistance equipment. Some levels may take many weeks."
+    },
+    {
+      "id": "home_pullups_L031",
+      "number": 31,
+      "section_id": "home_pullups_S04",
+      "name": "Level 31 — First Strict Reps",
+      "focus": "First Strict Reps",
+      "exercises": [
+        {
+          "exercise_id": "strict_pullup",
+          "name": "Strict Pull-ups",
+          "sets": 2,
+          "target": {
+            "reps_per_set": 1
+          }
+        },
+        {
+          "exercise_id": "band_assisted_pullup",
+          "name": "Band-assisted Pull-ups",
+          "sets": 2,
+          "target": {
+            "reps_per_set": 5,
+            "assistance": {
+              "mode": "variation",
+              "variation": "band_assisted"
+            }
+          }
+        },
+        {
+          "exercise_id": "negative_pullup",
+          "name": "Negative Pull-ups",
+          "sets": 2,
+          "target": {
+            "reps_per_set": 3
+          }
+        },
+        {
+          "exercise_id": "dead_hang",
+          "name": "Dead Hang",
+          "sets": 2,
+          "target": {
+            "hold_seconds_per_set": 25
+          }
+        }
+      ],
+      "notes": "Progression assumes a safely installed pull-up bar and suitable assistance equipment. Some levels may take many weeks."
+    },
+    {
+      "id": "home_pullups_L032",
+      "number": 32,
+      "section_id": "home_pullups_S04",
+      "name": "Level 32 — First Strict Reps",
+      "focus": "First Strict Reps",
+      "exercises": [
+        {
+          "exercise_id": "strict_pullup",
+          "name": "Strict Pull-ups",
+          "sets": 2,
+          "target": {
+            "reps_per_set": 1
+          }
+        },
+        {
+          "exercise_id": "band_assisted_pullup",
+          "name": "Band-assisted Pull-ups",
+          "sets": 2,
+          "target": {
+            "reps_per_set": 5,
+            "assistance": {
+              "mode": "variation",
+              "variation": "band_assisted"
+            }
+          }
+        },
+        {
+          "exercise_id": "negative_pullup",
+          "name": "Negative Pull-ups",
+          "sets": 2,
+          "target": {
+            "reps_per_set": 3
+          }
+        },
+        {
+          "exercise_id": "dead_hang",
+          "name": "Dead Hang",
+          "sets": 2,
+          "target": {
+            "hold_seconds_per_set": 26
+          }
+        }
+      ],
+      "notes": "Progression assumes a safely installed pull-up bar and suitable assistance equipment. Some levels may take many weeks."
+    },
+    {
+      "id": "home_pullups_L033",
+      "number": 33,
+      "section_id": "home_pullups_S04",
+      "name": "Level 33 — First Strict Reps",
+      "focus": "First Strict Reps",
+      "exercises": [
+        {
+          "exercise_id": "strict_pullup",
+          "name": "Strict Pull-ups",
+          "sets": 2,
+          "target": {
+            "reps_per_set": 2
+          }
+        },
+        {
+          "exercise_id": "band_assisted_pullup",
+          "name": "Band-assisted Pull-ups",
+          "sets": 2,
+          "target": {
+            "reps_per_set": 6,
+            "assistance": {
+              "mode": "variation",
+              "variation": "band_assisted"
+            }
+          }
+        },
+        {
+          "exercise_id": "negative_pullup",
+          "name": "Negative Pull-ups",
+          "sets": 2,
+          "target": {
+            "reps_per_set": 3
+          }
+        },
+        {
+          "exercise_id": "dead_hang",
+          "name": "Dead Hang",
+          "sets": 2,
+          "target": {
+            "hold_seconds_per_set": 27
+          }
+        }
+      ],
+      "notes": "Progression assumes a safely installed pull-up bar and suitable assistance equipment. Some levels may take many weeks."
+    },
+    {
+      "id": "home_pullups_L034",
+      "number": 34,
+      "section_id": "home_pullups_S04",
+      "name": "Level 34 — First Strict Reps",
+      "focus": "First Strict Reps",
+      "exercises": [
+        {
+          "exercise_id": "strict_pullup",
+          "name": "Strict Pull-ups",
+          "sets": 2,
+          "target": {
+            "reps_per_set": 2
+          }
+        },
+        {
+          "exercise_id": "band_assisted_pullup",
+          "name": "Band-assisted Pull-ups",
+          "sets": 2,
+          "target": {
+            "reps_per_set": 6,
+            "assistance": {
+              "mode": "variation",
+              "variation": "band_assisted"
+            }
+          }
+        },
+        {
+          "exercise_id": "negative_pullup",
+          "name": "Negative Pull-ups",
+          "sets": 2,
+          "target": {
+            "reps_per_set": 3
+          }
+        },
+        {
+          "exercise_id": "dead_hang",
+          "name": "Dead Hang",
+          "sets": 2,
+          "target": {
+            "hold_seconds_per_set": 28
+          }
+        }
+      ],
+      "notes": "Progression assumes a safely installed pull-up bar and suitable assistance equipment. Some levels may take many weeks."
+    },
+    {
+      "id": "home_pullups_L035",
+      "number": 35,
+      "section_id": "home_pullups_S04",
+      "name": "Level 35 — First Strict Reps",
+      "focus": "First Strict Reps",
+      "exercises": [
+        {
+          "exercise_id": "strict_pullup",
+          "name": "Strict Pull-ups",
+          "sets": 2,
+          "target": {
+            "reps_per_set": 3
+          }
+        },
+        {
+          "exercise_id": "band_assisted_pullup",
+          "name": "Band-assisted Pull-ups",
+          "sets": 2,
+          "target": {
+            "reps_per_set": 7,
+            "assistance": {
+              "mode": "variation",
+              "variation": "band_assisted"
+            }
+          }
+        },
+        {
+          "exercise_id": "negative_pullup",
+          "name": "Negative Pull-ups",
+          "sets": 2,
+          "target": {
+            "reps_per_set": 4
+          }
+        },
+        {
+          "exercise_id": "dead_hang",
+          "name": "Dead Hang",
+          "sets": 2,
+          "target": {
+            "hold_seconds_per_set": 29
+          }
+        }
+      ],
+      "notes": "Progression assumes a safely installed pull-up bar and suitable assistance equipment. Some levels may take many weeks."
+    },
+    {
+      "id": "home_pullups_L036",
+      "number": 36,
+      "section_id": "home_pullups_S04",
+      "name": "Level 36 — First Strict Reps",
+      "focus": "First Strict Reps",
+      "exercises": [
+        {
+          "exercise_id": "strict_pullup",
+          "name": "Strict Pull-ups",
+          "sets": 3,
+          "target": {
+            "reps_per_set": 3
+          }
+        },
+        {
+          "exercise_id": "band_assisted_pullup",
+          "name": "Band-assisted Pull-ups",
+          "sets": 2,
+          "target": {
+            "reps_per_set": 7,
+            "assistance": {
+              "mode": "variation",
+              "variation": "band_assisted"
+            }
+          }
+        },
+        {
+          "exercise_id": "negative_pullup",
+          "name": "Negative Pull-ups",
+          "sets": 2,
+          "target": {
+            "reps_per_set": 4
+          }
+        },
+        {
+          "exercise_id": "dead_hang",
+          "name": "Dead Hang",
+          "sets": 2,
+          "target": {
+            "hold_seconds_per_set": 30
+          }
+        }
+      ],
+      "notes": "Progression assumes a safely installed pull-up bar and suitable assistance equipment. Some levels may take many weeks."
+    },
+    {
+      "id": "home_pullups_L037",
+      "number": 37,
+      "section_id": "home_pullups_S04",
+      "name": "Level 37 — First Strict Reps",
+      "focus": "First Strict Reps",
+      "exercises": [
+        {
+          "exercise_id": "strict_pullup",
+          "name": "Strict Pull-ups",
+          "sets": 3,
+          "target": {
+            "reps_per_set": 4
+          }
+        },
+        {
+          "exercise_id": "band_assisted_pullup",
+          "name": "Band-assisted Pull-ups",
+          "sets": 2,
+          "target": {
+            "reps_per_set": 8,
+            "assistance": {
+              "mode": "variation",
+              "variation": "band_assisted"
+            }
+          }
+        },
+        {
+          "exercise_id": "negative_pullup",
+          "name": "Negative Pull-ups",
+          "sets": 2,
+          "target": {
+            "reps_per_set": 4
+          }
+        },
+        {
+          "exercise_id": "dead_hang",
+          "name": "Dead Hang",
+          "sets": 2,
+          "target": {
+            "hold_seconds_per_set": 31
+          }
+        }
+      ],
+      "notes": "Progression assumes a safely installed pull-up bar and suitable assistance equipment. Some levels may take many weeks."
+    },
+    {
+      "id": "home_pullups_L038",
+      "number": 38,
+      "section_id": "home_pullups_S04",
+      "name": "Level 38 — First Strict Reps",
+      "focus": "First Strict Reps",
+      "exercises": [
+        {
+          "exercise_id": "strict_pullup",
+          "name": "Strict Pull-ups",
+          "sets": 3,
+          "target": {
+            "reps_per_set": 4
+          }
+        },
+        {
+          "exercise_id": "band_assisted_pullup",
+          "name": "Band-assisted Pull-ups",
+          "sets": 2,
+          "target": {
+            "reps_per_set": 8,
+            "assistance": {
+              "mode": "variation",
+              "variation": "band_assisted"
+            }
+          }
+        },
+        {
+          "exercise_id": "negative_pullup",
+          "name": "Negative Pull-ups",
+          "sets": 2,
+          "target": {
+            "reps_per_set": 4
+          }
+        },
+        {
+          "exercise_id": "dead_hang",
+          "name": "Dead Hang",
+          "sets": 2,
+          "target": {
+            "hold_seconds_per_set": 32
+          }
+        }
+      ],
+      "notes": "Progression assumes a safely installed pull-up bar and suitable assistance equipment. Some levels may take many weeks."
+    },
+    {
+      "id": "home_pullups_L039",
+      "number": 39,
+      "section_id": "home_pullups_S04",
+      "name": "Level 39 — First Strict Reps",
+      "focus": "First Strict Reps",
+      "exercises": [
+        {
+          "exercise_id": "strict_pullup",
+          "name": "Strict Pull-ups",
+          "sets": 3,
+          "target": {
+            "reps_per_set": 5
+          }
+        },
+        {
+          "exercise_id": "band_assisted_pullup",
+          "name": "Band-assisted Pull-ups",
+          "sets": 2,
+          "target": {
+            "reps_per_set": 9,
+            "assistance": {
+              "mode": "variation",
+              "variation": "band_assisted"
+            }
+          }
+        },
+        {
+          "exercise_id": "negative_pullup",
+          "name": "Negative Pull-ups",
+          "sets": 2,
+          "target": {
+            "reps_per_set": 5
+          }
+        },
+        {
+          "exercise_id": "dead_hang",
+          "name": "Dead Hang",
+          "sets": 2,
+          "target": {
+            "hold_seconds_per_set": 33
+          }
+        }
+      ],
+      "notes": "Progression assumes a safely installed pull-up bar and suitable assistance equipment. Some levels may take many weeks."
+    },
+    {
+      "id": "home_pullups_L040",
+      "number": 40,
+      "section_id": "home_pullups_S04",
+      "name": "Level 40 — First Strict Reps",
+      "focus": "First Strict Reps",
+      "exercises": [
+        {
+          "exercise_id": "strict_pullup",
+          "name": "Strict Pull-ups",
+          "sets": 3,
+          "target": {
+            "reps_per_set": 5
+          }
+        },
+        {
+          "exercise_id": "band_assisted_pullup",
+          "name": "Band-assisted Pull-ups",
+          "sets": 2,
+          "target": {
+            "reps_per_set": 9,
+            "assistance": {
+              "mode": "variation",
+              "variation": "band_assisted"
+            }
+          }
+        },
+        {
+          "exercise_id": "negative_pullup",
+          "name": "Negative Pull-ups",
+          "sets": 2,
+          "target": {
+            "reps_per_set": 5
+          }
+        },
+        {
+          "exercise_id": "dead_hang",
+          "name": "Dead Hang",
+          "sets": 2,
+          "target": {
+            "hold_seconds_per_set": 34
+          }
+        }
+      ],
+      "notes": "Progression assumes a safely installed pull-up bar and suitable assistance equipment. Some levels may take many weeks."
+    },
+    {
+      "id": "home_pullups_L041",
+      "number": 41,
+      "section_id": "home_pullups_S05",
+      "name": "Level 41 — Strict Pull-up Volume",
+      "focus": "Strict Pull-up Volume",
+      "exercises": [
+        {
+          "exercise_id": "strict_pullup",
+          "name": "Strict Pull-ups",
+          "sets": 3,
+          "target": {
+            "reps_per_set": 3
+          }
+        },
+        {
+          "exercise_id": "chinup",
+          "name": "Chin-ups",
+          "sets": 2,
+          "target": {
+            "reps_per_set": 2
+          }
+        },
+        {
+          "exercise_id": "scapular_pullup",
+          "name": "Scapular Pull-ups",
+          "sets": 2,
+          "target": {
+            "reps_per_set": 8
+          }
+        },
+        {
+          "exercise_id": "dead_hang",
+          "name": "Dead Hang",
+          "sets": 2,
+          "target": {
+            "hold_seconds_per_set": 25
+          }
+        }
+      ],
+      "notes": "Progression assumes a safely installed pull-up bar and suitable assistance equipment. Some levels may take many weeks."
+    },
+    {
+      "id": "home_pullups_L042",
+      "number": 42,
+      "section_id": "home_pullups_S05",
+      "name": "Level 42 — Strict Pull-up Volume",
+      "focus": "Strict Pull-up Volume",
+      "exercises": [
+        {
+          "exercise_id": "strict_pullup",
+          "name": "Strict Pull-ups",
+          "sets": 3,
+          "target": {
+            "reps_per_set": 3
+          }
+        },
+        {
+          "exercise_id": "chinup",
+          "name": "Chin-ups",
+          "sets": 2,
+          "target": {
+            "reps_per_set": 2
+          }
+        },
+        {
+          "exercise_id": "scapular_pullup",
+          "name": "Scapular Pull-ups",
+          "sets": 2,
+          "target": {
+            "reps_per_set": 8
+          }
+        },
+        {
+          "exercise_id": "dead_hang",
+          "name": "Dead Hang",
+          "sets": 2,
+          "target": {
+            "hold_seconds_per_set": 26
+          }
+        }
+      ],
+      "notes": "Progression assumes a safely installed pull-up bar and suitable assistance equipment. Some levels may take many weeks."
+    },
+    {
+      "id": "home_pullups_L043",
+      "number": 43,
+      "section_id": "home_pullups_S05",
+      "name": "Level 43 — Strict Pull-up Volume",
+      "focus": "Strict Pull-up Volume",
+      "exercises": [
+        {
+          "exercise_id": "strict_pullup",
+          "name": "Strict Pull-ups",
+          "sets": 3,
+          "target": {
+            "reps_per_set": 4
+          }
+        },
+        {
+          "exercise_id": "chinup",
+          "name": "Chin-ups",
+          "sets": 2,
+          "target": {
+            "reps_per_set": 2
+          }
+        },
+        {
+          "exercise_id": "scapular_pullup",
+          "name": "Scapular Pull-ups",
+          "sets": 2,
+          "target": {
+            "reps_per_set": 8
+          }
+        },
+        {
+          "exercise_id": "dead_hang",
+          "name": "Dead Hang",
+          "sets": 2,
+          "target": {
+            "hold_seconds_per_set": 27
+          }
+        }
+      ],
+      "notes": "Progression assumes a safely installed pull-up bar and suitable assistance equipment. Some levels may take many weeks."
+    },
+    {
+      "id": "home_pullups_L044",
+      "number": 44,
+      "section_id": "home_pullups_S05",
+      "name": "Level 44 — Strict Pull-up Volume",
+      "focus": "Strict Pull-up Volume",
+      "exercises": [
+        {
+          "exercise_id": "strict_pullup",
+          "name": "Strict Pull-ups",
+          "sets": 3,
+          "target": {
+            "reps_per_set": 4
+          }
+        },
+        {
+          "exercise_id": "chinup",
+          "name": "Chin-ups",
+          "sets": 2,
+          "target": {
+            "reps_per_set": 3
+          }
+        },
+        {
+          "exercise_id": "scapular_pullup",
+          "name": "Scapular Pull-ups",
+          "sets": 2,
+          "target": {
+            "reps_per_set": 9
+          }
+        },
+        {
+          "exercise_id": "dead_hang",
+          "name": "Dead Hang",
+          "sets": 2,
+          "target": {
+            "hold_seconds_per_set": 28
+          }
+        }
+      ],
+      "notes": "Progression assumes a safely installed pull-up bar and suitable assistance equipment. Some levels may take many weeks."
+    },
+    {
+      "id": "home_pullups_L045",
+      "number": 45,
+      "section_id": "home_pullups_S05",
+      "name": "Level 45 — Strict Pull-up Volume",
+      "focus": "Strict Pull-up Volume",
+      "exercises": [
+        {
+          "exercise_id": "strict_pullup",
+          "name": "Strict Pull-ups",
+          "sets": 3,
+          "target": {
+            "reps_per_set": 5
+          }
+        },
+        {
+          "exercise_id": "chinup",
+          "name": "Chin-ups",
+          "sets": 2,
+          "target": {
+            "reps_per_set": 3
+          }
+        },
+        {
+          "exercise_id": "scapular_pullup",
+          "name": "Scapular Pull-ups",
+          "sets": 2,
+          "target": {
+            "reps_per_set": 9
+          }
+        },
+        {
+          "exercise_id": "dead_hang",
+          "name": "Dead Hang",
+          "sets": 2,
+          "target": {
+            "hold_seconds_per_set": 29
+          }
+        }
+      ],
+      "notes": "Progression assumes a safely installed pull-up bar and suitable assistance equipment. Some levels may take many weeks."
+    },
+    {
+      "id": "home_pullups_L046",
+      "number": 46,
+      "section_id": "home_pullups_S05",
+      "name": "Level 46 — Strict Pull-up Volume",
+      "focus": "Strict Pull-up Volume",
+      "exercises": [
+        {
+          "exercise_id": "strict_pullup",
+          "name": "Strict Pull-ups",
+          "sets": 3,
+          "target": {
+            "reps_per_set": 5
+          }
+        },
+        {
+          "exercise_id": "chinup",
+          "name": "Chin-ups",
+          "sets": 2,
+          "target": {
+            "reps_per_set": 3
+          }
+        },
+        {
+          "exercise_id": "scapular_pullup",
+          "name": "Scapular Pull-ups",
+          "sets": 2,
+          "target": {
+            "reps_per_set": 9
+          }
+        },
+        {
+          "exercise_id": "dead_hang",
+          "name": "Dead Hang",
+          "sets": 2,
+          "target": {
+            "hold_seconds_per_set": 30
+          }
+        }
+      ],
+      "notes": "Progression assumes a safely installed pull-up bar and suitable assistance equipment. Some levels may take many weeks."
+    },
+    {
+      "id": "home_pullups_L047",
+      "number": 47,
+      "section_id": "home_pullups_S05",
+      "name": "Level 47 — Strict Pull-up Volume",
+      "focus": "Strict Pull-up Volume",
+      "exercises": [
+        {
+          "exercise_id": "strict_pullup",
+          "name": "Strict Pull-ups",
+          "sets": 3,
+          "target": {
+            "reps_per_set": 6
+          }
+        },
+        {
+          "exercise_id": "chinup",
+          "name": "Chin-ups",
+          "sets": 2,
+          "target": {
+            "reps_per_set": 4
+          }
+        },
+        {
+          "exercise_id": "scapular_pullup",
+          "name": "Scapular Pull-ups",
+          "sets": 2,
+          "target": {
+            "reps_per_set": 10
+          }
+        },
+        {
+          "exercise_id": "dead_hang",
+          "name": "Dead Hang",
+          "sets": 2,
+          "target": {
+            "hold_seconds_per_set": 31
+          }
+        }
+      ],
+      "notes": "Progression assumes a safely installed pull-up bar and suitable assistance equipment. Some levels may take many weeks."
+    },
+    {
+      "id": "home_pullups_L048",
+      "number": 48,
+      "section_id": "home_pullups_S05",
+      "name": "Level 48 — Strict Pull-up Volume",
+      "focus": "Strict Pull-up Volume",
+      "exercises": [
+        {
+          "exercise_id": "strict_pullup",
+          "name": "Strict Pull-ups",
+          "sets": 3,
+          "target": {
+            "reps_per_set": 6
+          }
+        },
+        {
+          "exercise_id": "chinup",
+          "name": "Chin-ups",
+          "sets": 2,
+          "target": {
+            "reps_per_set": 4
+          }
+        },
+        {
+          "exercise_id": "scapular_pullup",
+          "name": "Scapular Pull-ups",
+          "sets": 2,
+          "target": {
+            "reps_per_set": 10
+          }
+        },
+        {
+          "exercise_id": "dead_hang",
+          "name": "Dead Hang",
+          "sets": 2,
+          "target": {
+            "hold_seconds_per_set": 32
+          }
+        }
+      ],
+      "notes": "Progression assumes a safely installed pull-up bar and suitable assistance equipment. Some levels may take many weeks."
+    },
+    {
+      "id": "home_pullups_L049",
+      "number": 49,
+      "section_id": "home_pullups_S05",
+      "name": "Level 49 — Strict Pull-up Volume",
+      "focus": "Strict Pull-up Volume",
+      "exercises": [
+        {
+          "exercise_id": "strict_pullup",
+          "name": "Strict Pull-ups",
+          "sets": 3,
+          "target": {
+            "reps_per_set": 7
+          }
+        },
+        {
+          "exercise_id": "chinup",
+          "name": "Chin-ups",
+          "sets": 2,
+          "target": {
+            "reps_per_set": 4
+          }
+        },
+        {
+          "exercise_id": "scapular_pullup",
+          "name": "Scapular Pull-ups",
+          "sets": 2,
+          "target": {
+            "reps_per_set": 10
+          }
+        },
+        {
+          "exercise_id": "dead_hang",
+          "name": "Dead Hang",
+          "sets": 2,
+          "target": {
+            "hold_seconds_per_set": 33
+          }
+        }
+      ],
+      "notes": "Progression assumes a safely installed pull-up bar and suitable assistance equipment. Some levels may take many weeks."
+    },
+    {
+      "id": "home_pullups_L050",
+      "number": 50,
+      "section_id": "home_pullups_S05",
+      "name": "Level 50 — Strict Pull-up Volume",
+      "focus": "Strict Pull-up Volume",
+      "exercises": [
+        {
+          "exercise_id": "strict_pullup",
+          "name": "Strict Pull-ups",
+          "sets": 3,
+          "target": {
+            "reps_per_set": 7
+          }
+        },
+        {
+          "exercise_id": "chinup",
+          "name": "Chin-ups",
+          "sets": 2,
+          "target": {
+            "reps_per_set": 5
+          }
+        },
+        {
+          "exercise_id": "scapular_pullup",
+          "name": "Scapular Pull-ups",
+          "sets": 2,
+          "target": {
+            "reps_per_set": 11
+          }
+        },
+        {
+          "exercise_id": "dead_hang",
+          "name": "Dead Hang",
+          "sets": 2,
+          "target": {
+            "hold_seconds_per_set": 34
+          }
+        }
+      ],
+      "notes": "Progression assumes a safely installed pull-up bar and suitable assistance equipment. Some levels may take many weeks."
+    },
+    {
+      "id": "home_pullups_L051",
+      "number": 51,
+      "section_id": "home_pullups_S06",
+      "name": "Level 51 — Grip Variations",
+      "focus": "Grip Variations",
+      "exercises": [
+        {
+          "exercise_id": "neutral_pullup",
+          "name": "Neutral-grip Pull-ups",
+          "sets": 3,
+          "target": {
+            "reps_per_set": 3
+          }
+        },
+        {
+          "exercise_id": "strict_pullup",
+          "name": "Strict Pull-ups",
+          "sets": 2,
+          "target": {
+            "reps_per_set": 5
+          }
+        },
+        {
+          "exercise_id": "chinup",
+          "name": "Chin-ups",
+          "sets": 2,
+          "target": {
+            "reps_per_set": 4
+          }
+        },
+        {
+          "exercise_id": "scapular_pullup",
+          "name": "Scapular Pull-ups",
+          "sets": 2,
+          "target": {
+            "reps_per_set": 10
+          }
+        }
+      ],
+      "notes": "Progression assumes a safely installed pull-up bar and suitable assistance equipment. Some levels may take many weeks."
+    },
+    {
+      "id": "home_pullups_L052",
+      "number": 52,
+      "section_id": "home_pullups_S06",
+      "name": "Level 52 — Grip Variations",
+      "focus": "Grip Variations",
+      "exercises": [
+        {
+          "exercise_id": "neutral_pullup",
+          "name": "Neutral-grip Pull-ups",
+          "sets": 3,
+          "target": {
+            "reps_per_set": 4
+          }
+        },
+        {
+          "exercise_id": "strict_pullup",
+          "name": "Strict Pull-ups",
+          "sets": 2,
+          "target": {
+            "reps_per_set": 5
+          }
+        },
+        {
+          "exercise_id": "chinup",
+          "name": "Chin-ups",
+          "sets": 2,
+          "target": {
+            "reps_per_set": 4
+          }
+        },
+        {
+          "exercise_id": "scapular_pullup",
+          "name": "Scapular Pull-ups",
+          "sets": 2,
+          "target": {
+            "reps_per_set": 10
+          }
+        }
+      ],
+      "notes": "Progression assumes a safely installed pull-up bar and suitable assistance equipment. Some levels may take many weeks."
+    },
+    {
+      "id": "home_pullups_L053",
+      "number": 53,
+      "section_id": "home_pullups_S06",
+      "name": "Level 53 — Grip Variations",
+      "focus": "Grip Variations",
+      "exercises": [
+        {
+          "exercise_id": "neutral_pullup",
+          "name": "Neutral-grip Pull-ups",
+          "sets": 3,
+          "target": {
+            "reps_per_set": 5
+          }
+        },
+        {
+          "exercise_id": "strict_pullup",
+          "name": "Strict Pull-ups",
+          "sets": 2,
+          "target": {
+            "reps_per_set": 5
+          }
+        },
+        {
+          "exercise_id": "chinup",
+          "name": "Chin-ups",
+          "sets": 2,
+          "target": {
+            "reps_per_set": 4
+          }
+        },
+        {
+          "exercise_id": "scapular_pullup",
+          "name": "Scapular Pull-ups",
+          "sets": 2,
+          "target": {
+            "reps_per_set": 10
+          }
+        }
+      ],
+      "notes": "Progression assumes a safely installed pull-up bar and suitable assistance equipment. Some levels may take many weeks."
+    },
+    {
+      "id": "home_pullups_L054",
+      "number": 54,
+      "section_id": "home_pullups_S06",
+      "name": "Level 54 — Grip Variations",
+      "focus": "Grip Variations",
+      "exercises": [
+        {
+          "exercise_id": "neutral_pullup",
+          "name": "Neutral-grip Pull-ups",
+          "sets": 3,
+          "target": {
+            "reps_per_set": 6
+          }
+        },
+        {
+          "exercise_id": "strict_pullup",
+          "name": "Strict Pull-ups",
+          "sets": 2,
+          "target": {
+            "reps_per_set": 6
+          }
+        },
+        {
+          "exercise_id": "chinup",
+          "name": "Chin-ups",
+          "sets": 2,
+          "target": {
+            "reps_per_set": 5
+          }
+        },
+        {
+          "exercise_id": "scapular_pullup",
+          "name": "Scapular Pull-ups",
+          "sets": 2,
+          "target": {
+            "reps_per_set": 10
+          }
+        }
+      ],
+      "notes": "Progression assumes a safely installed pull-up bar and suitable assistance equipment. Some levels may take many weeks."
+    },
+    {
+      "id": "home_pullups_L055",
+      "number": 55,
+      "section_id": "home_pullups_S06",
+      "name": "Level 55 — Grip Variations",
+      "focus": "Grip Variations",
+      "exercises": [
+        {
+          "exercise_id": "neutral_pullup",
+          "name": "Neutral-grip Pull-ups",
+          "sets": 3,
+          "target": {
+            "reps_per_set": 7
+          }
+        },
+        {
+          "exercise_id": "strict_pullup",
+          "name": "Strict Pull-ups",
+          "sets": 2,
+          "target": {
+            "reps_per_set": 6
+          }
+        },
+        {
+          "exercise_id": "chinup",
+          "name": "Chin-ups",
+          "sets": 2,
+          "target": {
+            "reps_per_set": 5
+          }
+        },
+        {
+          "exercise_id": "scapular_pullup",
+          "name": "Scapular Pull-ups",
+          "sets": 2,
+          "target": {
+            "reps_per_set": 10
+          }
+        }
+      ],
+      "notes": "Progression assumes a safely installed pull-up bar and suitable assistance equipment. Some levels may take many weeks."
+    },
+    {
+      "id": "home_pullups_L056",
+      "number": 56,
+      "section_id": "home_pullups_S06",
+      "name": "Level 56 — Grip Variations",
+      "focus": "Grip Variations",
+      "exercises": [
+        {
+          "exercise_id": "close_pullup",
+          "name": "Close-grip Pull-ups",
+          "sets": 3,
+          "target": {
+            "reps_per_set": 3
+          }
+        },
+        {
+          "exercise_id": "strict_pullup",
+          "name": "Strict Pull-ups",
+          "sets": 2,
+          "target": {
+            "reps_per_set": 6
+          }
+        },
+        {
+          "exercise_id": "chinup",
+          "name": "Chin-ups",
+          "sets": 2,
+          "target": {
+            "reps_per_set": 5
+          }
+        },
+        {
+          "exercise_id": "scapular_pullup",
+          "name": "Scapular Pull-ups",
+          "sets": 2,
+          "target": {
+            "reps_per_set": 10
+          }
+        }
+      ],
+      "notes": "Progression assumes a safely installed pull-up bar and suitable assistance equipment. Some levels may take many weeks."
+    },
+    {
+      "id": "home_pullups_L057",
+      "number": 57,
+      "section_id": "home_pullups_S06",
+      "name": "Level 57 — Grip Variations",
+      "focus": "Grip Variations",
+      "exercises": [
+        {
+          "exercise_id": "close_pullup",
+          "name": "Close-grip Pull-ups",
+          "sets": 3,
+          "target": {
+            "reps_per_set": 4
+          }
+        },
+        {
+          "exercise_id": "strict_pullup",
+          "name": "Strict Pull-ups",
+          "sets": 2,
+          "target": {
+            "reps_per_set": 7
+          }
+        },
+        {
+          "exercise_id": "chinup",
+          "name": "Chin-ups",
+          "sets": 2,
+          "target": {
+            "reps_per_set": 6
+          }
+        },
+        {
+          "exercise_id": "scapular_pullup",
+          "name": "Scapular Pull-ups",
+          "sets": 2,
+          "target": {
+            "reps_per_set": 10
+          }
+        }
+      ],
+      "notes": "Progression assumes a safely installed pull-up bar and suitable assistance equipment. Some levels may take many weeks."
+    },
+    {
+      "id": "home_pullups_L058",
+      "number": 58,
+      "section_id": "home_pullups_S06",
+      "name": "Level 58 — Grip Variations",
+      "focus": "Grip Variations",
+      "exercises": [
+        {
+          "exercise_id": "close_pullup",
+          "name": "Close-grip Pull-ups",
+          "sets": 3,
+          "target": {
+            "reps_per_set": 5
+          }
+        },
+        {
+          "exercise_id": "strict_pullup",
+          "name": "Strict Pull-ups",
+          "sets": 2,
+          "target": {
+            "reps_per_set": 7
+          }
+        },
+        {
+          "exercise_id": "chinup",
+          "name": "Chin-ups",
+          "sets": 2,
+          "target": {
+            "reps_per_set": 6
+          }
+        },
+        {
+          "exercise_id": "scapular_pullup",
+          "name": "Scapular Pull-ups",
+          "sets": 2,
+          "target": {
+            "reps_per_set": 10
+          }
+        }
+      ],
+      "notes": "Progression assumes a safely installed pull-up bar and suitable assistance equipment. Some levels may take many weeks."
+    },
+    {
+      "id": "home_pullups_L059",
+      "number": 59,
+      "section_id": "home_pullups_S06",
+      "name": "Level 59 — Grip Variations",
+      "focus": "Grip Variations",
+      "exercises": [
+        {
+          "exercise_id": "close_pullup",
+          "name": "Close-grip Pull-ups",
+          "sets": 3,
+          "target": {
+            "reps_per_set": 6
+          }
+        },
+        {
+          "exercise_id": "strict_pullup",
+          "name": "Strict Pull-ups",
+          "sets": 2,
+          "target": {
+            "reps_per_set": 7
+          }
+        },
+        {
+          "exercise_id": "chinup",
+          "name": "Chin-ups",
+          "sets": 2,
+          "target": {
+            "reps_per_set": 6
+          }
+        },
+        {
+          "exercise_id": "scapular_pullup",
+          "name": "Scapular Pull-ups",
+          "sets": 2,
+          "target": {
+            "reps_per_set": 10
+          }
+        }
+      ],
+      "notes": "Progression assumes a safely installed pull-up bar and suitable assistance equipment. Some levels may take many weeks."
+    },
+    {
+      "id": "home_pullups_L060",
+      "number": 60,
+      "section_id": "home_pullups_S06",
+      "name": "Level 60 — Grip Variations",
+      "focus": "Grip Variations",
+      "exercises": [
+        {
+          "exercise_id": "close_pullup",
+          "name": "Close-grip Pull-ups",
+          "sets": 3,
+          "target": {
+            "reps_per_set": 7
+          }
+        },
+        {
+          "exercise_id": "strict_pullup",
+          "name": "Strict Pull-ups",
+          "sets": 2,
+          "target": {
+            "reps_per_set": 8
+          }
+        },
+        {
+          "exercise_id": "chinup",
+          "name": "Chin-ups",
+          "sets": 2,
+          "target": {
+            "reps_per_set": 7
+          }
+        },
+        {
+          "exercise_id": "scapular_pullup",
+          "name": "Scapular Pull-ups",
+          "sets": 2,
+          "target": {
+            "reps_per_set": 10
+          }
+        }
+      ],
+      "notes": "Progression assumes a safely installed pull-up bar and suitable assistance equipment. Some levels may take many weeks."
+    },
+    {
+      "id": "home_pullups_L061",
+      "number": 61,
+      "section_id": "home_pullups_S07",
+      "name": "Level 61 — Chest-to-bar Preparation",
+      "focus": "Chest-to-bar Preparation",
+      "exercises": [
+        {
+          "exercise_id": "chest_to_bar_assisted",
+          "name": "Assisted Chest-to-bar Pull-ups",
+          "sets": 3,
+          "target": {
+            "reps_per_set": 2,
+            "assistance": {
+              "mode": "variation",
+              "variation": "foot_or_band"
+            }
+          },
+          "technique_note": "Do not kip; controlled range"
+        },
+        {
+          "exercise_id": "strict_pullup",
+          "name": "Strict Pull-ups",
+          "sets": 3,
+          "target": {
+            "reps_per_set": 5
+          }
+        },
+        {
+          "exercise_id": "chinup",
+          "name": "Chin-ups",
+          "sets": 2,
+          "target": {
+            "reps_per_set": 5
+          }
+        },
+        {
+          "exercise_id": "dead_hang",
+          "name": "Dead Hang",
+          "sets": 2,
+          "target": {
+            "hold_seconds_per_set": 30
+          }
+        }
+      ],
+      "notes": "Progression assumes a safely installed pull-up bar and suitable assistance equipment. Some levels may take many weeks."
+    },
+    {
+      "id": "home_pullups_L062",
+      "number": 62,
+      "section_id": "home_pullups_S07",
+      "name": "Level 62 — Chest-to-bar Preparation",
+      "focus": "Chest-to-bar Preparation",
+      "exercises": [
+        {
+          "exercise_id": "chest_to_bar_assisted",
+          "name": "Assisted Chest-to-bar Pull-ups",
+          "sets": 3,
+          "target": {
+            "reps_per_set": 2,
+            "assistance": {
+              "mode": "variation",
+              "variation": "foot_or_band"
+            }
+          },
+          "technique_note": "Do not kip; controlled range"
+        },
+        {
+          "exercise_id": "strict_pullup",
+          "name": "Strict Pull-ups",
+          "sets": 3,
+          "target": {
+            "reps_per_set": 5
+          }
+        },
+        {
+          "exercise_id": "chinup",
+          "name": "Chin-ups",
+          "sets": 2,
+          "target": {
+            "reps_per_set": 5
+          }
+        },
+        {
+          "exercise_id": "dead_hang",
+          "name": "Dead Hang",
+          "sets": 2,
+          "target": {
+            "hold_seconds_per_set": 31
+          }
+        }
+      ],
+      "notes": "Progression assumes a safely installed pull-up bar and suitable assistance equipment. Some levels may take many weeks."
+    },
+    {
+      "id": "home_pullups_L063",
+      "number": 63,
+      "section_id": "home_pullups_S07",
+      "name": "Level 63 — Chest-to-bar Preparation",
+      "focus": "Chest-to-bar Preparation",
+      "exercises": [
+        {
+          "exercise_id": "chest_to_bar_assisted",
+          "name": "Assisted Chest-to-bar Pull-ups",
+          "sets": 3,
+          "target": {
+            "reps_per_set": 3,
+            "assistance": {
+              "mode": "variation",
+              "variation": "foot_or_band"
+            }
+          },
+          "technique_note": "Do not kip; controlled range"
+        },
+        {
+          "exercise_id": "strict_pullup",
+          "name": "Strict Pull-ups",
+          "sets": 3,
+          "target": {
+            "reps_per_set": 5
+          }
+        },
+        {
+          "exercise_id": "chinup",
+          "name": "Chin-ups",
+          "sets": 2,
+          "target": {
+            "reps_per_set": 5
+          }
+        },
+        {
+          "exercise_id": "dead_hang",
+          "name": "Dead Hang",
+          "sets": 2,
+          "target": {
+            "hold_seconds_per_set": 32
+          }
+        }
+      ],
+      "notes": "Progression assumes a safely installed pull-up bar and suitable assistance equipment. Some levels may take many weeks."
+    },
+    {
+      "id": "home_pullups_L064",
+      "number": 64,
+      "section_id": "home_pullups_S07",
+      "name": "Level 64 — Chest-to-bar Preparation",
+      "focus": "Chest-to-bar Preparation",
+      "exercises": [
+        {
+          "exercise_id": "chest_to_bar_assisted",
+          "name": "Assisted Chest-to-bar Pull-ups",
+          "sets": 3,
+          "target": {
+            "reps_per_set": 3,
+            "assistance": {
+              "mode": "variation",
+              "variation": "foot_or_band"
+            }
+          },
+          "technique_note": "Do not kip; controlled range"
+        },
+        {
+          "exercise_id": "strict_pullup",
+          "name": "Strict Pull-ups",
+          "sets": 3,
+          "target": {
+            "reps_per_set": 6
+          }
+        },
+        {
+          "exercise_id": "chinup",
+          "name": "Chin-ups",
+          "sets": 2,
+          "target": {
+            "reps_per_set": 6
+          }
+        },
+        {
+          "exercise_id": "dead_hang",
+          "name": "Dead Hang",
+          "sets": 2,
+          "target": {
+            "hold_seconds_per_set": 33
+          }
+        }
+      ],
+      "notes": "Progression assumes a safely installed pull-up bar and suitable assistance equipment. Some levels may take many weeks."
+    },
+    {
+      "id": "home_pullups_L065",
+      "number": 65,
+      "section_id": "home_pullups_S07",
+      "name": "Level 65 — Chest-to-bar Preparation",
+      "focus": "Chest-to-bar Preparation",
+      "exercises": [
+        {
+          "exercise_id": "chest_to_bar_assisted",
+          "name": "Assisted Chest-to-bar Pull-ups",
+          "sets": 3,
+          "target": {
+            "reps_per_set": 4,
+            "assistance": {
+              "mode": "variation",
+              "variation": "foot_or_band"
+            }
+          },
+          "technique_note": "Do not kip; controlled range"
+        },
+        {
+          "exercise_id": "strict_pullup",
+          "name": "Strict Pull-ups",
+          "sets": 3,
+          "target": {
+            "reps_per_set": 6
+          }
+        },
+        {
+          "exercise_id": "chinup",
+          "name": "Chin-ups",
+          "sets": 2,
+          "target": {
+            "reps_per_set": 6
+          }
+        },
+        {
+          "exercise_id": "dead_hang",
+          "name": "Dead Hang",
+          "sets": 2,
+          "target": {
+            "hold_seconds_per_set": 34
+          }
+        }
+      ],
+      "notes": "Progression assumes a safely installed pull-up bar and suitable assistance equipment. Some levels may take many weeks."
+    },
+    {
+      "id": "home_pullups_L066",
+      "number": 66,
+      "section_id": "home_pullups_S07",
+      "name": "Level 66 — Chest-to-bar Preparation",
+      "focus": "Chest-to-bar Preparation",
+      "exercises": [
+        {
+          "exercise_id": "chest_to_bar_assisted",
+          "name": "Assisted Chest-to-bar Pull-ups",
+          "sets": 3,
+          "target": {
+            "reps_per_set": 4,
+            "assistance": {
+              "mode": "variation",
+              "variation": "foot_or_band"
+            }
+          },
+          "technique_note": "Do not kip; controlled range"
+        },
+        {
+          "exercise_id": "strict_pullup",
+          "name": "Strict Pull-ups",
+          "sets": 3,
+          "target": {
+            "reps_per_set": 6
+          }
+        },
+        {
+          "exercise_id": "chinup",
+          "name": "Chin-ups",
+          "sets": 2,
+          "target": {
+            "reps_per_set": 6
+          }
+        },
+        {
+          "exercise_id": "dead_hang",
+          "name": "Dead Hang",
+          "sets": 2,
+          "target": {
+            "hold_seconds_per_set": 35
+          }
+        }
+      ],
+      "notes": "Progression assumes a safely installed pull-up bar and suitable assistance equipment. Some levels may take many weeks."
+    },
+    {
+      "id": "home_pullups_L067",
+      "number": 67,
+      "section_id": "home_pullups_S07",
+      "name": "Level 67 — Chest-to-bar Preparation",
+      "focus": "Chest-to-bar Preparation",
+      "exercises": [
+        {
+          "exercise_id": "chest_to_bar_assisted",
+          "name": "Assisted Chest-to-bar Pull-ups",
+          "sets": 3,
+          "target": {
+            "reps_per_set": 5,
+            "assistance": {
+              "mode": "variation",
+              "variation": "foot_or_band"
+            }
+          },
+          "technique_note": "Do not kip; controlled range"
+        },
+        {
+          "exercise_id": "strict_pullup",
+          "name": "Strict Pull-ups",
+          "sets": 3,
+          "target": {
+            "reps_per_set": 7
+          }
+        },
+        {
+          "exercise_id": "chinup",
+          "name": "Chin-ups",
+          "sets": 2,
+          "target": {
+            "reps_per_set": 7
+          }
+        },
+        {
+          "exercise_id": "dead_hang",
+          "name": "Dead Hang",
+          "sets": 2,
+          "target": {
+            "hold_seconds_per_set": 36
+          }
+        }
+      ],
+      "notes": "Progression assumes a safely installed pull-up bar and suitable assistance equipment. Some levels may take many weeks."
+    },
+    {
+      "id": "home_pullups_L068",
+      "number": 68,
+      "section_id": "home_pullups_S07",
+      "name": "Level 68 — Chest-to-bar Preparation",
+      "focus": "Chest-to-bar Preparation",
+      "exercises": [
+        {
+          "exercise_id": "chest_to_bar_assisted",
+          "name": "Assisted Chest-to-bar Pull-ups",
+          "sets": 3,
+          "target": {
+            "reps_per_set": 5,
+            "assistance": {
+              "mode": "variation",
+              "variation": "foot_or_band"
+            }
+          },
+          "technique_note": "Do not kip; controlled range"
+        },
+        {
+          "exercise_id": "strict_pullup",
+          "name": "Strict Pull-ups",
+          "sets": 3,
+          "target": {
+            "reps_per_set": 7
+          }
+        },
+        {
+          "exercise_id": "chinup",
+          "name": "Chin-ups",
+          "sets": 2,
+          "target": {
+            "reps_per_set": 7
+          }
+        },
+        {
+          "exercise_id": "dead_hang",
+          "name": "Dead Hang",
+          "sets": 2,
+          "target": {
+            "hold_seconds_per_set": 37
+          }
+        }
+      ],
+      "notes": "Progression assumes a safely installed pull-up bar and suitable assistance equipment. Some levels may take many weeks."
+    },
+    {
+      "id": "home_pullups_L069",
+      "number": 69,
+      "section_id": "home_pullups_S07",
+      "name": "Level 69 — Chest-to-bar Preparation",
+      "focus": "Chest-to-bar Preparation",
+      "exercises": [
+        {
+          "exercise_id": "chest_to_bar_assisted",
+          "name": "Assisted Chest-to-bar Pull-ups",
+          "sets": 3,
+          "target": {
+            "reps_per_set": 6,
+            "assistance": {
+              "mode": "variation",
+              "variation": "foot_or_band"
+            }
+          },
+          "technique_note": "Do not kip; controlled range"
+        },
+        {
+          "exercise_id": "strict_pullup",
+          "name": "Strict Pull-ups",
+          "sets": 3,
+          "target": {
+            "reps_per_set": 7
+          }
+        },
+        {
+          "exercise_id": "chinup",
+          "name": "Chin-ups",
+          "sets": 2,
+          "target": {
+            "reps_per_set": 7
+          }
+        },
+        {
+          "exercise_id": "dead_hang",
+          "name": "Dead Hang",
+          "sets": 2,
+          "target": {
+            "hold_seconds_per_set": 38
+          }
+        }
+      ],
+      "notes": "Progression assumes a safely installed pull-up bar and suitable assistance equipment. Some levels may take many weeks."
+    },
+    {
+      "id": "home_pullups_L070",
+      "number": 70,
+      "section_id": "home_pullups_S07",
+      "name": "Level 70 — Chest-to-bar Preparation",
+      "focus": "Chest-to-bar Preparation",
+      "exercises": [
+        {
+          "exercise_id": "chest_to_bar_assisted",
+          "name": "Assisted Chest-to-bar Pull-ups",
+          "sets": 3,
+          "target": {
+            "reps_per_set": 6,
+            "assistance": {
+              "mode": "variation",
+              "variation": "foot_or_band"
+            }
+          },
+          "technique_note": "Do not kip; controlled range"
+        },
+        {
+          "exercise_id": "strict_pullup",
+          "name": "Strict Pull-ups",
+          "sets": 3,
+          "target": {
+            "reps_per_set": 8
+          }
+        },
+        {
+          "exercise_id": "chinup",
+          "name": "Chin-ups",
+          "sets": 2,
+          "target": {
+            "reps_per_set": 8
+          }
+        },
+        {
+          "exercise_id": "dead_hang",
+          "name": "Dead Hang",
+          "sets": 2,
+          "target": {
+            "hold_seconds_per_set": 39
+          }
+        }
+      ],
+      "notes": "Progression assumes a safely installed pull-up bar and suitable assistance equipment. Some levels may take many weeks."
+    },
+    {
+      "id": "home_pullups_L071",
+      "number": 71,
+      "section_id": "home_pullups_S08",
+      "name": "Level 71 — Advanced Pulling",
+      "focus": "Advanced Pulling",
+      "exercises": [
+        {
+          "exercise_id": "chest_to_bar_pullup",
+          "name": "Chest-to-bar Pull-ups",
+          "sets": 3,
+          "target": {
+            "reps_per_set": 2
+          },
+          "technique_note": "No kip"
+        },
+        {
+          "exercise_id": "strict_pullup",
+          "name": "Strict Pull-ups",
+          "sets": 2,
+          "target": {
+            "reps_per_set": 6
+          }
+        },
+        {
+          "exercise_id": "chinup",
+          "name": "Chin-ups",
+          "sets": 2,
+          "target": {
+            "reps_per_set": 5
+          }
+        },
+        {
+          "exercise_id": "scapular_pullup",
+          "name": "Scapular Pull-ups",
+          "sets": 2,
+          "target": {
+            "reps_per_set": 10
+          }
+        }
+      ],
+      "notes": "Progression assumes a safely installed pull-up bar and suitable assistance equipment. Some levels may take many weeks."
+    },
+    {
+      "id": "home_pullups_L072",
+      "number": 72,
+      "section_id": "home_pullups_S08",
+      "name": "Level 72 — Advanced Pulling",
+      "focus": "Advanced Pulling",
+      "exercises": [
+        {
+          "exercise_id": "chest_to_bar_pullup",
+          "name": "Chest-to-bar Pull-ups",
+          "sets": 3,
+          "target": {
+            "reps_per_set": 2
+          },
+          "technique_note": "No kip"
+        },
+        {
+          "exercise_id": "strict_pullup",
+          "name": "Strict Pull-ups",
+          "sets": 2,
+          "target": {
+            "reps_per_set": 6
+          }
+        },
+        {
+          "exercise_id": "chinup",
+          "name": "Chin-ups",
+          "sets": 2,
+          "target": {
+            "reps_per_set": 5
+          }
+        },
+        {
+          "exercise_id": "scapular_pullup",
+          "name": "Scapular Pull-ups",
+          "sets": 2,
+          "target": {
+            "reps_per_set": 10
+          }
+        }
+      ],
+      "notes": "Progression assumes a safely installed pull-up bar and suitable assistance equipment. Some levels may take many weeks."
+    },
+    {
+      "id": "home_pullups_L073",
+      "number": 73,
+      "section_id": "home_pullups_S08",
+      "name": "Level 73 — Advanced Pulling",
+      "focus": "Advanced Pulling",
+      "exercises": [
+        {
+          "exercise_id": "chest_to_bar_pullup",
+          "name": "Chest-to-bar Pull-ups",
+          "sets": 3,
+          "target": {
+            "reps_per_set": 2
+          },
+          "technique_note": "No kip"
+        },
+        {
+          "exercise_id": "strict_pullup",
+          "name": "Strict Pull-ups",
+          "sets": 2,
+          "target": {
+            "reps_per_set": 6
+          }
+        },
+        {
+          "exercise_id": "chinup",
+          "name": "Chin-ups",
+          "sets": 2,
+          "target": {
+            "reps_per_set": 5
+          }
+        },
+        {
+          "exercise_id": "scapular_pullup",
+          "name": "Scapular Pull-ups",
+          "sets": 2,
+          "target": {
+            "reps_per_set": 10
+          }
+        }
+      ],
+      "notes": "Progression assumes a safely installed pull-up bar and suitable assistance equipment. Some levels may take many weeks."
+    },
+    {
+      "id": "home_pullups_L074",
+      "number": 74,
+      "section_id": "home_pullups_S08",
+      "name": "Level 74 — Advanced Pulling",
+      "focus": "Advanced Pulling",
+      "exercises": [
+        {
+          "exercise_id": "weighted_pullup",
+          "name": "Weighted Pull-ups",
+          "sets": 3,
+          "target": {
+            "reps_per_set": 3,
+            "load": {
+              "mode": "absolute_added_kg",
+              "kg": 2.5
+            }
+          },
+          "technique_note": "Only progress with strict pain-free reps; use secure weight belt"
+        },
+        {
+          "exercise_id": "strict_pullup",
+          "name": "Strict Pull-ups",
+          "sets": 2,
+          "target": {
+            "reps_per_set": 7
+          }
+        },
+        {
+          "exercise_id": "chinup",
+          "name": "Chin-ups",
+          "sets": 2,
+          "target": {
+            "reps_per_set": 6
+          }
+        },
+        {
+          "exercise_id": "scapular_pullup",
+          "name": "Scapular Pull-ups",
+          "sets": 2,
+          "target": {
+            "reps_per_set": 10
+          }
+        }
+      ],
+      "notes": "Progression assumes a safely installed pull-up bar and suitable assistance equipment. Some levels may take many weeks."
+    },
+    {
+      "id": "home_pullups_L075",
+      "number": 75,
+      "section_id": "home_pullups_S08",
+      "name": "Level 75 — Advanced Pulling",
+      "focus": "Advanced Pulling",
+      "exercises": [
+        {
+          "exercise_id": "weighted_pullup",
+          "name": "Weighted Pull-ups",
+          "sets": 3,
+          "target": {
+            "reps_per_set": 3,
+            "load": {
+              "mode": "absolute_added_kg",
+              "kg": 2.5
+            }
+          },
+          "technique_note": "Only progress with strict pain-free reps; use secure weight belt"
+        },
+        {
+          "exercise_id": "strict_pullup",
+          "name": "Strict Pull-ups",
+          "sets": 2,
+          "target": {
+            "reps_per_set": 7
+          }
+        },
+        {
+          "exercise_id": "chinup",
+          "name": "Chin-ups",
+          "sets": 2,
+          "target": {
+            "reps_per_set": 6
+          }
+        },
+        {
+          "exercise_id": "scapular_pullup",
+          "name": "Scapular Pull-ups",
+          "sets": 2,
+          "target": {
+            "reps_per_set": 10
+          }
+        }
+      ],
+      "notes": "Progression assumes a safely installed pull-up bar and suitable assistance equipment. Some levels may take many weeks."
+    },
+    {
+      "id": "home_pullups_L076",
+      "number": 76,
+      "section_id": "home_pullups_S08",
+      "name": "Level 76 — Advanced Pulling",
+      "focus": "Advanced Pulling",
+      "exercises": [
+        {
+          "exercise_id": "weighted_pullup",
+          "name": "Weighted Pull-ups",
+          "sets": 3,
+          "target": {
+            "reps_per_set": 3,
+            "load": {
+              "mode": "absolute_added_kg",
+              "kg": 2.5
+            }
+          },
+          "technique_note": "Only progress with strict pain-free reps; use secure weight belt"
+        },
+        {
+          "exercise_id": "strict_pullup",
+          "name": "Strict Pull-ups",
+          "sets": 2,
+          "target": {
+            "reps_per_set": 7
+          }
+        },
+        {
+          "exercise_id": "chinup",
+          "name": "Chin-ups",
+          "sets": 2,
+          "target": {
+            "reps_per_set": 6
+          }
+        },
+        {
+          "exercise_id": "scapular_pullup",
+          "name": "Scapular Pull-ups",
+          "sets": 2,
+          "target": {
+            "reps_per_set": 10
+          }
+        }
+      ],
+      "notes": "Progression assumes a safely installed pull-up bar and suitable assistance equipment. Some levels may take many weeks."
+    },
+    {
+      "id": "home_pullups_L077",
+      "number": 77,
+      "section_id": "home_pullups_S08",
+      "name": "Level 77 — Advanced Pulling",
+      "focus": "Advanced Pulling",
+      "exercises": [
+        {
+          "exercise_id": "weighted_pullup",
+          "name": "Weighted Pull-ups",
+          "sets": 3,
+          "target": {
+            "reps_per_set": 4,
+            "load": {
+              "mode": "absolute_added_kg",
+              "kg": 5
+            }
+          },
+          "technique_note": "Only progress with strict pain-free reps; use secure weight belt"
+        },
+        {
+          "exercise_id": "strict_pullup",
+          "name": "Strict Pull-ups",
+          "sets": 2,
+          "target": {
+            "reps_per_set": 8
+          }
+        },
+        {
+          "exercise_id": "chinup",
+          "name": "Chin-ups",
+          "sets": 2,
+          "target": {
+            "reps_per_set": 7
+          }
+        },
+        {
+          "exercise_id": "scapular_pullup",
+          "name": "Scapular Pull-ups",
+          "sets": 2,
+          "target": {
+            "reps_per_set": 10
+          }
+        }
+      ],
+      "notes": "Progression assumes a safely installed pull-up bar and suitable assistance equipment. Some levels may take many weeks."
+    },
+    {
+      "id": "home_pullups_L078",
+      "number": 78,
+      "section_id": "home_pullups_S08",
+      "name": "Level 78 — Advanced Pulling",
+      "focus": "Advanced Pulling",
+      "exercises": [
+        {
+          "exercise_id": "weighted_pullup",
+          "name": "Weighted Pull-ups",
+          "sets": 3,
+          "target": {
+            "reps_per_set": 4,
+            "load": {
+              "mode": "absolute_added_kg",
+              "kg": 5
+            }
+          },
+          "technique_note": "Only progress with strict pain-free reps; use secure weight belt"
+        },
+        {
+          "exercise_id": "strict_pullup",
+          "name": "Strict Pull-ups",
+          "sets": 2,
+          "target": {
+            "reps_per_set": 8
+          }
+        },
+        {
+          "exercise_id": "chinup",
+          "name": "Chin-ups",
+          "sets": 2,
+          "target": {
+            "reps_per_set": 7
+          }
+        },
+        {
+          "exercise_id": "scapular_pullup",
+          "name": "Scapular Pull-ups",
+          "sets": 2,
+          "target": {
+            "reps_per_set": 10
+          }
+        }
+      ],
+      "notes": "Progression assumes a safely installed pull-up bar and suitable assistance equipment. Some levels may take many weeks."
+    },
+    {
+      "id": "home_pullups_L079",
+      "number": 79,
+      "section_id": "home_pullups_S08",
+      "name": "Level 79 — Advanced Pulling",
+      "focus": "Advanced Pulling",
+      "exercises": [
+        {
+          "exercise_id": "weighted_pullup",
+          "name": "Weighted Pull-ups",
+          "sets": 3,
+          "target": {
+            "reps_per_set": 4,
+            "load": {
+              "mode": "absolute_added_kg",
+              "kg": 5
+            }
+          },
+          "technique_note": "Only progress with strict pain-free reps; use secure weight belt"
+        },
+        {
+          "exercise_id": "strict_pullup",
+          "name": "Strict Pull-ups",
+          "sets": 2,
+          "target": {
+            "reps_per_set": 8
+          }
+        },
+        {
+          "exercise_id": "chinup",
+          "name": "Chin-ups",
+          "sets": 2,
+          "target": {
+            "reps_per_set": 7
+          }
+        },
+        {
+          "exercise_id": "scapular_pullup",
+          "name": "Scapular Pull-ups",
+          "sets": 2,
+          "target": {
+            "reps_per_set": 10
+          }
+        }
+      ],
+      "notes": "Progression assumes a safely installed pull-up bar and suitable assistance equipment. Some levels may take many weeks."
+    },
+    {
+      "id": "home_pullups_L080",
+      "number": 80,
+      "section_id": "home_pullups_S08",
+      "name": "Level 80 — Advanced Pulling",
+      "focus": "Advanced Pulling",
+      "exercises": [
+        {
+          "exercise_id": "weighted_pullup",
+          "name": "Weighted Pull-ups",
+          "sets": 3,
+          "target": {
+            "reps_per_set": 5,
+            "load": {
+              "mode": "absolute_added_kg",
+              "kg": 5
+            }
+          },
+          "technique_note": "Only progress with strict pain-free reps; use secure weight belt"
+        },
+        {
+          "exercise_id": "strict_pullup",
+          "name": "Strict Pull-ups",
+          "sets": 2,
+          "target": {
+            "reps_per_set": 9
+          }
+        },
+        {
+          "exercise_id": "chinup",
+          "name": "Chin-ups",
+          "sets": 2,
+          "target": {
+            "reps_per_set": 8
+          }
+        },
+        {
+          "exercise_id": "scapular_pullup",
+          "name": "Scapular Pull-ups",
+          "sets": 2,
+          "target": {
+            "reps_per_set": 10
+          }
+        }
+      ],
+      "notes": "Progression assumes a safely installed pull-up bar and suitable assistance equipment. Some levels may take many weeks."
+    }
+  ]
+}

@@ -1,0 +1,4332 @@
+{
+  "schema_version": 1,
+  "program_version": "3.0.0",
+  "track_id": "home_pushups",
+  "title": "Home Pushups",
+  "environment": "home",
+  "suggested_schedule": [
+    "monday",
+    "friday_optional_light"
+  ],
+  "level_count": 80,
+  "sections": [
+    {
+      "id": "home_pushups_S01",
+      "title": "Push-up Base",
+      "start_level": 1,
+      "end_level": 10
+    },
+    {
+      "id": "home_pushups_S02",
+      "title": "Diamond & Decline",
+      "start_level": 11,
+      "end_level": 20
+    },
+    {
+      "id": "home_pushups_S03",
+      "title": "Pike & Vertical Push",
+      "start_level": 21,
+      "end_level": 30
+    },
+    {
+      "id": "home_pushups_S04",
+      "title": "Pseudo Planche Strength",
+      "start_level": 31,
+      "end_level": 40
+    },
+    {
+      "id": "home_pushups_S05",
+      "title": "Handstand Wall Skills",
+      "start_level": 41,
+      "end_level": 50
+    },
+    {
+      "id": "home_pushups_S06",
+      "title": "Tuck Planche & HSPU Prep",
+      "start_level": 51,
+      "end_level": 60
+    },
+    {
+      "id": "home_pushups_S07",
+      "title": "Advanced Planche & HSPU",
+      "start_level": 61,
+      "end_level": 70
+    },
+    {
+      "id": "home_pushups_S08",
+      "title": "Elite Push & Balance",
+      "start_level": 71,
+      "end_level": 80
+    }
+  ],
+  "unlock_rule": {
+    "first_level_open": true,
+    "sequential": true,
+    "all_exercises_required": true,
+    "every_set_required": true,
+    "same_completed_attempt": true,
+    "failed_attempt_retry_full_level": true,
+    "no_cross_attempt_combining": true,
+    "workout_logging_unrestricted_outside_challenges": true
+  },
+  "levels": [
+    {
+      "id": "home_pushups_L001",
+      "number": 1,
+      "section_id": "home_pushups_S01",
+      "name": "Level 01 — Push-up Base",
+      "focus": "Push-up Base",
+      "exercises": [
+        {
+          "exercise_id": "standard_pushup",
+          "name": "Standard Push-ups",
+          "sets": 3,
+          "target": {
+            "reps_per_set": 8
+          }
+        },
+        {
+          "exercise_id": "close_pushup",
+          "name": "Close-grip Push-ups",
+          "sets": 2,
+          "target": {
+            "reps_per_set": 5
+          }
+        },
+        {
+          "exercise_id": "wide_pushup",
+          "name": "Wide Push-ups",
+          "sets": 2,
+          "target": {
+            "reps_per_set": 5
+          }
+        },
+        {
+          "exercise_id": "scapular_pushup",
+          "name": "Scapular Push-ups",
+          "sets": 2,
+          "target": {
+            "reps_per_set": 8
+          }
+        },
+        {
+          "exercise_id": "hollow_hold",
+          "name": "Hollow Body Hold",
+          "sets": 2,
+          "target": {
+            "hold_seconds_per_set": 15
+          },
+          "technique_note": "Log manually only when alignment, balance, and pain-free technique are maintained."
+        }
+      ],
+      "notes": "Full-session challenge: all prescribed sets must pass in one saved attempt. Use pain-free controlled form; rest/repeat rather than force progression. Advanced skills may take many months or longer."
+    },
+    {
+      "id": "home_pushups_L002",
+      "number": 2,
+      "section_id": "home_pushups_S01",
+      "name": "Level 02 — Push-up Base",
+      "focus": "Push-up Base",
+      "exercises": [
+        {
+          "exercise_id": "standard_pushup",
+          "name": "Standard Push-ups",
+          "sets": 3,
+          "target": {
+            "reps_per_set": 8
+          }
+        },
+        {
+          "exercise_id": "close_pushup",
+          "name": "Close-grip Push-ups",
+          "sets": 2,
+          "target": {
+            "reps_per_set": 5
+          }
+        },
+        {
+          "exercise_id": "wide_pushup",
+          "name": "Wide Push-ups",
+          "sets": 2,
+          "target": {
+            "reps_per_set": 5
+          }
+        },
+        {
+          "exercise_id": "scapular_pushup",
+          "name": "Scapular Push-ups",
+          "sets": 2,
+          "target": {
+            "reps_per_set": 8
+          }
+        },
+        {
+          "exercise_id": "hollow_hold",
+          "name": "Hollow Body Hold",
+          "sets": 2,
+          "target": {
+            "hold_seconds_per_set": 16
+          },
+          "technique_note": "Log manually only when alignment, balance, and pain-free technique are maintained."
+        }
+      ],
+      "notes": "Full-session challenge: all prescribed sets must pass in one saved attempt. Use pain-free controlled form; rest/repeat rather than force progression. Advanced skills may take many months or longer."
+    },
+    {
+      "id": "home_pushups_L003",
+      "number": 3,
+      "section_id": "home_pushups_S01",
+      "name": "Level 03 — Push-up Base",
+      "focus": "Push-up Base",
+      "exercises": [
+        {
+          "exercise_id": "standard_pushup",
+          "name": "Standard Push-ups",
+          "sets": 3,
+          "target": {
+            "reps_per_set": 9
+          }
+        },
+        {
+          "exercise_id": "close_pushup",
+          "name": "Close-grip Push-ups",
+          "sets": 2,
+          "target": {
+            "reps_per_set": 6
+          }
+        },
+        {
+          "exercise_id": "wide_pushup",
+          "name": "Wide Push-ups",
+          "sets": 2,
+          "target": {
+            "reps_per_set": 6
+          }
+        },
+        {
+          "exercise_id": "scapular_pushup",
+          "name": "Scapular Push-ups",
+          "sets": 2,
+          "target": {
+            "reps_per_set": 9
+          }
+        },
+        {
+          "exercise_id": "hollow_hold",
+          "name": "Hollow Body Hold",
+          "sets": 2,
+          "target": {
+            "hold_seconds_per_set": 17
+          },
+          "technique_note": "Log manually only when alignment, balance, and pain-free technique are maintained."
+        }
+      ],
+      "notes": "Full-session challenge: all prescribed sets must pass in one saved attempt. Use pain-free controlled form; rest/repeat rather than force progression. Advanced skills may take many months or longer."
+    },
+    {
+      "id": "home_pushups_L004",
+      "number": 4,
+      "section_id": "home_pushups_S01",
+      "name": "Level 04 — Push-up Base",
+      "focus": "Push-up Base",
+      "exercises": [
+        {
+          "exercise_id": "standard_pushup",
+          "name": "Standard Push-ups",
+          "sets": 3,
+          "target": {
+            "reps_per_set": 9
+          }
+        },
+        {
+          "exercise_id": "close_pushup",
+          "name": "Close-grip Push-ups",
+          "sets": 2,
+          "target": {
+            "reps_per_set": 6
+          }
+        },
+        {
+          "exercise_id": "wide_pushup",
+          "name": "Wide Push-ups",
+          "sets": 2,
+          "target": {
+            "reps_per_set": 6
+          }
+        },
+        {
+          "exercise_id": "scapular_pushup",
+          "name": "Scapular Push-ups",
+          "sets": 2,
+          "target": {
+            "reps_per_set": 9
+          }
+        },
+        {
+          "exercise_id": "hollow_hold",
+          "name": "Hollow Body Hold",
+          "sets": 2,
+          "target": {
+            "hold_seconds_per_set": 18
+          },
+          "technique_note": "Log manually only when alignment, balance, and pain-free technique are maintained."
+        }
+      ],
+      "notes": "Full-session challenge: all prescribed sets must pass in one saved attempt. Use pain-free controlled form; rest/repeat rather than force progression. Advanced skills may take many months or longer."
+    },
+    {
+      "id": "home_pushups_L005",
+      "number": 5,
+      "section_id": "home_pushups_S01",
+      "name": "Level 05 — Push-up Base",
+      "focus": "Push-up Base",
+      "exercises": [
+        {
+          "exercise_id": "standard_pushup",
+          "name": "Standard Push-ups",
+          "sets": 3,
+          "target": {
+            "reps_per_set": 10
+          }
+        },
+        {
+          "exercise_id": "close_pushup",
+          "name": "Close-grip Push-ups",
+          "sets": 2,
+          "target": {
+            "reps_per_set": 6
+          }
+        },
+        {
+          "exercise_id": "wide_pushup",
+          "name": "Wide Push-ups",
+          "sets": 2,
+          "target": {
+            "reps_per_set": 6
+          }
+        },
+        {
+          "exercise_id": "scapular_pushup",
+          "name": "Scapular Push-ups",
+          "sets": 2,
+          "target": {
+            "reps_per_set": 10
+          }
+        },
+        {
+          "exercise_id": "hollow_hold",
+          "name": "Hollow Body Hold",
+          "sets": 2,
+          "target": {
+            "hold_seconds_per_set": 19
+          },
+          "technique_note": "Log manually only when alignment, balance, and pain-free technique are maintained."
+        }
+      ],
+      "notes": "Full-session challenge: all prescribed sets must pass in one saved attempt. Use pain-free controlled form; rest/repeat rather than force progression. Advanced skills may take many months or longer."
+    },
+    {
+      "id": "home_pushups_L006",
+      "number": 6,
+      "section_id": "home_pushups_S01",
+      "name": "Level 06 — Push-up Base",
+      "focus": "Push-up Base",
+      "exercises": [
+        {
+          "exercise_id": "standard_pushup",
+          "name": "Standard Push-ups",
+          "sets": 3,
+          "target": {
+            "reps_per_set": 10
+          }
+        },
+        {
+          "exercise_id": "close_pushup",
+          "name": "Close-grip Push-ups",
+          "sets": 2,
+          "target": {
+            "reps_per_set": 7
+          }
+        },
+        {
+          "exercise_id": "wide_pushup",
+          "name": "Wide Push-ups",
+          "sets": 2,
+          "target": {
+            "reps_per_set": 7
+          }
+        },
+        {
+          "exercise_id": "scapular_pushup",
+          "name": "Scapular Push-ups",
+          "sets": 2,
+          "target": {
+            "reps_per_set": 10
+          }
+        },
+        {
+          "exercise_id": "hollow_hold",
+          "name": "Hollow Body Hold",
+          "sets": 2,
+          "target": {
+            "hold_seconds_per_set": 21
+          },
+          "technique_note": "Log manually only when alignment, balance, and pain-free technique are maintained."
+        }
+      ],
+      "notes": "Full-session challenge: all prescribed sets must pass in one saved attempt. Use pain-free controlled form; rest/repeat rather than force progression. Advanced skills may take many months or longer."
+    },
+    {
+      "id": "home_pushups_L007",
+      "number": 7,
+      "section_id": "home_pushups_S01",
+      "name": "Level 07 — Push-up Base",
+      "focus": "Push-up Base",
+      "exercises": [
+        {
+          "exercise_id": "standard_pushup",
+          "name": "Standard Push-ups",
+          "sets": 3,
+          "target": {
+            "reps_per_set": 11
+          }
+        },
+        {
+          "exercise_id": "close_pushup",
+          "name": "Close-grip Push-ups",
+          "sets": 2,
+          "target": {
+            "reps_per_set": 7
+          }
+        },
+        {
+          "exercise_id": "wide_pushup",
+          "name": "Wide Push-ups",
+          "sets": 2,
+          "target": {
+            "reps_per_set": 7
+          }
+        },
+        {
+          "exercise_id": "scapular_pushup",
+          "name": "Scapular Push-ups",
+          "sets": 2,
+          "target": {
+            "reps_per_set": 11
+          }
+        },
+        {
+          "exercise_id": "hollow_hold",
+          "name": "Hollow Body Hold",
+          "sets": 2,
+          "target": {
+            "hold_seconds_per_set": 22
+          },
+          "technique_note": "Log manually only when alignment, balance, and pain-free technique are maintained."
+        }
+      ],
+      "notes": "Full-session challenge: all prescribed sets must pass in one saved attempt. Use pain-free controlled form; rest/repeat rather than force progression. Advanced skills may take many months or longer."
+    },
+    {
+      "id": "home_pushups_L008",
+      "number": 8,
+      "section_id": "home_pushups_S01",
+      "name": "Level 08 — Push-up Base",
+      "focus": "Push-up Base",
+      "exercises": [
+        {
+          "exercise_id": "standard_pushup",
+          "name": "Standard Push-ups",
+          "sets": 3,
+          "target": {
+            "reps_per_set": 11
+          }
+        },
+        {
+          "exercise_id": "close_pushup",
+          "name": "Close-grip Push-ups",
+          "sets": 2,
+          "target": {
+            "reps_per_set": 7
+          }
+        },
+        {
+          "exercise_id": "wide_pushup",
+          "name": "Wide Push-ups",
+          "sets": 2,
+          "target": {
+            "reps_per_set": 7
+          }
+        },
+        {
+          "exercise_id": "scapular_pushup",
+          "name": "Scapular Push-ups",
+          "sets": 2,
+          "target": {
+            "reps_per_set": 11
+          }
+        },
+        {
+          "exercise_id": "hollow_hold",
+          "name": "Hollow Body Hold",
+          "sets": 2,
+          "target": {
+            "hold_seconds_per_set": 23
+          },
+          "technique_note": "Log manually only when alignment, balance, and pain-free technique are maintained."
+        }
+      ],
+      "notes": "Full-session challenge: all prescribed sets must pass in one saved attempt. Use pain-free controlled form; rest/repeat rather than force progression. Advanced skills may take many months or longer."
+    },
+    {
+      "id": "home_pushups_L009",
+      "number": 9,
+      "section_id": "home_pushups_S01",
+      "name": "Level 09 — Push-up Base",
+      "focus": "Push-up Base",
+      "exercises": [
+        {
+          "exercise_id": "standard_pushup",
+          "name": "Standard Push-ups",
+          "sets": 3,
+          "target": {
+            "reps_per_set": 12
+          }
+        },
+        {
+          "exercise_id": "close_pushup",
+          "name": "Close-grip Push-ups",
+          "sets": 2,
+          "target": {
+            "reps_per_set": 8
+          }
+        },
+        {
+          "exercise_id": "wide_pushup",
+          "name": "Wide Push-ups",
+          "sets": 2,
+          "target": {
+            "reps_per_set": 8
+          }
+        },
+        {
+          "exercise_id": "scapular_pushup",
+          "name": "Scapular Push-ups",
+          "sets": 2,
+          "target": {
+            "reps_per_set": 12
+          }
+        },
+        {
+          "exercise_id": "hollow_hold",
+          "name": "Hollow Body Hold",
+          "sets": 2,
+          "target": {
+            "hold_seconds_per_set": 24
+          },
+          "technique_note": "Log manually only when alignment, balance, and pain-free technique are maintained."
+        }
+      ],
+      "notes": "Full-session challenge: all prescribed sets must pass in one saved attempt. Use pain-free controlled form; rest/repeat rather than force progression. Advanced skills may take many months or longer."
+    },
+    {
+      "id": "home_pushups_L010",
+      "number": 10,
+      "section_id": "home_pushups_S01",
+      "name": "Level 10 — Push-up Base",
+      "focus": "Push-up Base",
+      "exercises": [
+        {
+          "exercise_id": "standard_pushup",
+          "name": "Standard Push-ups",
+          "sets": 3,
+          "target": {
+            "reps_per_set": 12
+          }
+        },
+        {
+          "exercise_id": "close_pushup",
+          "name": "Close-grip Push-ups",
+          "sets": 2,
+          "target": {
+            "reps_per_set": 8
+          }
+        },
+        {
+          "exercise_id": "wide_pushup",
+          "name": "Wide Push-ups",
+          "sets": 2,
+          "target": {
+            "reps_per_set": 8
+          }
+        },
+        {
+          "exercise_id": "scapular_pushup",
+          "name": "Scapular Push-ups",
+          "sets": 2,
+          "target": {
+            "reps_per_set": 12
+          }
+        },
+        {
+          "exercise_id": "hollow_hold",
+          "name": "Hollow Body Hold",
+          "sets": 2,
+          "target": {
+            "hold_seconds_per_set": 25
+          },
+          "technique_note": "Log manually only when alignment, balance, and pain-free technique are maintained."
+        }
+      ],
+      "notes": "Full-session challenge: all prescribed sets must pass in one saved attempt. Use pain-free controlled form; rest/repeat rather than force progression. Advanced skills may take many months or longer."
+    },
+    {
+      "id": "home_pushups_L011",
+      "number": 11,
+      "section_id": "home_pushups_S02",
+      "name": "Level 11 — Diamond & Decline",
+      "focus": "Diamond & Decline",
+      "exercises": [
+        {
+          "exercise_id": "diamond_pushup",
+          "name": "Diamond Push-ups",
+          "sets": 3,
+          "target": {
+            "reps_per_set": 4
+          }
+        },
+        {
+          "exercise_id": "decline_pushup",
+          "name": "Low Decline Push-ups",
+          "sets": 2,
+          "target": {
+            "reps_per_set": 5
+          },
+          "technique_note": "Low, secure step; do not chase unnecessary height."
+        },
+        {
+          "exercise_id": "tempo_pushup",
+          "name": "Slow Tempo Push-ups",
+          "sets": 2,
+          "target": {
+            "reps_per_set": 5
+          }
+        },
+        {
+          "exercise_id": "standard_pushup",
+          "name": "Standard Push-ups",
+          "sets": 2,
+          "target": {
+            "reps_per_set": 10
+          }
+        },
+        {
+          "exercise_id": "hollow_hold",
+          "name": "Hollow Body Hold",
+          "sets": 2,
+          "target": {
+            "hold_seconds_per_set": 20
+          },
+          "technique_note": "Log manually only when alignment, balance, and pain-free technique are maintained."
+        }
+      ],
+      "notes": "Full-session challenge: all prescribed sets must pass in one saved attempt. Use pain-free controlled form; rest/repeat rather than force progression. Advanced skills may take many months or longer."
+    },
+    {
+      "id": "home_pushups_L012",
+      "number": 12,
+      "section_id": "home_pushups_S02",
+      "name": "Level 12 — Diamond & Decline",
+      "focus": "Diamond & Decline",
+      "exercises": [
+        {
+          "exercise_id": "diamond_pushup",
+          "name": "Diamond Push-ups",
+          "sets": 3,
+          "target": {
+            "reps_per_set": 5
+          }
+        },
+        {
+          "exercise_id": "decline_pushup",
+          "name": "Low Decline Push-ups",
+          "sets": 2,
+          "target": {
+            "reps_per_set": 6
+          },
+          "technique_note": "Low, secure step; do not chase unnecessary height."
+        },
+        {
+          "exercise_id": "tempo_pushup",
+          "name": "Slow Tempo Push-ups",
+          "sets": 2,
+          "target": {
+            "reps_per_set": 5
+          }
+        },
+        {
+          "exercise_id": "standard_pushup",
+          "name": "Standard Push-ups",
+          "sets": 2,
+          "target": {
+            "reps_per_set": 10
+          }
+        },
+        {
+          "exercise_id": "hollow_hold",
+          "name": "Hollow Body Hold",
+          "sets": 2,
+          "target": {
+            "hold_seconds_per_set": 21
+          },
+          "technique_note": "Log manually only when alignment, balance, and pain-free technique are maintained."
+        }
+      ],
+      "notes": "Full-session challenge: all prescribed sets must pass in one saved attempt. Use pain-free controlled form; rest/repeat rather than force progression. Advanced skills may take many months or longer."
+    },
+    {
+      "id": "home_pushups_L013",
+      "number": 13,
+      "section_id": "home_pushups_S02",
+      "name": "Level 13 — Diamond & Decline",
+      "focus": "Diamond & Decline",
+      "exercises": [
+        {
+          "exercise_id": "diamond_pushup",
+          "name": "Diamond Push-ups",
+          "sets": 3,
+          "target": {
+            "reps_per_set": 5
+          }
+        },
+        {
+          "exercise_id": "decline_pushup",
+          "name": "Low Decline Push-ups",
+          "sets": 2,
+          "target": {
+            "reps_per_set": 6
+          },
+          "technique_note": "Low, secure step; do not chase unnecessary height."
+        },
+        {
+          "exercise_id": "tempo_pushup",
+          "name": "Slow Tempo Push-ups",
+          "sets": 2,
+          "target": {
+            "reps_per_set": 6
+          }
+        },
+        {
+          "exercise_id": "standard_pushup",
+          "name": "Standard Push-ups",
+          "sets": 2,
+          "target": {
+            "reps_per_set": 11
+          }
+        },
+        {
+          "exercise_id": "hollow_hold",
+          "name": "Hollow Body Hold",
+          "sets": 2,
+          "target": {
+            "hold_seconds_per_set": 22
+          },
+          "technique_note": "Log manually only when alignment, balance, and pain-free technique are maintained."
+        }
+      ],
+      "notes": "Full-session challenge: all prescribed sets must pass in one saved attempt. Use pain-free controlled form; rest/repeat rather than force progression. Advanced skills may take many months or longer."
+    },
+    {
+      "id": "home_pushups_L014",
+      "number": 14,
+      "section_id": "home_pushups_S02",
+      "name": "Level 14 — Diamond & Decline",
+      "focus": "Diamond & Decline",
+      "exercises": [
+        {
+          "exercise_id": "diamond_pushup",
+          "name": "Diamond Push-ups",
+          "sets": 3,
+          "target": {
+            "reps_per_set": 6
+          }
+        },
+        {
+          "exercise_id": "decline_pushup",
+          "name": "Low Decline Push-ups",
+          "sets": 2,
+          "target": {
+            "reps_per_set": 7
+          },
+          "technique_note": "Low, secure step; do not chase unnecessary height."
+        },
+        {
+          "exercise_id": "tempo_pushup",
+          "name": "Slow Tempo Push-ups",
+          "sets": 2,
+          "target": {
+            "reps_per_set": 6
+          }
+        },
+        {
+          "exercise_id": "standard_pushup",
+          "name": "Standard Push-ups",
+          "sets": 2,
+          "target": {
+            "reps_per_set": 11
+          }
+        },
+        {
+          "exercise_id": "hollow_hold",
+          "name": "Hollow Body Hold",
+          "sets": 2,
+          "target": {
+            "hold_seconds_per_set": 23
+          },
+          "technique_note": "Log manually only when alignment, balance, and pain-free technique are maintained."
+        }
+      ],
+      "notes": "Full-session challenge: all prescribed sets must pass in one saved attempt. Use pain-free controlled form; rest/repeat rather than force progression. Advanced skills may take many months or longer."
+    },
+    {
+      "id": "home_pushups_L015",
+      "number": 15,
+      "section_id": "home_pushups_S02",
+      "name": "Level 15 — Diamond & Decline",
+      "focus": "Diamond & Decline",
+      "exercises": [
+        {
+          "exercise_id": "diamond_pushup",
+          "name": "Diamond Push-ups",
+          "sets": 3,
+          "target": {
+            "reps_per_set": 6
+          }
+        },
+        {
+          "exercise_id": "decline_pushup",
+          "name": "Low Decline Push-ups",
+          "sets": 2,
+          "target": {
+            "reps_per_set": 7
+          },
+          "technique_note": "Low, secure step; do not chase unnecessary height."
+        },
+        {
+          "exercise_id": "tempo_pushup",
+          "name": "Slow Tempo Push-ups",
+          "sets": 2,
+          "target": {
+            "reps_per_set": 6
+          }
+        },
+        {
+          "exercise_id": "standard_pushup",
+          "name": "Standard Push-ups",
+          "sets": 2,
+          "target": {
+            "reps_per_set": 12
+          }
+        },
+        {
+          "exercise_id": "hollow_hold",
+          "name": "Hollow Body Hold",
+          "sets": 2,
+          "target": {
+            "hold_seconds_per_set": 24
+          },
+          "technique_note": "Log manually only when alignment, balance, and pain-free technique are maintained."
+        }
+      ],
+      "notes": "Full-session challenge: all prescribed sets must pass in one saved attempt. Use pain-free controlled form; rest/repeat rather than force progression. Advanced skills may take many months or longer."
+    },
+    {
+      "id": "home_pushups_L016",
+      "number": 16,
+      "section_id": "home_pushups_S02",
+      "name": "Level 16 — Diamond & Decline",
+      "focus": "Diamond & Decline",
+      "exercises": [
+        {
+          "exercise_id": "diamond_pushup",
+          "name": "Diamond Push-ups",
+          "sets": 3,
+          "target": {
+            "reps_per_set": 7
+          }
+        },
+        {
+          "exercise_id": "decline_pushup",
+          "name": "Low Decline Push-ups",
+          "sets": 2,
+          "target": {
+            "reps_per_set": 8
+          },
+          "technique_note": "Low, secure step; do not chase unnecessary height."
+        },
+        {
+          "exercise_id": "tempo_pushup",
+          "name": "Slow Tempo Push-ups",
+          "sets": 2,
+          "target": {
+            "reps_per_set": 7
+          }
+        },
+        {
+          "exercise_id": "standard_pushup",
+          "name": "Standard Push-ups",
+          "sets": 2,
+          "target": {
+            "reps_per_set": 12
+          }
+        },
+        {
+          "exercise_id": "hollow_hold",
+          "name": "Hollow Body Hold",
+          "sets": 2,
+          "target": {
+            "hold_seconds_per_set": 26
+          },
+          "technique_note": "Log manually only when alignment, balance, and pain-free technique are maintained."
+        }
+      ],
+      "notes": "Full-session challenge: all prescribed sets must pass in one saved attempt. Use pain-free controlled form; rest/repeat rather than force progression. Advanced skills may take many months or longer."
+    },
+    {
+      "id": "home_pushups_L017",
+      "number": 17,
+      "section_id": "home_pushups_S02",
+      "name": "Level 17 — Diamond & Decline",
+      "focus": "Diamond & Decline",
+      "exercises": [
+        {
+          "exercise_id": "diamond_pushup",
+          "name": "Diamond Push-ups",
+          "sets": 3,
+          "target": {
+            "reps_per_set": 7
+          }
+        },
+        {
+          "exercise_id": "decline_pushup",
+          "name": "Low Decline Push-ups",
+          "sets": 2,
+          "target": {
+            "reps_per_set": 8
+          },
+          "technique_note": "Low, secure step; do not chase unnecessary height."
+        },
+        {
+          "exercise_id": "tempo_pushup",
+          "name": "Slow Tempo Push-ups",
+          "sets": 2,
+          "target": {
+            "reps_per_set": 7
+          }
+        },
+        {
+          "exercise_id": "standard_pushup",
+          "name": "Standard Push-ups",
+          "sets": 2,
+          "target": {
+            "reps_per_set": 13
+          }
+        },
+        {
+          "exercise_id": "hollow_hold",
+          "name": "Hollow Body Hold",
+          "sets": 2,
+          "target": {
+            "hold_seconds_per_set": 27
+          },
+          "technique_note": "Log manually only when alignment, balance, and pain-free technique are maintained."
+        }
+      ],
+      "notes": "Full-session challenge: all prescribed sets must pass in one saved attempt. Use pain-free controlled form; rest/repeat rather than force progression. Advanced skills may take many months or longer."
+    },
+    {
+      "id": "home_pushups_L018",
+      "number": 18,
+      "section_id": "home_pushups_S02",
+      "name": "Level 18 — Diamond & Decline",
+      "focus": "Diamond & Decline",
+      "exercises": [
+        {
+          "exercise_id": "diamond_pushup",
+          "name": "Diamond Push-ups",
+          "sets": 3,
+          "target": {
+            "reps_per_set": 8
+          }
+        },
+        {
+          "exercise_id": "decline_pushup",
+          "name": "Low Decline Push-ups",
+          "sets": 2,
+          "target": {
+            "reps_per_set": 9
+          },
+          "technique_note": "Low, secure step; do not chase unnecessary height."
+        },
+        {
+          "exercise_id": "tempo_pushup",
+          "name": "Slow Tempo Push-ups",
+          "sets": 2,
+          "target": {
+            "reps_per_set": 7
+          }
+        },
+        {
+          "exercise_id": "standard_pushup",
+          "name": "Standard Push-ups",
+          "sets": 2,
+          "target": {
+            "reps_per_set": 13
+          }
+        },
+        {
+          "exercise_id": "hollow_hold",
+          "name": "Hollow Body Hold",
+          "sets": 2,
+          "target": {
+            "hold_seconds_per_set": 28
+          },
+          "technique_note": "Log manually only when alignment, balance, and pain-free technique are maintained."
+        }
+      ],
+      "notes": "Full-session challenge: all prescribed sets must pass in one saved attempt. Use pain-free controlled form; rest/repeat rather than force progression. Advanced skills may take many months or longer."
+    },
+    {
+      "id": "home_pushups_L019",
+      "number": 19,
+      "section_id": "home_pushups_S02",
+      "name": "Level 19 — Diamond & Decline",
+      "focus": "Diamond & Decline",
+      "exercises": [
+        {
+          "exercise_id": "diamond_pushup",
+          "name": "Diamond Push-ups",
+          "sets": 3,
+          "target": {
+            "reps_per_set": 8
+          }
+        },
+        {
+          "exercise_id": "decline_pushup",
+          "name": "Low Decline Push-ups",
+          "sets": 2,
+          "target": {
+            "reps_per_set": 9
+          },
+          "technique_note": "Low, secure step; do not chase unnecessary height."
+        },
+        {
+          "exercise_id": "tempo_pushup",
+          "name": "Slow Tempo Push-ups",
+          "sets": 2,
+          "target": {
+            "reps_per_set": 8
+          }
+        },
+        {
+          "exercise_id": "standard_pushup",
+          "name": "Standard Push-ups",
+          "sets": 2,
+          "target": {
+            "reps_per_set": 14
+          }
+        },
+        {
+          "exercise_id": "hollow_hold",
+          "name": "Hollow Body Hold",
+          "sets": 2,
+          "target": {
+            "hold_seconds_per_set": 29
+          },
+          "technique_note": "Log manually only when alignment, balance, and pain-free technique are maintained."
+        }
+      ],
+      "notes": "Full-session challenge: all prescribed sets must pass in one saved attempt. Use pain-free controlled form; rest/repeat rather than force progression. Advanced skills may take many months or longer."
+    },
+    {
+      "id": "home_pushups_L020",
+      "number": 20,
+      "section_id": "home_pushups_S02",
+      "name": "Level 20 — Diamond & Decline",
+      "focus": "Diamond & Decline",
+      "exercises": [
+        {
+          "exercise_id": "diamond_pushup",
+          "name": "Diamond Push-ups",
+          "sets": 3,
+          "target": {
+            "reps_per_set": 9
+          }
+        },
+        {
+          "exercise_id": "decline_pushup",
+          "name": "Low Decline Push-ups",
+          "sets": 2,
+          "target": {
+            "reps_per_set": 10
+          },
+          "technique_note": "Low, secure step; do not chase unnecessary height."
+        },
+        {
+          "exercise_id": "tempo_pushup",
+          "name": "Slow Tempo Push-ups",
+          "sets": 2,
+          "target": {
+            "reps_per_set": 8
+          }
+        },
+        {
+          "exercise_id": "standard_pushup",
+          "name": "Standard Push-ups",
+          "sets": 2,
+          "target": {
+            "reps_per_set": 14
+          }
+        },
+        {
+          "exercise_id": "hollow_hold",
+          "name": "Hollow Body Hold",
+          "sets": 2,
+          "target": {
+            "hold_seconds_per_set": 30
+          },
+          "technique_note": "Log manually only when alignment, balance, and pain-free technique are maintained."
+        }
+      ],
+      "notes": "Full-session challenge: all prescribed sets must pass in one saved attempt. Use pain-free controlled form; rest/repeat rather than force progression. Advanced skills may take many months or longer."
+    },
+    {
+      "id": "home_pushups_L021",
+      "number": 21,
+      "section_id": "home_pushups_S03",
+      "name": "Level 21 — Pike & Vertical Push",
+      "focus": "Pike & Vertical Push",
+      "exercises": [
+        {
+          "exercise_id": "pike_pushup",
+          "name": "Pike Push-ups",
+          "sets": 3,
+          "target": {
+            "reps_per_set": 3
+          }
+        },
+        {
+          "exercise_id": "decline_pushup",
+          "name": "Decline Push-ups",
+          "sets": 2,
+          "target": {
+            "reps_per_set": 6
+          }
+        },
+        {
+          "exercise_id": "diamond_pushup",
+          "name": "Diamond Push-ups",
+          "sets": 2,
+          "target": {
+            "reps_per_set": 6
+          }
+        },
+        {
+          "exercise_id": "pseudo_planche_lean",
+          "name": "Planche Lean",
+          "sets": 2,
+          "target": {
+            "hold_seconds_per_set": 8
+          },
+          "technique_note": "Start with mild forward lean and locked elbows; stop if wrist pain."
+        },
+        {
+          "exercise_id": "scapular_pushup",
+          "name": "Scapular Push-ups",
+          "sets": 2,
+          "target": {
+            "reps_per_set": 10
+          }
+        }
+      ],
+      "notes": "Full-session challenge: all prescribed sets must pass in one saved attempt. Use pain-free controlled form; rest/repeat rather than force progression. Advanced skills may take many months or longer."
+    },
+    {
+      "id": "home_pushups_L022",
+      "number": 22,
+      "section_id": "home_pushups_S03",
+      "name": "Level 22 — Pike & Vertical Push",
+      "focus": "Pike & Vertical Push",
+      "exercises": [
+        {
+          "exercise_id": "pike_pushup",
+          "name": "Pike Push-ups",
+          "sets": 3,
+          "target": {
+            "reps_per_set": 4
+          }
+        },
+        {
+          "exercise_id": "decline_pushup",
+          "name": "Decline Push-ups",
+          "sets": 2,
+          "target": {
+            "reps_per_set": 6
+          }
+        },
+        {
+          "exercise_id": "diamond_pushup",
+          "name": "Diamond Push-ups",
+          "sets": 2,
+          "target": {
+            "reps_per_set": 6
+          }
+        },
+        {
+          "exercise_id": "pseudo_planche_lean",
+          "name": "Planche Lean",
+          "sets": 2,
+          "target": {
+            "hold_seconds_per_set": 9
+          },
+          "technique_note": "Start with mild forward lean and locked elbows; stop if wrist pain."
+        },
+        {
+          "exercise_id": "scapular_pushup",
+          "name": "Scapular Push-ups",
+          "sets": 2,
+          "target": {
+            "reps_per_set": 10
+          }
+        }
+      ],
+      "notes": "Full-session challenge: all prescribed sets must pass in one saved attempt. Use pain-free controlled form; rest/repeat rather than force progression. Advanced skills may take many months or longer."
+    },
+    {
+      "id": "home_pushups_L023",
+      "number": 23,
+      "section_id": "home_pushups_S03",
+      "name": "Level 23 — Pike & Vertical Push",
+      "focus": "Pike & Vertical Push",
+      "exercises": [
+        {
+          "exercise_id": "pike_pushup",
+          "name": "Pike Push-ups",
+          "sets": 3,
+          "target": {
+            "reps_per_set": 4
+          }
+        },
+        {
+          "exercise_id": "decline_pushup",
+          "name": "Decline Push-ups",
+          "sets": 2,
+          "target": {
+            "reps_per_set": 7
+          }
+        },
+        {
+          "exercise_id": "diamond_pushup",
+          "name": "Diamond Push-ups",
+          "sets": 2,
+          "target": {
+            "reps_per_set": 7
+          }
+        },
+        {
+          "exercise_id": "pseudo_planche_lean",
+          "name": "Planche Lean",
+          "sets": 2,
+          "target": {
+            "hold_seconds_per_set": 10
+          },
+          "technique_note": "Start with mild forward lean and locked elbows; stop if wrist pain."
+        },
+        {
+          "exercise_id": "scapular_pushup",
+          "name": "Scapular Push-ups",
+          "sets": 2,
+          "target": {
+            "reps_per_set": 11
+          }
+        }
+      ],
+      "notes": "Full-session challenge: all prescribed sets must pass in one saved attempt. Use pain-free controlled form; rest/repeat rather than force progression. Advanced skills may take many months or longer."
+    },
+    {
+      "id": "home_pushups_L024",
+      "number": 24,
+      "section_id": "home_pushups_S03",
+      "name": "Level 24 — Pike & Vertical Push",
+      "focus": "Pike & Vertical Push",
+      "exercises": [
+        {
+          "exercise_id": "pike_pushup",
+          "name": "Pike Push-ups",
+          "sets": 3,
+          "target": {
+            "reps_per_set": 5
+          }
+        },
+        {
+          "exercise_id": "decline_pushup",
+          "name": "Decline Push-ups",
+          "sets": 2,
+          "target": {
+            "reps_per_set": 7
+          }
+        },
+        {
+          "exercise_id": "diamond_pushup",
+          "name": "Diamond Push-ups",
+          "sets": 2,
+          "target": {
+            "reps_per_set": 7
+          }
+        },
+        {
+          "exercise_id": "pseudo_planche_lean",
+          "name": "Planche Lean",
+          "sets": 2,
+          "target": {
+            "hold_seconds_per_set": 11
+          },
+          "technique_note": "Start with mild forward lean and locked elbows; stop if wrist pain."
+        },
+        {
+          "exercise_id": "scapular_pushup",
+          "name": "Scapular Push-ups",
+          "sets": 2,
+          "target": {
+            "reps_per_set": 11
+          }
+        }
+      ],
+      "notes": "Full-session challenge: all prescribed sets must pass in one saved attempt. Use pain-free controlled form; rest/repeat rather than force progression. Advanced skills may take many months or longer."
+    },
+    {
+      "id": "home_pushups_L025",
+      "number": 25,
+      "section_id": "home_pushups_S03",
+      "name": "Level 25 — Pike & Vertical Push",
+      "focus": "Pike & Vertical Push",
+      "exercises": [
+        {
+          "exercise_id": "pike_pushup",
+          "name": "Pike Push-ups",
+          "sets": 3,
+          "target": {
+            "reps_per_set": 6
+          }
+        },
+        {
+          "exercise_id": "decline_pushup",
+          "name": "Decline Push-ups",
+          "sets": 2,
+          "target": {
+            "reps_per_set": 8
+          }
+        },
+        {
+          "exercise_id": "diamond_pushup",
+          "name": "Diamond Push-ups",
+          "sets": 2,
+          "target": {
+            "reps_per_set": 8
+          }
+        },
+        {
+          "exercise_id": "pseudo_planche_lean",
+          "name": "Planche Lean",
+          "sets": 2,
+          "target": {
+            "hold_seconds_per_set": 12
+          },
+          "technique_note": "Start with mild forward lean and locked elbows; stop if wrist pain."
+        },
+        {
+          "exercise_id": "scapular_pushup",
+          "name": "Scapular Push-ups",
+          "sets": 2,
+          "target": {
+            "reps_per_set": 12
+          }
+        }
+      ],
+      "notes": "Full-session challenge: all prescribed sets must pass in one saved attempt. Use pain-free controlled form; rest/repeat rather than force progression. Advanced skills may take many months or longer."
+    },
+    {
+      "id": "home_pushups_L026",
+      "number": 26,
+      "section_id": "home_pushups_S03",
+      "name": "Level 26 — Pike & Vertical Push",
+      "focus": "Pike & Vertical Push",
+      "exercises": [
+        {
+          "exercise_id": "pike_pushup",
+          "name": "Pike Push-ups",
+          "sets": 3,
+          "target": {
+            "reps_per_set": 7
+          }
+        },
+        {
+          "exercise_id": "decline_pushup",
+          "name": "Decline Push-ups",
+          "sets": 2,
+          "target": {
+            "reps_per_set": 9
+          }
+        },
+        {
+          "exercise_id": "diamond_pushup",
+          "name": "Diamond Push-ups",
+          "sets": 2,
+          "target": {
+            "reps_per_set": 8
+          }
+        },
+        {
+          "exercise_id": "pseudo_planche_lean",
+          "name": "Planche Lean",
+          "sets": 2,
+          "target": {
+            "hold_seconds_per_set": 12
+          },
+          "technique_note": "Start with mild forward lean and locked elbows; stop if wrist pain."
+        },
+        {
+          "exercise_id": "scapular_pushup",
+          "name": "Scapular Push-ups",
+          "sets": 2,
+          "target": {
+            "reps_per_set": 12
+          }
+        }
+      ],
+      "notes": "Full-session challenge: all prescribed sets must pass in one saved attempt. Use pain-free controlled form; rest/repeat rather than force progression. Advanced skills may take many months or longer."
+    },
+    {
+      "id": "home_pushups_L027",
+      "number": 27,
+      "section_id": "home_pushups_S03",
+      "name": "Level 27 — Pike & Vertical Push",
+      "focus": "Pike & Vertical Push",
+      "exercises": [
+        {
+          "exercise_id": "pike_pushup",
+          "name": "Pike Push-ups",
+          "sets": 3,
+          "target": {
+            "reps_per_set": 7
+          }
+        },
+        {
+          "exercise_id": "decline_pushup",
+          "name": "Decline Push-ups",
+          "sets": 2,
+          "target": {
+            "reps_per_set": 9
+          }
+        },
+        {
+          "exercise_id": "diamond_pushup",
+          "name": "Diamond Push-ups",
+          "sets": 2,
+          "target": {
+            "reps_per_set": 9
+          }
+        },
+        {
+          "exercise_id": "pseudo_planche_lean",
+          "name": "Planche Lean",
+          "sets": 2,
+          "target": {
+            "hold_seconds_per_set": 13
+          },
+          "technique_note": "Start with mild forward lean and locked elbows; stop if wrist pain."
+        },
+        {
+          "exercise_id": "scapular_pushup",
+          "name": "Scapular Push-ups",
+          "sets": 2,
+          "target": {
+            "reps_per_set": 13
+          }
+        }
+      ],
+      "notes": "Full-session challenge: all prescribed sets must pass in one saved attempt. Use pain-free controlled form; rest/repeat rather than force progression. Advanced skills may take many months or longer."
+    },
+    {
+      "id": "home_pushups_L028",
+      "number": 28,
+      "section_id": "home_pushups_S03",
+      "name": "Level 28 — Pike & Vertical Push",
+      "focus": "Pike & Vertical Push",
+      "exercises": [
+        {
+          "exercise_id": "pike_pushup",
+          "name": "Pike Push-ups",
+          "sets": 3,
+          "target": {
+            "reps_per_set": 8
+          }
+        },
+        {
+          "exercise_id": "decline_pushup",
+          "name": "Decline Push-ups",
+          "sets": 2,
+          "target": {
+            "reps_per_set": 9
+          }
+        },
+        {
+          "exercise_id": "diamond_pushup",
+          "name": "Diamond Push-ups",
+          "sets": 2,
+          "target": {
+            "reps_per_set": 9
+          }
+        },
+        {
+          "exercise_id": "pseudo_planche_lean",
+          "name": "Planche Lean",
+          "sets": 2,
+          "target": {
+            "hold_seconds_per_set": 14
+          },
+          "technique_note": "Start with mild forward lean and locked elbows; stop if wrist pain."
+        },
+        {
+          "exercise_id": "scapular_pushup",
+          "name": "Scapular Push-ups",
+          "sets": 2,
+          "target": {
+            "reps_per_set": 13
+          }
+        }
+      ],
+      "notes": "Full-session challenge: all prescribed sets must pass in one saved attempt. Use pain-free controlled form; rest/repeat rather than force progression. Advanced skills may take many months or longer."
+    },
+    {
+      "id": "home_pushups_L029",
+      "number": 29,
+      "section_id": "home_pushups_S03",
+      "name": "Level 29 — Pike & Vertical Push",
+      "focus": "Pike & Vertical Push",
+      "exercises": [
+        {
+          "exercise_id": "pike_pushup",
+          "name": "Pike Push-ups",
+          "sets": 3,
+          "target": {
+            "reps_per_set": 8
+          }
+        },
+        {
+          "exercise_id": "decline_pushup",
+          "name": "Decline Push-ups",
+          "sets": 2,
+          "target": {
+            "reps_per_set": 10
+          }
+        },
+        {
+          "exercise_id": "diamond_pushup",
+          "name": "Diamond Push-ups",
+          "sets": 2,
+          "target": {
+            "reps_per_set": 10
+          }
+        },
+        {
+          "exercise_id": "pseudo_planche_lean",
+          "name": "Planche Lean",
+          "sets": 2,
+          "target": {
+            "hold_seconds_per_set": 15
+          },
+          "technique_note": "Start with mild forward lean and locked elbows; stop if wrist pain."
+        },
+        {
+          "exercise_id": "scapular_pushup",
+          "name": "Scapular Push-ups",
+          "sets": 2,
+          "target": {
+            "reps_per_set": 14
+          }
+        }
+      ],
+      "notes": "Full-session challenge: all prescribed sets must pass in one saved attempt. Use pain-free controlled form; rest/repeat rather than force progression. Advanced skills may take many months or longer."
+    },
+    {
+      "id": "home_pushups_L030",
+      "number": 30,
+      "section_id": "home_pushups_S03",
+      "name": "Level 30 — Pike & Vertical Push",
+      "focus": "Pike & Vertical Push",
+      "exercises": [
+        {
+          "exercise_id": "pike_pushup",
+          "name": "Pike Push-ups",
+          "sets": 3,
+          "target": {
+            "reps_per_set": 9
+          }
+        },
+        {
+          "exercise_id": "decline_pushup",
+          "name": "Decline Push-ups",
+          "sets": 2,
+          "target": {
+            "reps_per_set": 10
+          }
+        },
+        {
+          "exercise_id": "diamond_pushup",
+          "name": "Diamond Push-ups",
+          "sets": 2,
+          "target": {
+            "reps_per_set": 10
+          }
+        },
+        {
+          "exercise_id": "pseudo_planche_lean",
+          "name": "Planche Lean",
+          "sets": 2,
+          "target": {
+            "hold_seconds_per_set": 16
+          },
+          "technique_note": "Start with mild forward lean and locked elbows; stop if wrist pain."
+        },
+        {
+          "exercise_id": "scapular_pushup",
+          "name": "Scapular Push-ups",
+          "sets": 2,
+          "target": {
+            "reps_per_set": 14
+          }
+        }
+      ],
+      "notes": "Full-session challenge: all prescribed sets must pass in one saved attempt. Use pain-free controlled form; rest/repeat rather than force progression. Advanced skills may take many months or longer."
+    },
+    {
+      "id": "home_pushups_L031",
+      "number": 31,
+      "section_id": "home_pushups_S04",
+      "name": "Level 31 — Pseudo Planche Strength",
+      "focus": "Pseudo Planche Strength",
+      "exercises": [
+        {
+          "exercise_id": "pseudo_planche_pushup",
+          "name": "Pseudo Planche Push-ups",
+          "sets": 3,
+          "target": {
+            "reps_per_set": 3
+          },
+          "technique_note": "Scale forward lean; do not force wrists or shoulders."
+        },
+        {
+          "exercise_id": "pike_pushup",
+          "name": "Pike Push-ups",
+          "sets": 3,
+          "target": {
+            "reps_per_set": 5
+          }
+        },
+        {
+          "exercise_id": "archer_incline_pushup",
+          "name": "Incline Archer Push-ups",
+          "sets": 2,
+          "target": {
+            "reps_per_set": 3,
+            "per_side": true
+          }
+        },
+        {
+          "exercise_id": "planche_lean",
+          "name": "Planche Lean",
+          "sets": 2,
+          "target": {
+            "hold_seconds_per_set": 12
+          },
+          "technique_note": "Log manually only when alignment, balance, and pain-free technique are maintained."
+        },
+        {
+          "exercise_id": "hollow_hold",
+          "name": "Hollow Body Hold",
+          "sets": 2,
+          "target": {
+            "hold_seconds_per_set": 25
+          },
+          "technique_note": "Log manually only when alignment, balance, and pain-free technique are maintained."
+        }
+      ],
+      "notes": "Full-session challenge: all prescribed sets must pass in one saved attempt. Use pain-free controlled form; rest/repeat rather than force progression. Advanced skills may take many months or longer."
+    },
+    {
+      "id": "home_pushups_L032",
+      "number": 32,
+      "section_id": "home_pushups_S04",
+      "name": "Level 32 — Pseudo Planche Strength",
+      "focus": "Pseudo Planche Strength",
+      "exercises": [
+        {
+          "exercise_id": "pseudo_planche_pushup",
+          "name": "Pseudo Planche Push-ups",
+          "sets": 3,
+          "target": {
+            "reps_per_set": 4
+          },
+          "technique_note": "Scale forward lean; do not force wrists or shoulders."
+        },
+        {
+          "exercise_id": "pike_pushup",
+          "name": "Pike Push-ups",
+          "sets": 3,
+          "target": {
+            "reps_per_set": 6
+          }
+        },
+        {
+          "exercise_id": "archer_incline_pushup",
+          "name": "Incline Archer Push-ups",
+          "sets": 2,
+          "target": {
+            "reps_per_set": 3,
+            "per_side": true
+          }
+        },
+        {
+          "exercise_id": "planche_lean",
+          "name": "Planche Lean",
+          "sets": 2,
+          "target": {
+            "hold_seconds_per_set": 13
+          },
+          "technique_note": "Log manually only when alignment, balance, and pain-free technique are maintained."
+        },
+        {
+          "exercise_id": "hollow_hold",
+          "name": "Hollow Body Hold",
+          "sets": 2,
+          "target": {
+            "hold_seconds_per_set": 26
+          },
+          "technique_note": "Log manually only when alignment, balance, and pain-free technique are maintained."
+        }
+      ],
+      "notes": "Full-session challenge: all prescribed sets must pass in one saved attempt. Use pain-free controlled form; rest/repeat rather than force progression. Advanced skills may take many months or longer."
+    },
+    {
+      "id": "home_pushups_L033",
+      "number": 33,
+      "section_id": "home_pushups_S04",
+      "name": "Level 33 — Pseudo Planche Strength",
+      "focus": "Pseudo Planche Strength",
+      "exercises": [
+        {
+          "exercise_id": "pseudo_planche_pushup",
+          "name": "Pseudo Planche Push-ups",
+          "sets": 3,
+          "target": {
+            "reps_per_set": 4
+          },
+          "technique_note": "Scale forward lean; do not force wrists or shoulders."
+        },
+        {
+          "exercise_id": "pike_pushup",
+          "name": "Pike Push-ups",
+          "sets": 3,
+          "target": {
+            "reps_per_set": 6
+          }
+        },
+        {
+          "exercise_id": "archer_incline_pushup",
+          "name": "Incline Archer Push-ups",
+          "sets": 2,
+          "target": {
+            "reps_per_set": 4,
+            "per_side": true
+          }
+        },
+        {
+          "exercise_id": "planche_lean",
+          "name": "Planche Lean",
+          "sets": 2,
+          "target": {
+            "hold_seconds_per_set": 14
+          },
+          "technique_note": "Log manually only when alignment, balance, and pain-free technique are maintained."
+        },
+        {
+          "exercise_id": "hollow_hold",
+          "name": "Hollow Body Hold",
+          "sets": 2,
+          "target": {
+            "hold_seconds_per_set": 27
+          },
+          "technique_note": "Log manually only when alignment, balance, and pain-free technique are maintained."
+        }
+      ],
+      "notes": "Full-session challenge: all prescribed sets must pass in one saved attempt. Use pain-free controlled form; rest/repeat rather than force progression. Advanced skills may take many months or longer."
+    },
+    {
+      "id": "home_pushups_L034",
+      "number": 34,
+      "section_id": "home_pushups_S04",
+      "name": "Level 34 — Pseudo Planche Strength",
+      "focus": "Pseudo Planche Strength",
+      "exercises": [
+        {
+          "exercise_id": "pseudo_planche_pushup",
+          "name": "Pseudo Planche Push-ups",
+          "sets": 3,
+          "target": {
+            "reps_per_set": 5
+          },
+          "technique_note": "Scale forward lean; do not force wrists or shoulders."
+        },
+        {
+          "exercise_id": "pike_pushup",
+          "name": "Pike Push-ups",
+          "sets": 3,
+          "target": {
+            "reps_per_set": 7
+          }
+        },
+        {
+          "exercise_id": "archer_incline_pushup",
+          "name": "Incline Archer Push-ups",
+          "sets": 2,
+          "target": {
+            "reps_per_set": 4,
+            "per_side": true
+          }
+        },
+        {
+          "exercise_id": "planche_lean",
+          "name": "Planche Lean",
+          "sets": 2,
+          "target": {
+            "hold_seconds_per_set": 15
+          },
+          "technique_note": "Log manually only when alignment, balance, and pain-free technique are maintained."
+        },
+        {
+          "exercise_id": "hollow_hold",
+          "name": "Hollow Body Hold",
+          "sets": 2,
+          "target": {
+            "hold_seconds_per_set": 28
+          },
+          "technique_note": "Log manually only when alignment, balance, and pain-free technique are maintained."
+        }
+      ],
+      "notes": "Full-session challenge: all prescribed sets must pass in one saved attempt. Use pain-free controlled form; rest/repeat rather than force progression. Advanced skills may take many months or longer."
+    },
+    {
+      "id": "home_pushups_L035",
+      "number": 35,
+      "section_id": "home_pushups_S04",
+      "name": "Level 35 — Pseudo Planche Strength",
+      "focus": "Pseudo Planche Strength",
+      "exercises": [
+        {
+          "exercise_id": "pseudo_planche_pushup",
+          "name": "Pseudo Planche Push-ups",
+          "sets": 3,
+          "target": {
+            "reps_per_set": 5
+          },
+          "technique_note": "Scale forward lean; do not force wrists or shoulders."
+        },
+        {
+          "exercise_id": "pike_pushup",
+          "name": "Pike Push-ups",
+          "sets": 3,
+          "target": {
+            "reps_per_set": 7
+          }
+        },
+        {
+          "exercise_id": "archer_incline_pushup",
+          "name": "Incline Archer Push-ups",
+          "sets": 2,
+          "target": {
+            "reps_per_set": 4,
+            "per_side": true
+          }
+        },
+        {
+          "exercise_id": "planche_lean",
+          "name": "Planche Lean",
+          "sets": 2,
+          "target": {
+            "hold_seconds_per_set": 16
+          },
+          "technique_note": "Log manually only when alignment, balance, and pain-free technique are maintained."
+        },
+        {
+          "exercise_id": "hollow_hold",
+          "name": "Hollow Body Hold",
+          "sets": 2,
+          "target": {
+            "hold_seconds_per_set": 29
+          },
+          "technique_note": "Log manually only when alignment, balance, and pain-free technique are maintained."
+        }
+      ],
+      "notes": "Full-session challenge: all prescribed sets must pass in one saved attempt. Use pain-free controlled form; rest/repeat rather than force progression. Advanced skills may take many months or longer."
+    },
+    {
+      "id": "home_pushups_L036",
+      "number": 36,
+      "section_id": "home_pushups_S04",
+      "name": "Level 36 — Pseudo Planche Strength",
+      "focus": "Pseudo Planche Strength",
+      "exercises": [
+        {
+          "exercise_id": "pseudo_planche_pushup",
+          "name": "Pseudo Planche Push-ups",
+          "sets": 3,
+          "target": {
+            "reps_per_set": 6
+          },
+          "technique_note": "Scale forward lean; do not force wrists or shoulders."
+        },
+        {
+          "exercise_id": "pike_pushup",
+          "name": "Pike Push-ups",
+          "sets": 3,
+          "target": {
+            "reps_per_set": 8
+          }
+        },
+        {
+          "exercise_id": "archer_incline_pushup",
+          "name": "Incline Archer Push-ups",
+          "sets": 2,
+          "target": {
+            "reps_per_set": 5,
+            "per_side": true
+          }
+        },
+        {
+          "exercise_id": "planche_lean",
+          "name": "Planche Lean",
+          "sets": 2,
+          "target": {
+            "hold_seconds_per_set": 18
+          },
+          "technique_note": "Log manually only when alignment, balance, and pain-free technique are maintained."
+        },
+        {
+          "exercise_id": "hollow_hold",
+          "name": "Hollow Body Hold",
+          "sets": 2,
+          "target": {
+            "hold_seconds_per_set": 31
+          },
+          "technique_note": "Log manually only when alignment, balance, and pain-free technique are maintained."
+        }
+      ],
+      "notes": "Full-session challenge: all prescribed sets must pass in one saved attempt. Use pain-free controlled form; rest/repeat rather than force progression. Advanced skills may take many months or longer."
+    },
+    {
+      "id": "home_pushups_L037",
+      "number": 37,
+      "section_id": "home_pushups_S04",
+      "name": "Level 37 — Pseudo Planche Strength",
+      "focus": "Pseudo Planche Strength",
+      "exercises": [
+        {
+          "exercise_id": "pseudo_planche_pushup",
+          "name": "Pseudo Planche Push-ups",
+          "sets": 3,
+          "target": {
+            "reps_per_set": 6
+          },
+          "technique_note": "Scale forward lean; do not force wrists or shoulders."
+        },
+        {
+          "exercise_id": "pike_pushup",
+          "name": "Pike Push-ups",
+          "sets": 3,
+          "target": {
+            "reps_per_set": 8
+          }
+        },
+        {
+          "exercise_id": "archer_incline_pushup",
+          "name": "Incline Archer Push-ups",
+          "sets": 2,
+          "target": {
+            "reps_per_set": 5,
+            "per_side": true
+          }
+        },
+        {
+          "exercise_id": "planche_lean",
+          "name": "Planche Lean",
+          "sets": 2,
+          "target": {
+            "hold_seconds_per_set": 19
+          },
+          "technique_note": "Log manually only when alignment, balance, and pain-free technique are maintained."
+        },
+        {
+          "exercise_id": "hollow_hold",
+          "name": "Hollow Body Hold",
+          "sets": 2,
+          "target": {
+            "hold_seconds_per_set": 32
+          },
+          "technique_note": "Log manually only when alignment, balance, and pain-free technique are maintained."
+        }
+      ],
+      "notes": "Full-session challenge: all prescribed sets must pass in one saved attempt. Use pain-free controlled form; rest/repeat rather than force progression. Advanced skills may take many months or longer."
+    },
+    {
+      "id": "home_pushups_L038",
+      "number": 38,
+      "section_id": "home_pushups_S04",
+      "name": "Level 38 — Pseudo Planche Strength",
+      "focus": "Pseudo Planche Strength",
+      "exercises": [
+        {
+          "exercise_id": "pseudo_planche_pushup",
+          "name": "Pseudo Planche Push-ups",
+          "sets": 3,
+          "target": {
+            "reps_per_set": 7
+          },
+          "technique_note": "Scale forward lean; do not force wrists or shoulders."
+        },
+        {
+          "exercise_id": "pike_pushup",
+          "name": "Pike Push-ups",
+          "sets": 3,
+          "target": {
+            "reps_per_set": 9
+          }
+        },
+        {
+          "exercise_id": "archer_incline_pushup",
+          "name": "Incline Archer Push-ups",
+          "sets": 2,
+          "target": {
+            "reps_per_set": 5,
+            "per_side": true
+          }
+        },
+        {
+          "exercise_id": "planche_lean",
+          "name": "Planche Lean",
+          "sets": 2,
+          "target": {
+            "hold_seconds_per_set": 20
+          },
+          "technique_note": "Log manually only when alignment, balance, and pain-free technique are maintained."
+        },
+        {
+          "exercise_id": "hollow_hold",
+          "name": "Hollow Body Hold",
+          "sets": 2,
+          "target": {
+            "hold_seconds_per_set": 33
+          },
+          "technique_note": "Log manually only when alignment, balance, and pain-free technique are maintained."
+        }
+      ],
+      "notes": "Full-session challenge: all prescribed sets must pass in one saved attempt. Use pain-free controlled form; rest/repeat rather than force progression. Advanced skills may take many months or longer."
+    },
+    {
+      "id": "home_pushups_L039",
+      "number": 39,
+      "section_id": "home_pushups_S04",
+      "name": "Level 39 — Pseudo Planche Strength",
+      "focus": "Pseudo Planche Strength",
+      "exercises": [
+        {
+          "exercise_id": "pseudo_planche_pushup",
+          "name": "Pseudo Planche Push-ups",
+          "sets": 3,
+          "target": {
+            "reps_per_set": 7
+          },
+          "technique_note": "Scale forward lean; do not force wrists or shoulders."
+        },
+        {
+          "exercise_id": "pike_pushup",
+          "name": "Pike Push-ups",
+          "sets": 3,
+          "target": {
+            "reps_per_set": 9
+          }
+        },
+        {
+          "exercise_id": "archer_incline_pushup",
+          "name": "Incline Archer Push-ups",
+          "sets": 2,
+          "target": {
+            "reps_per_set": 6,
+            "per_side": true
+          }
+        },
+        {
+          "exercise_id": "planche_lean",
+          "name": "Planche Lean",
+          "sets": 2,
+          "target": {
+            "hold_seconds_per_set": 21
+          },
+          "technique_note": "Log manually only when alignment, balance, and pain-free technique are maintained."
+        },
+        {
+          "exercise_id": "hollow_hold",
+          "name": "Hollow Body Hold",
+          "sets": 2,
+          "target": {
+            "hold_seconds_per_set": 34
+          },
+          "technique_note": "Log manually only when alignment, balance, and pain-free technique are maintained."
+        }
+      ],
+      "notes": "Full-session challenge: all prescribed sets must pass in one saved attempt. Use pain-free controlled form; rest/repeat rather than force progression. Advanced skills may take many months or longer."
+    },
+    {
+      "id": "home_pushups_L040",
+      "number": 40,
+      "section_id": "home_pushups_S04",
+      "name": "Level 40 — Pseudo Planche Strength",
+      "focus": "Pseudo Planche Strength",
+      "exercises": [
+        {
+          "exercise_id": "pseudo_planche_pushup",
+          "name": "Pseudo Planche Push-ups",
+          "sets": 3,
+          "target": {
+            "reps_per_set": 8
+          },
+          "technique_note": "Scale forward lean; do not force wrists or shoulders."
+        },
+        {
+          "exercise_id": "pike_pushup",
+          "name": "Pike Push-ups",
+          "sets": 3,
+          "target": {
+            "reps_per_set": 10
+          }
+        },
+        {
+          "exercise_id": "archer_incline_pushup",
+          "name": "Incline Archer Push-ups",
+          "sets": 2,
+          "target": {
+            "reps_per_set": 6,
+            "per_side": true
+          }
+        },
+        {
+          "exercise_id": "planche_lean",
+          "name": "Planche Lean",
+          "sets": 2,
+          "target": {
+            "hold_seconds_per_set": 22
+          },
+          "technique_note": "Log manually only when alignment, balance, and pain-free technique are maintained."
+        },
+        {
+          "exercise_id": "hollow_hold",
+          "name": "Hollow Body Hold",
+          "sets": 2,
+          "target": {
+            "hold_seconds_per_set": 35
+          },
+          "technique_note": "Log manually only when alignment, balance, and pain-free technique are maintained."
+        }
+      ],
+      "notes": "Full-session challenge: all prescribed sets must pass in one saved attempt. Use pain-free controlled form; rest/repeat rather than force progression. Advanced skills may take many months or longer."
+    },
+    {
+      "id": "home_pushups_L041",
+      "number": 41,
+      "section_id": "home_pushups_S05",
+      "name": "Level 41 — Handstand Wall Skills",
+      "focus": "Handstand Wall Skills",
+      "exercises": [
+        {
+          "exercise_id": "wall_handstand",
+          "name": "Wall Handstand Hold",
+          "sets": 2,
+          "target": {
+            "hold_seconds_per_set": 10
+          },
+          "technique_note": "Safe wall and clear exit; free balance is NOT required for this stage."
+        },
+        {
+          "exercise_id": "pike_pushup",
+          "name": "Pike Push-ups",
+          "sets": 3,
+          "target": {
+            "reps_per_set": 6
+          }
+        },
+        {
+          "exercise_id": "pseudo_planche_pushup",
+          "name": "Pseudo Planche Push-ups",
+          "sets": 2,
+          "target": {
+            "reps_per_set": 5
+          }
+        },
+        {
+          "exercise_id": "archer_pushup",
+          "name": "Archer Push-ups",
+          "sets": 2,
+          "target": {
+            "reps_per_set": 2,
+            "per_side": true
+          }
+        },
+        {
+          "exercise_id": "planche_lean",
+          "name": "Planche Lean",
+          "sets": 2,
+          "target": {
+            "hold_seconds_per_set": 15
+          },
+          "technique_note": "Log manually only when alignment, balance, and pain-free technique are maintained."
+        }
+      ],
+      "notes": "Full-session challenge: all prescribed sets must pass in one saved attempt. Use pain-free controlled form; rest/repeat rather than force progression. Advanced skills may take many months or longer."
+    },
+    {
+      "id": "home_pushups_L042",
+      "number": 42,
+      "section_id": "home_pushups_S05",
+      "name": "Level 42 — Handstand Wall Skills",
+      "focus": "Handstand Wall Skills",
+      "exercises": [
+        {
+          "exercise_id": "wall_handstand",
+          "name": "Wall Handstand Hold",
+          "sets": 2,
+          "target": {
+            "hold_seconds_per_set": 12
+          },
+          "technique_note": "Safe wall and clear exit; free balance is NOT required for this stage."
+        },
+        {
+          "exercise_id": "pike_pushup",
+          "name": "Pike Push-ups",
+          "sets": 3,
+          "target": {
+            "reps_per_set": 6
+          }
+        },
+        {
+          "exercise_id": "pseudo_planche_pushup",
+          "name": "Pseudo Planche Push-ups",
+          "sets": 2,
+          "target": {
+            "reps_per_set": 5
+          }
+        },
+        {
+          "exercise_id": "archer_pushup",
+          "name": "Archer Push-ups",
+          "sets": 2,
+          "target": {
+            "reps_per_set": 2,
+            "per_side": true
+          }
+        },
+        {
+          "exercise_id": "planche_lean",
+          "name": "Planche Lean",
+          "sets": 2,
+          "target": {
+            "hold_seconds_per_set": 16
+          },
+          "technique_note": "Log manually only when alignment, balance, and pain-free technique are maintained."
+        }
+      ],
+      "notes": "Full-session challenge: all prescribed sets must pass in one saved attempt. Use pain-free controlled form; rest/repeat rather than force progression. Advanced skills may take many months or longer."
+    },
+    {
+      "id": "home_pushups_L043",
+      "number": 43,
+      "section_id": "home_pushups_S05",
+      "name": "Level 43 — Handstand Wall Skills",
+      "focus": "Handstand Wall Skills",
+      "exercises": [
+        {
+          "exercise_id": "wall_handstand",
+          "name": "Wall Handstand Hold",
+          "sets": 2,
+          "target": {
+            "hold_seconds_per_set": 14
+          },
+          "technique_note": "Safe wall and clear exit; free balance is NOT required for this stage."
+        },
+        {
+          "exercise_id": "pike_pushup",
+          "name": "Pike Push-ups",
+          "sets": 3,
+          "target": {
+            "reps_per_set": 7
+          }
+        },
+        {
+          "exercise_id": "pseudo_planche_pushup",
+          "name": "Pseudo Planche Push-ups",
+          "sets": 2,
+          "target": {
+            "reps_per_set": 6
+          }
+        },
+        {
+          "exercise_id": "archer_pushup",
+          "name": "Archer Push-ups",
+          "sets": 2,
+          "target": {
+            "reps_per_set": 3,
+            "per_side": true
+          }
+        },
+        {
+          "exercise_id": "planche_lean",
+          "name": "Planche Lean",
+          "sets": 2,
+          "target": {
+            "hold_seconds_per_set": 17
+          },
+          "technique_note": "Log manually only when alignment, balance, and pain-free technique are maintained."
+        }
+      ],
+      "notes": "Full-session challenge: all prescribed sets must pass in one saved attempt. Use pain-free controlled form; rest/repeat rather than force progression. Advanced skills may take many months or longer."
+    },
+    {
+      "id": "home_pushups_L044",
+      "number": 44,
+      "section_id": "home_pushups_S05",
+      "name": "Level 44 — Handstand Wall Skills",
+      "focus": "Handstand Wall Skills",
+      "exercises": [
+        {
+          "exercise_id": "wall_handstand",
+          "name": "Wall Handstand Hold",
+          "sets": 2,
+          "target": {
+            "hold_seconds_per_set": 17
+          },
+          "technique_note": "Safe wall and clear exit; free balance is NOT required for this stage."
+        },
+        {
+          "exercise_id": "pike_pushup",
+          "name": "Pike Push-ups",
+          "sets": 3,
+          "target": {
+            "reps_per_set": 7
+          }
+        },
+        {
+          "exercise_id": "pseudo_planche_pushup",
+          "name": "Pseudo Planche Push-ups",
+          "sets": 2,
+          "target": {
+            "reps_per_set": 6
+          }
+        },
+        {
+          "exercise_id": "archer_pushup",
+          "name": "Archer Push-ups",
+          "sets": 2,
+          "target": {
+            "reps_per_set": 3,
+            "per_side": true
+          }
+        },
+        {
+          "exercise_id": "planche_lean",
+          "name": "Planche Lean",
+          "sets": 2,
+          "target": {
+            "hold_seconds_per_set": 18
+          },
+          "technique_note": "Log manually only when alignment, balance, and pain-free technique are maintained."
+        }
+      ],
+      "notes": "Full-session challenge: all prescribed sets must pass in one saved attempt. Use pain-free controlled form; rest/repeat rather than force progression. Advanced skills may take many months or longer."
+    },
+    {
+      "id": "home_pushups_L045",
+      "number": 45,
+      "section_id": "home_pushups_S05",
+      "name": "Level 45 — Handstand Wall Skills",
+      "focus": "Handstand Wall Skills",
+      "exercises": [
+        {
+          "exercise_id": "wall_handstand",
+          "name": "Wall Handstand Hold",
+          "sets": 2,
+          "target": {
+            "hold_seconds_per_set": 19
+          },
+          "technique_note": "Safe wall and clear exit; free balance is NOT required for this stage."
+        },
+        {
+          "exercise_id": "pike_pushup",
+          "name": "Pike Push-ups",
+          "sets": 3,
+          "target": {
+            "reps_per_set": 8
+          }
+        },
+        {
+          "exercise_id": "pseudo_planche_pushup",
+          "name": "Pseudo Planche Push-ups",
+          "sets": 2,
+          "target": {
+            "reps_per_set": 7
+          }
+        },
+        {
+          "exercise_id": "archer_pushup",
+          "name": "Archer Push-ups",
+          "sets": 2,
+          "target": {
+            "reps_per_set": 3,
+            "per_side": true
+          }
+        },
+        {
+          "exercise_id": "planche_lean",
+          "name": "Planche Lean",
+          "sets": 2,
+          "target": {
+            "hold_seconds_per_set": 19
+          },
+          "technique_note": "Log manually only when alignment, balance, and pain-free technique are maintained."
+        }
+      ],
+      "notes": "Full-session challenge: all prescribed sets must pass in one saved attempt. Use pain-free controlled form; rest/repeat rather than force progression. Advanced skills may take many months or longer."
+    },
+    {
+      "id": "home_pushups_L046",
+      "number": 46,
+      "section_id": "home_pushups_S05",
+      "name": "Level 46 — Handstand Wall Skills",
+      "focus": "Handstand Wall Skills",
+      "exercises": [
+        {
+          "exercise_id": "wall_handstand",
+          "name": "Wall Handstand Hold",
+          "sets": 2,
+          "target": {
+            "hold_seconds_per_set": 21
+          },
+          "technique_note": "Safe wall and clear exit; free balance is NOT required for this stage."
+        },
+        {
+          "exercise_id": "pike_pushup",
+          "name": "Pike Push-ups",
+          "sets": 3,
+          "target": {
+            "reps_per_set": 8
+          }
+        },
+        {
+          "exercise_id": "pseudo_planche_pushup",
+          "name": "Pseudo Planche Push-ups",
+          "sets": 2,
+          "target": {
+            "reps_per_set": 7
+          }
+        },
+        {
+          "exercise_id": "archer_pushup",
+          "name": "Archer Push-ups",
+          "sets": 2,
+          "target": {
+            "reps_per_set": 4,
+            "per_side": true
+          }
+        },
+        {
+          "exercise_id": "planche_lean",
+          "name": "Planche Lean",
+          "sets": 2,
+          "target": {
+            "hold_seconds_per_set": 21
+          },
+          "technique_note": "Log manually only when alignment, balance, and pain-free technique are maintained."
+        }
+      ],
+      "notes": "Full-session challenge: all prescribed sets must pass in one saved attempt. Use pain-free controlled form; rest/repeat rather than force progression. Advanced skills may take many months or longer."
+    },
+    {
+      "id": "home_pushups_L047",
+      "number": 47,
+      "section_id": "home_pushups_S05",
+      "name": "Level 47 — Handstand Wall Skills",
+      "focus": "Handstand Wall Skills",
+      "exercises": [
+        {
+          "exercise_id": "wall_handstand",
+          "name": "Wall Handstand Hold",
+          "sets": 2,
+          "target": {
+            "hold_seconds_per_set": 23
+          },
+          "technique_note": "Safe wall and clear exit; free balance is NOT required for this stage."
+        },
+        {
+          "exercise_id": "pike_pushup",
+          "name": "Pike Push-ups",
+          "sets": 3,
+          "target": {
+            "reps_per_set": 9
+          }
+        },
+        {
+          "exercise_id": "pseudo_planche_pushup",
+          "name": "Pseudo Planche Push-ups",
+          "sets": 2,
+          "target": {
+            "reps_per_set": 8
+          }
+        },
+        {
+          "exercise_id": "archer_pushup",
+          "name": "Archer Push-ups",
+          "sets": 2,
+          "target": {
+            "reps_per_set": 4,
+            "per_side": true
+          }
+        },
+        {
+          "exercise_id": "planche_lean",
+          "name": "Planche Lean",
+          "sets": 2,
+          "target": {
+            "hold_seconds_per_set": 22
+          },
+          "technique_note": "Log manually only when alignment, balance, and pain-free technique are maintained."
+        }
+      ],
+      "notes": "Full-session challenge: all prescribed sets must pass in one saved attempt. Use pain-free controlled form; rest/repeat rather than force progression. Advanced skills may take many months or longer."
+    },
+    {
+      "id": "home_pushups_L048",
+      "number": 48,
+      "section_id": "home_pushups_S05",
+      "name": "Level 48 — Handstand Wall Skills",
+      "focus": "Handstand Wall Skills",
+      "exercises": [
+        {
+          "exercise_id": "wall_handstand",
+          "name": "Wall Handstand Hold",
+          "sets": 2,
+          "target": {
+            "hold_seconds_per_set": 26
+          },
+          "technique_note": "Safe wall and clear exit; free balance is NOT required for this stage."
+        },
+        {
+          "exercise_id": "pike_pushup",
+          "name": "Pike Push-ups",
+          "sets": 3,
+          "target": {
+            "reps_per_set": 9
+          }
+        },
+        {
+          "exercise_id": "pseudo_planche_pushup",
+          "name": "Pseudo Planche Push-ups",
+          "sets": 2,
+          "target": {
+            "reps_per_set": 8
+          }
+        },
+        {
+          "exercise_id": "archer_pushup",
+          "name": "Archer Push-ups",
+          "sets": 2,
+          "target": {
+            "reps_per_set": 4,
+            "per_side": true
+          }
+        },
+        {
+          "exercise_id": "planche_lean",
+          "name": "Planche Lean",
+          "sets": 2,
+          "target": {
+            "hold_seconds_per_set": 23
+          },
+          "technique_note": "Log manually only when alignment, balance, and pain-free technique are maintained."
+        }
+      ],
+      "notes": "Full-session challenge: all prescribed sets must pass in one saved attempt. Use pain-free controlled form; rest/repeat rather than force progression. Advanced skills may take many months or longer."
+    },
+    {
+      "id": "home_pushups_L049",
+      "number": 49,
+      "section_id": "home_pushups_S05",
+      "name": "Level 49 — Handstand Wall Skills",
+      "focus": "Handstand Wall Skills",
+      "exercises": [
+        {
+          "exercise_id": "wall_handstand",
+          "name": "Wall Handstand Hold",
+          "sets": 2,
+          "target": {
+            "hold_seconds_per_set": 28
+          },
+          "technique_note": "Safe wall and clear exit; free balance is NOT required for this stage."
+        },
+        {
+          "exercise_id": "pike_pushup",
+          "name": "Pike Push-ups",
+          "sets": 3,
+          "target": {
+            "reps_per_set": 10
+          }
+        },
+        {
+          "exercise_id": "pseudo_planche_pushup",
+          "name": "Pseudo Planche Push-ups",
+          "sets": 2,
+          "target": {
+            "reps_per_set": 9
+          }
+        },
+        {
+          "exercise_id": "archer_pushup",
+          "name": "Archer Push-ups",
+          "sets": 2,
+          "target": {
+            "reps_per_set": 5,
+            "per_side": true
+          }
+        },
+        {
+          "exercise_id": "planche_lean",
+          "name": "Planche Lean",
+          "sets": 2,
+          "target": {
+            "hold_seconds_per_set": 24
+          },
+          "technique_note": "Log manually only when alignment, balance, and pain-free technique are maintained."
+        }
+      ],
+      "notes": "Full-session challenge: all prescribed sets must pass in one saved attempt. Use pain-free controlled form; rest/repeat rather than force progression. Advanced skills may take many months or longer."
+    },
+    {
+      "id": "home_pushups_L050",
+      "number": 50,
+      "section_id": "home_pushups_S05",
+      "name": "Level 50 — Handstand Wall Skills",
+      "focus": "Handstand Wall Skills",
+      "exercises": [
+        {
+          "exercise_id": "wall_handstand",
+          "name": "Wall Handstand Hold",
+          "sets": 2,
+          "target": {
+            "hold_seconds_per_set": 30
+          },
+          "technique_note": "Safe wall and clear exit; free balance is NOT required for this stage."
+        },
+        {
+          "exercise_id": "pike_pushup",
+          "name": "Pike Push-ups",
+          "sets": 3,
+          "target": {
+            "reps_per_set": 10
+          }
+        },
+        {
+          "exercise_id": "pseudo_planche_pushup",
+          "name": "Pseudo Planche Push-ups",
+          "sets": 2,
+          "target": {
+            "reps_per_set": 9
+          }
+        },
+        {
+          "exercise_id": "archer_pushup",
+          "name": "Archer Push-ups",
+          "sets": 2,
+          "target": {
+            "reps_per_set": 5,
+            "per_side": true
+          }
+        },
+        {
+          "exercise_id": "planche_lean",
+          "name": "Planche Lean",
+          "sets": 2,
+          "target": {
+            "hold_seconds_per_set": 25
+          },
+          "technique_note": "Log manually only when alignment, balance, and pain-free technique are maintained."
+        }
+      ],
+      "notes": "Full-session challenge: all prescribed sets must pass in one saved attempt. Use pain-free controlled form; rest/repeat rather than force progression. Advanced skills may take many months or longer."
+    },
+    {
+      "id": "home_pushups_L051",
+      "number": 51,
+      "section_id": "home_pushups_S06",
+      "name": "Level 51 — Tuck Planche & HSPU Prep",
+      "focus": "Tuck Planche & HSPU Prep",
+      "exercises": [
+        {
+          "exercise_id": "tuck_planche",
+          "name": "Tuck Planche Hold",
+          "sets": 2,
+          "target": {
+            "hold_seconds_per_set": 3
+          },
+          "technique_note": "Use stable parallettes; keep shoulders protracted and stop if wrist pain."
+        },
+        {
+          "exercise_id": "elevated_pike_pushup",
+          "name": "Feet-elevated Pike Push-ups",
+          "sets": 3,
+          "target": {
+            "reps_per_set": 3
+          }
+        },
+        {
+          "exercise_id": "wall_hspu_partial",
+          "name": "Wall Handstand Push-up Partial Range",
+          "sets": 2,
+          "target": {
+            "reps_per_set": 2
+          },
+          "technique_note": "Controlled short range with safe exit, no head impact."
+        },
+        {
+          "exercise_id": "pseudo_planche_pushup",
+          "name": "Pseudo Planche Push-ups",
+          "sets": 2,
+          "target": {
+            "reps_per_set": 6
+          }
+        },
+        {
+          "exercise_id": "wall_handstand",
+          "name": "Wall Handstand Hold",
+          "sets": 2,
+          "target": {
+            "hold_seconds_per_set": 20
+          },
+          "technique_note": "Log manually only when alignment, balance, and pain-free technique are maintained."
+        }
+      ],
+      "notes": "Full-session challenge: all prescribed sets must pass in one saved attempt. Use pain-free controlled form; rest/repeat rather than force progression. Advanced skills may take many months or longer."
+    },
+    {
+      "id": "home_pushups_L052",
+      "number": 52,
+      "section_id": "home_pushups_S06",
+      "name": "Level 52 — Tuck Planche & HSPU Prep",
+      "focus": "Tuck Planche & HSPU Prep",
+      "exercises": [
+        {
+          "exercise_id": "tuck_planche",
+          "name": "Tuck Planche Hold",
+          "sets": 2,
+          "target": {
+            "hold_seconds_per_set": 4
+          },
+          "technique_note": "Use stable parallettes; keep shoulders protracted and stop if wrist pain."
+        },
+        {
+          "exercise_id": "elevated_pike_pushup",
+          "name": "Feet-elevated Pike Push-ups",
+          "sets": 3,
+          "target": {
+            "reps_per_set": 4
+          }
+        },
+        {
+          "exercise_id": "wall_hspu_partial",
+          "name": "Wall Handstand Push-up Partial Range",
+          "sets": 2,
+          "target": {
+            "reps_per_set": 2
+          },
+          "technique_note": "Controlled short range with safe exit, no head impact."
+        },
+        {
+          "exercise_id": "pseudo_planche_pushup",
+          "name": "Pseudo Planche Push-ups",
+          "sets": 2,
+          "target": {
+            "reps_per_set": 6
+          }
+        },
+        {
+          "exercise_id": "wall_handstand",
+          "name": "Wall Handstand Hold",
+          "sets": 2,
+          "target": {
+            "hold_seconds_per_set": 22
+          },
+          "technique_note": "Log manually only when alignment, balance, and pain-free technique are maintained."
+        }
+      ],
+      "notes": "Full-session challenge: all prescribed sets must pass in one saved attempt. Use pain-free controlled form; rest/repeat rather than force progression. Advanced skills may take many months or longer."
+    },
+    {
+      "id": "home_pushups_L053",
+      "number": 53,
+      "section_id": "home_pushups_S06",
+      "name": "Level 53 — Tuck Planche & HSPU Prep",
+      "focus": "Tuck Planche & HSPU Prep",
+      "exercises": [
+        {
+          "exercise_id": "tuck_planche",
+          "name": "Tuck Planche Hold",
+          "sets": 2,
+          "target": {
+            "hold_seconds_per_set": 4
+          },
+          "technique_note": "Use stable parallettes; keep shoulders protracted and stop if wrist pain."
+        },
+        {
+          "exercise_id": "elevated_pike_pushup",
+          "name": "Feet-elevated Pike Push-ups",
+          "sets": 3,
+          "target": {
+            "reps_per_set": 4
+          }
+        },
+        {
+          "exercise_id": "wall_hspu_partial",
+          "name": "Wall Handstand Push-up Partial Range",
+          "sets": 2,
+          "target": {
+            "reps_per_set": 3
+          },
+          "technique_note": "Controlled short range with safe exit, no head impact."
+        },
+        {
+          "exercise_id": "pseudo_planche_pushup",
+          "name": "Pseudo Planche Push-ups",
+          "sets": 2,
+          "target": {
+            "reps_per_set": 7
+          }
+        },
+        {
+          "exercise_id": "wall_handstand",
+          "name": "Wall Handstand Hold",
+          "sets": 2,
+          "target": {
+            "hold_seconds_per_set": 23
+          },
+          "technique_note": "Log manually only when alignment, balance, and pain-free technique are maintained."
+        }
+      ],
+      "notes": "Full-session challenge: all prescribed sets must pass in one saved attempt. Use pain-free controlled form; rest/repeat rather than force progression. Advanced skills may take many months or longer."
+    },
+    {
+      "id": "home_pushups_L054",
+      "number": 54,
+      "section_id": "home_pushups_S06",
+      "name": "Level 54 — Tuck Planche & HSPU Prep",
+      "focus": "Tuck Planche & HSPU Prep",
+      "exercises": [
+        {
+          "exercise_id": "tuck_planche",
+          "name": "Tuck Planche Hold",
+          "sets": 2,
+          "target": {
+            "hold_seconds_per_set": 5
+          },
+          "technique_note": "Use stable parallettes; keep shoulders protracted and stop if wrist pain."
+        },
+        {
+          "exercise_id": "elevated_pike_pushup",
+          "name": "Feet-elevated Pike Push-ups",
+          "sets": 3,
+          "target": {
+            "reps_per_set": 5
+          }
+        },
+        {
+          "exercise_id": "wall_hspu_partial",
+          "name": "Wall Handstand Push-up Partial Range",
+          "sets": 2,
+          "target": {
+            "reps_per_set": 3
+          },
+          "technique_note": "Controlled short range with safe exit, no head impact."
+        },
+        {
+          "exercise_id": "pseudo_planche_pushup",
+          "name": "Pseudo Planche Push-ups",
+          "sets": 2,
+          "target": {
+            "reps_per_set": 7
+          }
+        },
+        {
+          "exercise_id": "wall_handstand",
+          "name": "Wall Handstand Hold",
+          "sets": 2,
+          "target": {
+            "hold_seconds_per_set": 25
+          },
+          "technique_note": "Log manually only when alignment, balance, and pain-free technique are maintained."
+        }
+      ],
+      "notes": "Full-session challenge: all prescribed sets must pass in one saved attempt. Use pain-free controlled form; rest/repeat rather than force progression. Advanced skills may take many months or longer."
+    },
+    {
+      "id": "home_pushups_L055",
+      "number": 55,
+      "section_id": "home_pushups_S06",
+      "name": "Level 55 — Tuck Planche & HSPU Prep",
+      "focus": "Tuck Planche & HSPU Prep",
+      "exercises": [
+        {
+          "exercise_id": "tuck_planche",
+          "name": "Tuck Planche Hold",
+          "sets": 2,
+          "target": {
+            "hold_seconds_per_set": 6
+          },
+          "technique_note": "Use stable parallettes; keep shoulders protracted and stop if wrist pain."
+        },
+        {
+          "exercise_id": "elevated_pike_pushup",
+          "name": "Feet-elevated Pike Push-ups",
+          "sets": 3,
+          "target": {
+            "reps_per_set": 5
+          }
+        },
+        {
+          "exercise_id": "wall_hspu_partial",
+          "name": "Wall Handstand Push-up Partial Range",
+          "sets": 2,
+          "target": {
+            "reps_per_set": 4
+          },
+          "technique_note": "Controlled short range with safe exit, no head impact."
+        },
+        {
+          "exercise_id": "pseudo_planche_pushup",
+          "name": "Pseudo Planche Push-ups",
+          "sets": 2,
+          "target": {
+            "reps_per_set": 8
+          }
+        },
+        {
+          "exercise_id": "wall_handstand",
+          "name": "Wall Handstand Hold",
+          "sets": 2,
+          "target": {
+            "hold_seconds_per_set": 27
+          },
+          "technique_note": "Log manually only when alignment, balance, and pain-free technique are maintained."
+        }
+      ],
+      "notes": "Full-session challenge: all prescribed sets must pass in one saved attempt. Use pain-free controlled form; rest/repeat rather than force progression. Advanced skills may take many months or longer."
+    },
+    {
+      "id": "home_pushups_L056",
+      "number": 56,
+      "section_id": "home_pushups_S06",
+      "name": "Level 56 — Tuck Planche & HSPU Prep",
+      "focus": "Tuck Planche & HSPU Prep",
+      "exercises": [
+        {
+          "exercise_id": "tuck_planche",
+          "name": "Tuck Planche Hold",
+          "sets": 2,
+          "target": {
+            "hold_seconds_per_set": 6
+          },
+          "technique_note": "Use stable parallettes; keep shoulders protracted and stop if wrist pain."
+        },
+        {
+          "exercise_id": "elevated_pike_pushup",
+          "name": "Feet-elevated Pike Push-ups",
+          "sets": 3,
+          "target": {
+            "reps_per_set": 6
+          }
+        },
+        {
+          "exercise_id": "wall_hspu_partial",
+          "name": "Wall Handstand Push-up Partial Range",
+          "sets": 2,
+          "target": {
+            "reps_per_set": 4
+          },
+          "technique_note": "Controlled short range with safe exit, no head impact."
+        },
+        {
+          "exercise_id": "pseudo_planche_pushup",
+          "name": "Pseudo Planche Push-ups",
+          "sets": 2,
+          "target": {
+            "reps_per_set": 8
+          }
+        },
+        {
+          "exercise_id": "wall_handstand",
+          "name": "Wall Handstand Hold",
+          "sets": 2,
+          "target": {
+            "hold_seconds_per_set": 28
+          },
+          "technique_note": "Log manually only when alignment, balance, and pain-free technique are maintained."
+        }
+      ],
+      "notes": "Full-session challenge: all prescribed sets must pass in one saved attempt. Use pain-free controlled form; rest/repeat rather than force progression. Advanced skills may take many months or longer."
+    },
+    {
+      "id": "home_pushups_L057",
+      "number": 57,
+      "section_id": "home_pushups_S06",
+      "name": "Level 57 — Tuck Planche & HSPU Prep",
+      "focus": "Tuck Planche & HSPU Prep",
+      "exercises": [
+        {
+          "exercise_id": "tuck_planche",
+          "name": "Tuck Planche Hold",
+          "sets": 2,
+          "target": {
+            "hold_seconds_per_set": 7
+          },
+          "technique_note": "Use stable parallettes; keep shoulders protracted and stop if wrist pain."
+        },
+        {
+          "exercise_id": "elevated_pike_pushup",
+          "name": "Feet-elevated Pike Push-ups",
+          "sets": 3,
+          "target": {
+            "reps_per_set": 6
+          }
+        },
+        {
+          "exercise_id": "wall_hspu_partial",
+          "name": "Wall Handstand Push-up Partial Range",
+          "sets": 2,
+          "target": {
+            "reps_per_set": 5
+          },
+          "technique_note": "Controlled short range with safe exit, no head impact."
+        },
+        {
+          "exercise_id": "pseudo_planche_pushup",
+          "name": "Pseudo Planche Push-ups",
+          "sets": 2,
+          "target": {
+            "reps_per_set": 9
+          }
+        },
+        {
+          "exercise_id": "wall_handstand",
+          "name": "Wall Handstand Hold",
+          "sets": 2,
+          "target": {
+            "hold_seconds_per_set": 30
+          },
+          "technique_note": "Log manually only when alignment, balance, and pain-free technique are maintained."
+        }
+      ],
+      "notes": "Full-session challenge: all prescribed sets must pass in one saved attempt. Use pain-free controlled form; rest/repeat rather than force progression. Advanced skills may take many months or longer."
+    },
+    {
+      "id": "home_pushups_L058",
+      "number": 58,
+      "section_id": "home_pushups_S06",
+      "name": "Level 58 — Tuck Planche & HSPU Prep",
+      "focus": "Tuck Planche & HSPU Prep",
+      "exercises": [
+        {
+          "exercise_id": "tuck_planche",
+          "name": "Tuck Planche Hold",
+          "sets": 2,
+          "target": {
+            "hold_seconds_per_set": 8
+          },
+          "technique_note": "Use stable parallettes; keep shoulders protracted and stop if wrist pain."
+        },
+        {
+          "exercise_id": "elevated_pike_pushup",
+          "name": "Feet-elevated Pike Push-ups",
+          "sets": 3,
+          "target": {
+            "reps_per_set": 7
+          }
+        },
+        {
+          "exercise_id": "wall_hspu_partial",
+          "name": "Wall Handstand Push-up Partial Range",
+          "sets": 2,
+          "target": {
+            "reps_per_set": 5
+          },
+          "technique_note": "Controlled short range with safe exit, no head impact."
+        },
+        {
+          "exercise_id": "pseudo_planche_pushup",
+          "name": "Pseudo Planche Push-ups",
+          "sets": 2,
+          "target": {
+            "reps_per_set": 9
+          }
+        },
+        {
+          "exercise_id": "wall_handstand",
+          "name": "Wall Handstand Hold",
+          "sets": 2,
+          "target": {
+            "hold_seconds_per_set": 32
+          },
+          "technique_note": "Log manually only when alignment, balance, and pain-free technique are maintained."
+        }
+      ],
+      "notes": "Full-session challenge: all prescribed sets must pass in one saved attempt. Use pain-free controlled form; rest/repeat rather than force progression. Advanced skills may take many months or longer."
+    },
+    {
+      "id": "home_pushups_L059",
+      "number": 59,
+      "section_id": "home_pushups_S06",
+      "name": "Level 59 — Tuck Planche & HSPU Prep",
+      "focus": "Tuck Planche & HSPU Prep",
+      "exercises": [
+        {
+          "exercise_id": "tuck_planche",
+          "name": "Tuck Planche Hold",
+          "sets": 2,
+          "target": {
+            "hold_seconds_per_set": 8
+          },
+          "technique_note": "Use stable parallettes; keep shoulders protracted and stop if wrist pain."
+        },
+        {
+          "exercise_id": "elevated_pike_pushup",
+          "name": "Feet-elevated Pike Push-ups",
+          "sets": 3,
+          "target": {
+            "reps_per_set": 7
+          }
+        },
+        {
+          "exercise_id": "wall_hspu_partial",
+          "name": "Wall Handstand Push-up Partial Range",
+          "sets": 2,
+          "target": {
+            "reps_per_set": 6
+          },
+          "technique_note": "Controlled short range with safe exit, no head impact."
+        },
+        {
+          "exercise_id": "pseudo_planche_pushup",
+          "name": "Pseudo Planche Push-ups",
+          "sets": 2,
+          "target": {
+            "reps_per_set": 10
+          }
+        },
+        {
+          "exercise_id": "wall_handstand",
+          "name": "Wall Handstand Hold",
+          "sets": 2,
+          "target": {
+            "hold_seconds_per_set": 33
+          },
+          "technique_note": "Log manually only when alignment, balance, and pain-free technique are maintained."
+        }
+      ],
+      "notes": "Full-session challenge: all prescribed sets must pass in one saved attempt. Use pain-free controlled form; rest/repeat rather than force progression. Advanced skills may take many months or longer."
+    },
+    {
+      "id": "home_pushups_L060",
+      "number": 60,
+      "section_id": "home_pushups_S06",
+      "name": "Level 60 — Tuck Planche & HSPU Prep",
+      "focus": "Tuck Planche & HSPU Prep",
+      "exercises": [
+        {
+          "exercise_id": "tuck_planche",
+          "name": "Tuck Planche Hold",
+          "sets": 2,
+          "target": {
+            "hold_seconds_per_set": 9
+          },
+          "technique_note": "Use stable parallettes; keep shoulders protracted and stop if wrist pain."
+        },
+        {
+          "exercise_id": "elevated_pike_pushup",
+          "name": "Feet-elevated Pike Push-ups",
+          "sets": 3,
+          "target": {
+            "reps_per_set": 8
+          }
+        },
+        {
+          "exercise_id": "wall_hspu_partial",
+          "name": "Wall Handstand Push-up Partial Range",
+          "sets": 2,
+          "target": {
+            "reps_per_set": 6
+          },
+          "technique_note": "Controlled short range with safe exit, no head impact."
+        },
+        {
+          "exercise_id": "pseudo_planche_pushup",
+          "name": "Pseudo Planche Push-ups",
+          "sets": 2,
+          "target": {
+            "reps_per_set": 10
+          }
+        },
+        {
+          "exercise_id": "wall_handstand",
+          "name": "Wall Handstand Hold",
+          "sets": 2,
+          "target": {
+            "hold_seconds_per_set": 35
+          },
+          "technique_note": "Log manually only when alignment, balance, and pain-free technique are maintained."
+        }
+      ],
+      "notes": "Full-session challenge: all prescribed sets must pass in one saved attempt. Use pain-free controlled form; rest/repeat rather than force progression. Advanced skills may take many months or longer."
+    },
+    {
+      "id": "home_pushups_L061",
+      "number": 61,
+      "section_id": "home_pushups_S07",
+      "name": "Level 61 — Advanced Planche & HSPU",
+      "focus": "Advanced Planche & HSPU",
+      "exercises": [
+        {
+          "exercise_id": "advanced_tuck_planche",
+          "name": "Advanced Tuck Planche Hold",
+          "sets": 2,
+          "target": {
+            "hold_seconds_per_set": 3
+          },
+          "technique_note": "Log manually only when alignment, balance, and pain-free technique are maintained."
+        },
+        {
+          "exercise_id": "wall_hspu",
+          "name": "Wall-supported Handstand Push-ups",
+          "sets": 3,
+          "target": {
+            "reps_per_set": 2
+          },
+          "technique_note": "Only with pain-free strict form; regress to partial range when needed."
+        },
+        {
+          "exercise_id": "pseudo_planche_pushup",
+          "name": "Pseudo Planche Push-ups",
+          "sets": 2,
+          "target": {
+            "reps_per_set": 7
+          }
+        },
+        {
+          "exercise_id": "archer_pushup",
+          "name": "Archer Push-ups",
+          "sets": 2,
+          "target": {
+            "reps_per_set": 4,
+            "per_side": true
+          }
+        },
+        {
+          "exercise_id": "freestanding_handstand",
+          "name": "Freestanding Handstand Hold",
+          "sets": 2,
+          "target": {
+            "hold_seconds_per_set": 2
+          },
+          "technique_note": "Count only real balanced seconds; use safe fall technique."
+        }
+      ],
+      "notes": "Full-session challenge: all prescribed sets must pass in one saved attempt. Use pain-free controlled form; rest/repeat rather than force progression. Advanced skills may take many months or longer."
+    },
+    {
+      "id": "home_pushups_L062",
+      "number": 62,
+      "section_id": "home_pushups_S07",
+      "name": "Level 62 — Advanced Planche & HSPU",
+      "focus": "Advanced Planche & HSPU",
+      "exercises": [
+        {
+          "exercise_id": "advanced_tuck_planche",
+          "name": "Advanced Tuck Planche Hold",
+          "sets": 2,
+          "target": {
+            "hold_seconds_per_set": 4
+          },
+          "technique_note": "Log manually only when alignment, balance, and pain-free technique are maintained."
+        },
+        {
+          "exercise_id": "wall_hspu",
+          "name": "Wall-supported Handstand Push-ups",
+          "sets": 3,
+          "target": {
+            "reps_per_set": 2
+          },
+          "technique_note": "Only with pain-free strict form; regress to partial range when needed."
+        },
+        {
+          "exercise_id": "pseudo_planche_pushup",
+          "name": "Pseudo Planche Push-ups",
+          "sets": 2,
+          "target": {
+            "reps_per_set": 7
+          }
+        },
+        {
+          "exercise_id": "archer_pushup",
+          "name": "Archer Push-ups",
+          "sets": 2,
+          "target": {
+            "reps_per_set": 4,
+            "per_side": true
+          }
+        },
+        {
+          "exercise_id": "freestanding_handstand",
+          "name": "Freestanding Handstand Hold",
+          "sets": 2,
+          "target": {
+            "hold_seconds_per_set": 3
+          },
+          "technique_note": "Count only real balanced seconds; use safe fall technique."
+        }
+      ],
+      "notes": "Full-session challenge: all prescribed sets must pass in one saved attempt. Use pain-free controlled form; rest/repeat rather than force progression. Advanced skills may take many months or longer."
+    },
+    {
+      "id": "home_pushups_L063",
+      "number": 63,
+      "section_id": "home_pushups_S07",
+      "name": "Level 63 — Advanced Planche & HSPU",
+      "focus": "Advanced Planche & HSPU",
+      "exercises": [
+        {
+          "exercise_id": "advanced_tuck_planche",
+          "name": "Advanced Tuck Planche Hold",
+          "sets": 2,
+          "target": {
+            "hold_seconds_per_set": 4
+          },
+          "technique_note": "Log manually only when alignment, balance, and pain-free technique are maintained."
+        },
+        {
+          "exercise_id": "wall_hspu",
+          "name": "Wall-supported Handstand Push-ups",
+          "sets": 3,
+          "target": {
+            "reps_per_set": 3
+          },
+          "technique_note": "Only with pain-free strict form; regress to partial range when needed."
+        },
+        {
+          "exercise_id": "pseudo_planche_pushup",
+          "name": "Pseudo Planche Push-ups",
+          "sets": 2,
+          "target": {
+            "reps_per_set": 8
+          }
+        },
+        {
+          "exercise_id": "archer_pushup",
+          "name": "Archer Push-ups",
+          "sets": 2,
+          "target": {
+            "reps_per_set": 5,
+            "per_side": true
+          }
+        },
+        {
+          "exercise_id": "freestanding_handstand",
+          "name": "Freestanding Handstand Hold",
+          "sets": 2,
+          "target": {
+            "hold_seconds_per_set": 3
+          },
+          "technique_note": "Count only real balanced seconds; use safe fall technique."
+        }
+      ],
+      "notes": "Full-session challenge: all prescribed sets must pass in one saved attempt. Use pain-free controlled form; rest/repeat rather than force progression. Advanced skills may take many months or longer."
+    },
+    {
+      "id": "home_pushups_L064",
+      "number": 64,
+      "section_id": "home_pushups_S07",
+      "name": "Level 64 — Advanced Planche & HSPU",
+      "focus": "Advanced Planche & HSPU",
+      "exercises": [
+        {
+          "exercise_id": "advanced_tuck_planche",
+          "name": "Advanced Tuck Planche Hold",
+          "sets": 2,
+          "target": {
+            "hold_seconds_per_set": 5
+          },
+          "technique_note": "Log manually only when alignment, balance, and pain-free technique are maintained."
+        },
+        {
+          "exercise_id": "wall_hspu",
+          "name": "Wall-supported Handstand Push-ups",
+          "sets": 3,
+          "target": {
+            "reps_per_set": 3
+          },
+          "technique_note": "Only with pain-free strict form; regress to partial range when needed."
+        },
+        {
+          "exercise_id": "pseudo_planche_pushup",
+          "name": "Pseudo Planche Push-ups",
+          "sets": 2,
+          "target": {
+            "reps_per_set": 8
+          }
+        },
+        {
+          "exercise_id": "archer_pushup",
+          "name": "Archer Push-ups",
+          "sets": 2,
+          "target": {
+            "reps_per_set": 5,
+            "per_side": true
+          }
+        },
+        {
+          "exercise_id": "freestanding_handstand",
+          "name": "Freestanding Handstand Hold",
+          "sets": 2,
+          "target": {
+            "hold_seconds_per_set": 4
+          },
+          "technique_note": "Count only real balanced seconds; use safe fall technique."
+        }
+      ],
+      "notes": "Full-session challenge: all prescribed sets must pass in one saved attempt. Use pain-free controlled form; rest/repeat rather than force progression. Advanced skills may take many months or longer."
+    },
+    {
+      "id": "home_pushups_L065",
+      "number": 65,
+      "section_id": "home_pushups_S07",
+      "name": "Level 65 — Advanced Planche & HSPU",
+      "focus": "Advanced Planche & HSPU",
+      "exercises": [
+        {
+          "exercise_id": "advanced_tuck_planche",
+          "name": "Advanced Tuck Planche Hold",
+          "sets": 2,
+          "target": {
+            "hold_seconds_per_set": 6
+          },
+          "technique_note": "Log manually only when alignment, balance, and pain-free technique are maintained."
+        },
+        {
+          "exercise_id": "wall_hspu",
+          "name": "Wall-supported Handstand Push-ups",
+          "sets": 3,
+          "target": {
+            "reps_per_set": 4
+          },
+          "technique_note": "Only with pain-free strict form; regress to partial range when needed."
+        },
+        {
+          "exercise_id": "pseudo_planche_pushup",
+          "name": "Pseudo Planche Push-ups",
+          "sets": 2,
+          "target": {
+            "reps_per_set": 9
+          }
+        },
+        {
+          "exercise_id": "archer_pushup",
+          "name": "Archer Push-ups",
+          "sets": 2,
+          "target": {
+            "reps_per_set": 5,
+            "per_side": true
+          }
+        },
+        {
+          "exercise_id": "freestanding_handstand",
+          "name": "Freestanding Handstand Hold",
+          "sets": 2,
+          "target": {
+            "hold_seconds_per_set": 5
+          },
+          "technique_note": "Count only real balanced seconds; use safe fall technique."
+        }
+      ],
+      "notes": "Full-session challenge: all prescribed sets must pass in one saved attempt. Use pain-free controlled form; rest/repeat rather than force progression. Advanced skills may take many months or longer."
+    },
+    {
+      "id": "home_pushups_L066",
+      "number": 66,
+      "section_id": "home_pushups_S07",
+      "name": "Level 66 — Advanced Planche & HSPU",
+      "focus": "Advanced Planche & HSPU",
+      "exercises": [
+        {
+          "exercise_id": "advanced_tuck_planche",
+          "name": "Advanced Tuck Planche Hold",
+          "sets": 2,
+          "target": {
+            "hold_seconds_per_set": 6
+          },
+          "technique_note": "Log manually only when alignment, balance, and pain-free technique are maintained."
+        },
+        {
+          "exercise_id": "wall_hspu",
+          "name": "Wall-supported Handstand Push-ups",
+          "sets": 3,
+          "target": {
+            "reps_per_set": 4
+          },
+          "technique_note": "Only with pain-free strict form; regress to partial range when needed."
+        },
+        {
+          "exercise_id": "pseudo_planche_pushup",
+          "name": "Pseudo Planche Push-ups",
+          "sets": 2,
+          "target": {
+            "reps_per_set": 9
+          }
+        },
+        {
+          "exercise_id": "archer_pushup",
+          "name": "Archer Push-ups",
+          "sets": 2,
+          "target": {
+            "reps_per_set": 6,
+            "per_side": true
+          }
+        },
+        {
+          "exercise_id": "freestanding_handstand",
+          "name": "Freestanding Handstand Hold",
+          "sets": 2,
+          "target": {
+            "hold_seconds_per_set": 5
+          },
+          "technique_note": "Count only real balanced seconds; use safe fall technique."
+        }
+      ],
+      "notes": "Full-session challenge: all prescribed sets must pass in one saved attempt. Use pain-free controlled form; rest/repeat rather than force progression. Advanced skills may take many months or longer."
+    },
+    {
+      "id": "home_pushups_L067",
+      "number": 67,
+      "section_id": "home_pushups_S07",
+      "name": "Level 67 — Advanced Planche & HSPU",
+      "focus": "Advanced Planche & HSPU",
+      "exercises": [
+        {
+          "exercise_id": "advanced_tuck_planche",
+          "name": "Advanced Tuck Planche Hold",
+          "sets": 2,
+          "target": {
+            "hold_seconds_per_set": 7
+          },
+          "technique_note": "Log manually only when alignment, balance, and pain-free technique are maintained."
+        },
+        {
+          "exercise_id": "wall_hspu",
+          "name": "Wall-supported Handstand Push-ups",
+          "sets": 3,
+          "target": {
+            "reps_per_set": 5
+          },
+          "technique_note": "Only with pain-free strict form; regress to partial range when needed."
+        },
+        {
+          "exercise_id": "pseudo_planche_pushup",
+          "name": "Pseudo Planche Push-ups",
+          "sets": 2,
+          "target": {
+            "reps_per_set": 10
+          }
+        },
+        {
+          "exercise_id": "archer_pushup",
+          "name": "Archer Push-ups",
+          "sets": 2,
+          "target": {
+            "reps_per_set": 6,
+            "per_side": true
+          }
+        },
+        {
+          "exercise_id": "freestanding_handstand",
+          "name": "Freestanding Handstand Hold",
+          "sets": 2,
+          "target": {
+            "hold_seconds_per_set": 6
+          },
+          "technique_note": "Count only real balanced seconds; use safe fall technique."
+        }
+      ],
+      "notes": "Full-session challenge: all prescribed sets must pass in one saved attempt. Use pain-free controlled form; rest/repeat rather than force progression. Advanced skills may take many months or longer."
+    },
+    {
+      "id": "home_pushups_L068",
+      "number": 68,
+      "section_id": "home_pushups_S07",
+      "name": "Level 68 — Advanced Planche & HSPU",
+      "focus": "Advanced Planche & HSPU",
+      "exercises": [
+        {
+          "exercise_id": "advanced_tuck_planche",
+          "name": "Advanced Tuck Planche Hold",
+          "sets": 2,
+          "target": {
+            "hold_seconds_per_set": 8
+          },
+          "technique_note": "Log manually only when alignment, balance, and pain-free technique are maintained."
+        },
+        {
+          "exercise_id": "wall_hspu",
+          "name": "Wall-supported Handstand Push-ups",
+          "sets": 3,
+          "target": {
+            "reps_per_set": 5
+          },
+          "technique_note": "Only with pain-free strict form; regress to partial range when needed."
+        },
+        {
+          "exercise_id": "pseudo_planche_pushup",
+          "name": "Pseudo Planche Push-ups",
+          "sets": 2,
+          "target": {
+            "reps_per_set": 10
+          }
+        },
+        {
+          "exercise_id": "archer_pushup",
+          "name": "Archer Push-ups",
+          "sets": 2,
+          "target": {
+            "reps_per_set": 6,
+            "per_side": true
+          }
+        },
+        {
+          "exercise_id": "freestanding_handstand",
+          "name": "Freestanding Handstand Hold",
+          "sets": 2,
+          "target": {
+            "hold_seconds_per_set": 7
+          },
+          "technique_note": "Count only real balanced seconds; use safe fall technique."
+        }
+      ],
+      "notes": "Full-session challenge: all prescribed sets must pass in one saved attempt. Use pain-free controlled form; rest/repeat rather than force progression. Advanced skills may take many months or longer."
+    },
+    {
+      "id": "home_pushups_L069",
+      "number": 69,
+      "section_id": "home_pushups_S07",
+      "name": "Level 69 — Advanced Planche & HSPU",
+      "focus": "Advanced Planche & HSPU",
+      "exercises": [
+        {
+          "exercise_id": "advanced_tuck_planche",
+          "name": "Advanced Tuck Planche Hold",
+          "sets": 2,
+          "target": {
+            "hold_seconds_per_set": 8
+          },
+          "technique_note": "Log manually only when alignment, balance, and pain-free technique are maintained."
+        },
+        {
+          "exercise_id": "wall_hspu",
+          "name": "Wall-supported Handstand Push-ups",
+          "sets": 3,
+          "target": {
+            "reps_per_set": 6
+          },
+          "technique_note": "Only with pain-free strict form; regress to partial range when needed."
+        },
+        {
+          "exercise_id": "pseudo_planche_pushup",
+          "name": "Pseudo Planche Push-ups",
+          "sets": 2,
+          "target": {
+            "reps_per_set": 11
+          }
+        },
+        {
+          "exercise_id": "archer_pushup",
+          "name": "Archer Push-ups",
+          "sets": 2,
+          "target": {
+            "reps_per_set": 7,
+            "per_side": true
+          }
+        },
+        {
+          "exercise_id": "freestanding_handstand",
+          "name": "Freestanding Handstand Hold",
+          "sets": 2,
+          "target": {
+            "hold_seconds_per_set": 7
+          },
+          "technique_note": "Count only real balanced seconds; use safe fall technique."
+        }
+      ],
+      "notes": "Full-session challenge: all prescribed sets must pass in one saved attempt. Use pain-free controlled form; rest/repeat rather than force progression. Advanced skills may take many months or longer."
+    },
+    {
+      "id": "home_pushups_L070",
+      "number": 70,
+      "section_id": "home_pushups_S07",
+      "name": "Level 70 — Advanced Planche & HSPU",
+      "focus": "Advanced Planche & HSPU",
+      "exercises": [
+        {
+          "exercise_id": "advanced_tuck_planche",
+          "name": "Advanced Tuck Planche Hold",
+          "sets": 2,
+          "target": {
+            "hold_seconds_per_set": 9
+          },
+          "technique_note": "Log manually only when alignment, balance, and pain-free technique are maintained."
+        },
+        {
+          "exercise_id": "wall_hspu",
+          "name": "Wall-supported Handstand Push-ups",
+          "sets": 3,
+          "target": {
+            "reps_per_set": 6
+          },
+          "technique_note": "Only with pain-free strict form; regress to partial range when needed."
+        },
+        {
+          "exercise_id": "pseudo_planche_pushup",
+          "name": "Pseudo Planche Push-ups",
+          "sets": 2,
+          "target": {
+            "reps_per_set": 11
+          }
+        },
+        {
+          "exercise_id": "archer_pushup",
+          "name": "Archer Push-ups",
+          "sets": 2,
+          "target": {
+            "reps_per_set": 7,
+            "per_side": true
+          }
+        },
+        {
+          "exercise_id": "freestanding_handstand",
+          "name": "Freestanding Handstand Hold",
+          "sets": 2,
+          "target": {
+            "hold_seconds_per_set": 8
+          },
+          "technique_note": "Count only real balanced seconds; use safe fall technique."
+        }
+      ],
+      "notes": "Full-session challenge: all prescribed sets must pass in one saved attempt. Use pain-free controlled form; rest/repeat rather than force progression. Advanced skills may take many months or longer."
+    },
+    {
+      "id": "home_pushups_L071",
+      "number": 71,
+      "section_id": "home_pushups_S08",
+      "name": "Level 71 — Elite Push & Balance",
+      "focus": "Elite Push & Balance",
+      "exercises": [
+        {
+          "exercise_id": "straddle_planche",
+          "name": "Straddle Planche Hold",
+          "sets": 2,
+          "target": {
+            "hold_seconds_per_set": 2
+          },
+          "technique_note": "Elite aspirational skill: require strict shape, safe supports and qualified coaching when possible."
+        },
+        {
+          "exercise_id": "wall_hspu",
+          "name": "Wall-supported Handstand Push-ups",
+          "sets": 3,
+          "target": {
+            "reps_per_set": 4
+          }
+        },
+        {
+          "exercise_id": "freestanding_handstand",
+          "name": "Freestanding Handstand Hold",
+          "sets": 2,
+          "target": {
+            "hold_seconds_per_set": 5
+          },
+          "technique_note": "Log manually only when alignment, balance, and pain-free technique are maintained."
+        },
+        {
+          "exercise_id": "weighted_pushup",
+          "name": "Weighted Push-ups",
+          "sets": 3,
+          "target": {
+            "reps_per_set": 5,
+            "load": {
+              "mode": "absolute_added_kg",
+              "kg": 5
+            }
+          },
+          "technique_note": "Secure weighted vest only; stop if technique deteriorates."
+        },
+        {
+          "exercise_id": "pseudo_planche_pushup",
+          "name": "Pseudo Planche Push-ups",
+          "sets": 2,
+          "target": {
+            "reps_per_set": 7
+          }
+        }
+      ],
+      "notes": "Full-session challenge: all prescribed sets must pass in one saved attempt. Use pain-free controlled form; rest/repeat rather than force progression. Advanced skills may take many months or longer."
+    },
+    {
+      "id": "home_pushups_L072",
+      "number": 72,
+      "section_id": "home_pushups_S08",
+      "name": "Level 72 — Elite Push & Balance",
+      "focus": "Elite Push & Balance",
+      "exercises": [
+        {
+          "exercise_id": "straddle_planche",
+          "name": "Straddle Planche Hold",
+          "sets": 2,
+          "target": {
+            "hold_seconds_per_set": 2
+          },
+          "technique_note": "Elite aspirational skill: require strict shape, safe supports and qualified coaching when possible."
+        },
+        {
+          "exercise_id": "wall_hspu",
+          "name": "Wall-supported Handstand Push-ups",
+          "sets": 3,
+          "target": {
+            "reps_per_set": 5
+          }
+        },
+        {
+          "exercise_id": "freestanding_handstand",
+          "name": "Freestanding Handstand Hold",
+          "sets": 2,
+          "target": {
+            "hold_seconds_per_set": 7
+          },
+          "technique_note": "Log manually only when alignment, balance, and pain-free technique are maintained."
+        },
+        {
+          "exercise_id": "weighted_pushup",
+          "name": "Weighted Push-ups",
+          "sets": 3,
+          "target": {
+            "reps_per_set": 5,
+            "load": {
+              "mode": "absolute_added_kg",
+              "kg": 5
+            }
+          },
+          "technique_note": "Secure weighted vest only; stop if technique deteriorates."
+        },
+        {
+          "exercise_id": "pseudo_planche_pushup",
+          "name": "Pseudo Planche Push-ups",
+          "sets": 2,
+          "target": {
+            "reps_per_set": 8
+          }
+        }
+      ],
+      "notes": "Full-session challenge: all prescribed sets must pass in one saved attempt. Use pain-free controlled form; rest/repeat rather than force progression. Advanced skills may take many months or longer."
+    },
+    {
+      "id": "home_pushups_L073",
+      "number": 73,
+      "section_id": "home_pushups_S08",
+      "name": "Level 73 — Elite Push & Balance",
+      "focus": "Elite Push & Balance",
+      "exercises": [
+        {
+          "exercise_id": "straddle_planche",
+          "name": "Straddle Planche Hold",
+          "sets": 2,
+          "target": {
+            "hold_seconds_per_set": 3
+          },
+          "technique_note": "Elite aspirational skill: require strict shape, safe supports and qualified coaching when possible."
+        },
+        {
+          "exercise_id": "wall_hspu",
+          "name": "Wall-supported Handstand Push-ups",
+          "sets": 3,
+          "target": {
+            "reps_per_set": 5
+          }
+        },
+        {
+          "exercise_id": "freestanding_handstand",
+          "name": "Freestanding Handstand Hold",
+          "sets": 2,
+          "target": {
+            "hold_seconds_per_set": 8
+          },
+          "technique_note": "Log manually only when alignment, balance, and pain-free technique are maintained."
+        },
+        {
+          "exercise_id": "weighted_pushup",
+          "name": "Weighted Push-ups",
+          "sets": 3,
+          "target": {
+            "reps_per_set": 6,
+            "load": {
+              "mode": "absolute_added_kg",
+              "kg": 7.5
+            }
+          },
+          "technique_note": "Secure weighted vest only; stop if technique deteriorates."
+        },
+        {
+          "exercise_id": "pseudo_planche_pushup",
+          "name": "Pseudo Planche Push-ups",
+          "sets": 2,
+          "target": {
+            "reps_per_set": 8
+          }
+        }
+      ],
+      "notes": "Full-session challenge: all prescribed sets must pass in one saved attempt. Use pain-free controlled form; rest/repeat rather than force progression. Advanced skills may take many months or longer."
+    },
+    {
+      "id": "home_pushups_L074",
+      "number": 74,
+      "section_id": "home_pushups_S08",
+      "name": "Level 74 — Elite Push & Balance",
+      "focus": "Elite Push & Balance",
+      "exercises": [
+        {
+          "exercise_id": "straddle_planche",
+          "name": "Straddle Planche Hold",
+          "sets": 2,
+          "target": {
+            "hold_seconds_per_set": 3
+          },
+          "technique_note": "Elite aspirational skill: require strict shape, safe supports and qualified coaching when possible."
+        },
+        {
+          "exercise_id": "wall_hspu",
+          "name": "Wall-supported Handstand Push-ups",
+          "sets": 3,
+          "target": {
+            "reps_per_set": 6
+          }
+        },
+        {
+          "exercise_id": "freestanding_handstand",
+          "name": "Freestanding Handstand Hold",
+          "sets": 2,
+          "target": {
+            "hold_seconds_per_set": 10
+          },
+          "technique_note": "Log manually only when alignment, balance, and pain-free technique are maintained."
+        },
+        {
+          "exercise_id": "weighted_pushup",
+          "name": "Weighted Push-ups",
+          "sets": 3,
+          "target": {
+            "reps_per_set": 6,
+            "load": {
+              "mode": "absolute_added_kg",
+              "kg": 7.5
+            }
+          },
+          "technique_note": "Secure weighted vest only; stop if technique deteriorates."
+        },
+        {
+          "exercise_id": "pseudo_planche_pushup",
+          "name": "Pseudo Planche Push-ups",
+          "sets": 2,
+          "target": {
+            "reps_per_set": 9
+          }
+        }
+      ],
+      "notes": "Full-session challenge: all prescribed sets must pass in one saved attempt. Use pain-free controlled form; rest/repeat rather than force progression. Advanced skills may take many months or longer."
+    },
+    {
+      "id": "home_pushups_L075",
+      "number": 75,
+      "section_id": "home_pushups_S08",
+      "name": "Level 75 — Elite Push & Balance",
+      "focus": "Elite Push & Balance",
+      "exercises": [
+        {
+          "exercise_id": "straddle_planche",
+          "name": "Straddle Planche Hold",
+          "sets": 2,
+          "target": {
+            "hold_seconds_per_set": 4
+          },
+          "technique_note": "Elite aspirational skill: require strict shape, safe supports and qualified coaching when possible."
+        },
+        {
+          "exercise_id": "wall_hspu",
+          "name": "Wall-supported Handstand Push-ups",
+          "sets": 3,
+          "target": {
+            "reps_per_set": 6
+          }
+        },
+        {
+          "exercise_id": "freestanding_handstand",
+          "name": "Freestanding Handstand Hold",
+          "sets": 2,
+          "target": {
+            "hold_seconds_per_set": 12
+          },
+          "technique_note": "Log manually only when alignment, balance, and pain-free technique are maintained."
+        },
+        {
+          "exercise_id": "weighted_pushup",
+          "name": "Weighted Push-ups",
+          "sets": 3,
+          "target": {
+            "reps_per_set": 6,
+            "load": {
+              "mode": "absolute_added_kg",
+              "kg": 10
+            }
+          },
+          "technique_note": "Secure weighted vest only; stop if technique deteriorates."
+        },
+        {
+          "exercise_id": "pseudo_planche_pushup",
+          "name": "Pseudo Planche Push-ups",
+          "sets": 2,
+          "target": {
+            "reps_per_set": 9
+          }
+        }
+      ],
+      "notes": "Full-session challenge: all prescribed sets must pass in one saved attempt. Use pain-free controlled form; rest/repeat rather than force progression. Advanced skills may take many months or longer."
+    },
+    {
+      "id": "home_pushups_L076",
+      "number": 76,
+      "section_id": "home_pushups_S08",
+      "name": "Level 76 — Elite Push & Balance",
+      "focus": "Elite Push & Balance",
+      "exercises": [
+        {
+          "exercise_id": "straddle_planche",
+          "name": "Straddle Planche Hold",
+          "sets": 2,
+          "target": {
+            "hold_seconds_per_set": 4
+          },
+          "technique_note": "Elite aspirational skill: require strict shape, safe supports and qualified coaching when possible."
+        },
+        {
+          "exercise_id": "wall_hspu",
+          "name": "Wall-supported Handstand Push-ups",
+          "sets": 3,
+          "target": {
+            "reps_per_set": 7
+          }
+        },
+        {
+          "exercise_id": "freestanding_handstand",
+          "name": "Freestanding Handstand Hold",
+          "sets": 2,
+          "target": {
+            "hold_seconds_per_set": 13
+          },
+          "technique_note": "Log manually only when alignment, balance, and pain-free technique are maintained."
+        },
+        {
+          "exercise_id": "weighted_pushup",
+          "name": "Weighted Push-ups",
+          "sets": 3,
+          "target": {
+            "reps_per_set": 7,
+            "load": {
+              "mode": "absolute_added_kg",
+              "kg": 10
+            }
+          },
+          "technique_note": "Secure weighted vest only; stop if technique deteriorates."
+        },
+        {
+          "exercise_id": "pseudo_planche_pushup",
+          "name": "Pseudo Planche Push-ups",
+          "sets": 2,
+          "target": {
+            "reps_per_set": 10
+          }
+        }
+      ],
+      "notes": "Full-session challenge: all prescribed sets must pass in one saved attempt. Use pain-free controlled form; rest/repeat rather than force progression. Advanced skills may take many months or longer."
+    },
+    {
+      "id": "home_pushups_L077",
+      "number": 77,
+      "section_id": "home_pushups_S08",
+      "name": "Level 77 — Elite Push & Balance",
+      "focus": "Elite Push & Balance",
+      "exercises": [
+        {
+          "exercise_id": "straddle_planche",
+          "name": "Straddle Planche Hold",
+          "sets": 2,
+          "target": {
+            "hold_seconds_per_set": 5
+          },
+          "technique_note": "Elite aspirational skill: require strict shape, safe supports and qualified coaching when possible."
+        },
+        {
+          "exercise_id": "wall_hspu",
+          "name": "Wall-supported Handstand Push-ups",
+          "sets": 3,
+          "target": {
+            "reps_per_set": 7
+          }
+        },
+        {
+          "exercise_id": "freestanding_handstand",
+          "name": "Freestanding Handstand Hold",
+          "sets": 2,
+          "target": {
+            "hold_seconds_per_set": 15
+          },
+          "technique_note": "Log manually only when alignment, balance, and pain-free technique are maintained."
+        },
+        {
+          "exercise_id": "weighted_pushup",
+          "name": "Weighted Push-ups",
+          "sets": 3,
+          "target": {
+            "reps_per_set": 7,
+            "load": {
+              "mode": "absolute_added_kg",
+              "kg": 12.5
+            }
+          },
+          "technique_note": "Secure weighted vest only; stop if technique deteriorates."
+        },
+        {
+          "exercise_id": "pseudo_planche_pushup",
+          "name": "Pseudo Planche Push-ups",
+          "sets": 2,
+          "target": {
+            "reps_per_set": 10
+          }
+        }
+      ],
+      "notes": "Full-session challenge: all prescribed sets must pass in one saved attempt. Use pain-free controlled form; rest/repeat rather than force progression. Advanced skills may take many months or longer."
+    },
+    {
+      "id": "home_pushups_L078",
+      "number": 78,
+      "section_id": "home_pushups_S08",
+      "name": "Level 78 — Elite Push & Balance",
+      "focus": "Elite Push & Balance",
+      "exercises": [
+        {
+          "exercise_id": "straddle_planche",
+          "name": "Straddle Planche Hold",
+          "sets": 2,
+          "target": {
+            "hold_seconds_per_set": 5
+          },
+          "technique_note": "Elite aspirational skill: require strict shape, safe supports and qualified coaching when possible."
+        },
+        {
+          "exercise_id": "wall_hspu",
+          "name": "Wall-supported Handstand Push-ups",
+          "sets": 3,
+          "target": {
+            "reps_per_set": 8
+          }
+        },
+        {
+          "exercise_id": "freestanding_handstand",
+          "name": "Freestanding Handstand Hold",
+          "sets": 2,
+          "target": {
+            "hold_seconds_per_set": 17
+          },
+          "technique_note": "Log manually only when alignment, balance, and pain-free technique are maintained."
+        },
+        {
+          "exercise_id": "weighted_pushup",
+          "name": "Weighted Push-ups",
+          "sets": 3,
+          "target": {
+            "reps_per_set": 7,
+            "load": {
+              "mode": "absolute_added_kg",
+              "kg": 12.5
+            }
+          },
+          "technique_note": "Secure weighted vest only; stop if technique deteriorates."
+        },
+        {
+          "exercise_id": "pseudo_planche_pushup",
+          "name": "Pseudo Planche Push-ups",
+          "sets": 2,
+          "target": {
+            "reps_per_set": 11
+          }
+        }
+      ],
+      "notes": "Full-session challenge: all prescribed sets must pass in one saved attempt. Use pain-free controlled form; rest/repeat rather than force progression. Advanced skills may take many months or longer."
+    },
+    {
+      "id": "home_pushups_L079",
+      "number": 79,
+      "section_id": "home_pushups_S08",
+      "name": "Level 79 — Elite Push & Balance",
+      "focus": "Elite Push & Balance",
+      "exercises": [
+        {
+          "exercise_id": "straddle_planche",
+          "name": "Straddle Planche Hold",
+          "sets": 2,
+          "target": {
+            "hold_seconds_per_set": 6
+          },
+          "technique_note": "Elite aspirational skill: require strict shape, safe supports and qualified coaching when possible."
+        },
+        {
+          "exercise_id": "wall_hspu",
+          "name": "Wall-supported Handstand Push-ups",
+          "sets": 3,
+          "target": {
+            "reps_per_set": 8
+          }
+        },
+        {
+          "exercise_id": "freestanding_handstand",
+          "name": "Freestanding Handstand Hold",
+          "sets": 2,
+          "target": {
+            "hold_seconds_per_set": 18
+          },
+          "technique_note": "Log manually only when alignment, balance, and pain-free technique are maintained."
+        },
+        {
+          "exercise_id": "weighted_pushup",
+          "name": "Weighted Push-ups",
+          "sets": 3,
+          "target": {
+            "reps_per_set": 8,
+            "load": {
+              "mode": "absolute_added_kg",
+              "kg": 15
+            }
+          },
+          "technique_note": "Secure weighted vest only; stop if technique deteriorates."
+        },
+        {
+          "exercise_id": "pseudo_planche_pushup",
+          "name": "Pseudo Planche Push-ups",
+          "sets": 2,
+          "target": {
+            "reps_per_set": 11
+          }
+        }
+      ],
+      "notes": "Full-session challenge: all prescribed sets must pass in one saved attempt. Use pain-free controlled form; rest/repeat rather than force progression. Advanced skills may take many months or longer."
+    },
+    {
+      "id": "home_pushups_L080",
+      "number": 80,
+      "section_id": "home_pushups_S08",
+      "name": "Level 80 — Elite Push & Balance",
+      "focus": "Elite Push & Balance",
+      "exercises": [
+        {
+          "exercise_id": "full_planche",
+          "name": "Full Planche Hold",
+          "sets": 2,
+          "target": {
+            "hold_seconds_per_set": 2
+          },
+          "technique_note": "Elite aspirational skill: require strict shape, safe supports and qualified coaching when possible."
+        },
+        {
+          "exercise_id": "wall_hspu",
+          "name": "Wall-supported Handstand Push-ups",
+          "sets": 3,
+          "target": {
+            "reps_per_set": 9
+          }
+        },
+        {
+          "exercise_id": "freestanding_handstand",
+          "name": "Freestanding Handstand Hold",
+          "sets": 2,
+          "target": {
+            "hold_seconds_per_set": 20
+          },
+          "technique_note": "Log manually only when alignment, balance, and pain-free technique are maintained."
+        },
+        {
+          "exercise_id": "weighted_pushup",
+          "name": "Weighted Push-ups",
+          "sets": 3,
+          "target": {
+            "reps_per_set": 8,
+            "load": {
+              "mode": "absolute_added_kg",
+              "kg": 15
+            }
+          },
+          "technique_note": "Secure weighted vest only; stop if technique deteriorates."
+        },
+        {
+          "exercise_id": "pseudo_planche_pushup",
+          "name": "Pseudo Planche Push-ups",
+          "sets": 2,
+          "target": {
+            "reps_per_set": 12
+          }
+        }
+      ],
+      "notes": "Full-session challenge: all prescribed sets must pass in one saved attempt. Use pain-free controlled form; rest/repeat rather than force progression. Advanced skills may take many months or longer."
+    }
+  ],
+  "progression_notes": {
+    "version_notice": "V3 removes identical level prescriptions. Maintain versioned historical attempts and target snapshots; never overwrite installed user challenges silently.",
+    "baseline_and_form": "Gym loads are relative to each exercise-specific verified working baseline; new lifts need a new baseline. High-end skills are long-term goals and require strength, balance, safe equipment and technical readiness.",
+    "recovery": "Do not attempt a level every day by default. Friday home practice should be light before Saturday gym push. Failure does not mandate an immediate retry.",
+    "equipment": "Home handstand/planche skills require secure wall, mat/parallettes and safe exits. Muscle-ups require secure bar; weighted movements require proper belt or vest.",
+    "unlock": "All required sets of all exercises must pass in a single explicitly completed session.",
+    "non_repetition": "Every level has a unique complete session prescription; each corrected repeated level advances at least one real per-set repetition or hold requirement, usually two. Exercise continuity is intentional for progressive overload."
+  }
+}
