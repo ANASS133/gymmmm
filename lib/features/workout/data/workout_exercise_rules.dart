@@ -2,15 +2,23 @@ import '../../../core/database/app_database.dart';
 
 enum SetEvaluationStatus { pending, passed, failed }
 
-/// Returns true for bodyweight-assisted calisthenics variations (such as
-/// Foot-assisted Pull-ups) where assistance is provided manually by body/feet
-/// rather than a measurable machine counterweight in kilograms.
+/// Returns true for bodyweight or band-assisted calisthenics variations (such as
+/// Foot-assisted Pull-ups, Band-assisted Pull-ups, Assisted Muscle-up Transitions,
+/// and Assisted Bar Muscle-ups) where assistance is not a measurable machine
+/// counterweight in kilograms.
 bool isBodyweightAssistedExercise(SessionExercise exercise) {
   final text =
       '${exercise.masteryExerciseId ?? ''} ${exercise.name}'.toLowerCase();
   return text.contains('foot_assisted') ||
       text.contains('foot-assisted') ||
-      text.contains('foot assisted');
+      text.contains('foot assisted') ||
+      text.contains('band_assisted') ||
+      text.contains('band-assisted') ||
+      text.contains('band assisted') ||
+      text.contains('muscleup_transition_assisted') ||
+      text.contains('assisted_muscleup') ||
+      text.contains('assisted muscle-up') ||
+      text.contains('assisted bar muscle-up');
 }
 
 bool usesDumbbells(SessionExercise exercise) =>
@@ -20,9 +28,11 @@ bool usesDumbbells(SessionExercise exercise) =>
 bool usesAssistance(SessionExercise exercise, SessionSet set) {
   if (isBodyweightAssistedExercise(exercise)) return false;
   return set.targetAssistanceKg != null ||
-      '${exercise.name} ${exercise.equipment}'.toLowerCase().contains(
-        'assisted',
-      );
+      exercise.equipment.toLowerCase().contains('assisted machine') ||
+      RegExp(
+        r'\bassisted\s+(pull-?up|dip)s?\b',
+        caseSensitive: false,
+      ).hasMatch(exercise.name);
 }
 
 bool usesHold(SessionExercise exercise, SessionSet set) =>

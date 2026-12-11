@@ -46,9 +46,24 @@ class AppShell extends ConsumerWidget {
 
     return Scaffold(
       appBar: AppBar(
-        title: const Text(
-          'FORGE',
-          style: TextStyle(fontWeight: FontWeight.w900, letterSpacing: 4),
+        title: Row(
+          mainAxisSize: MainAxisSize.min,
+          children: [
+            ClipRRect(
+              borderRadius: BorderRadius.circular(7),
+              child: Image.asset(
+                'assets/logo/forge_logo.png',
+                width: 28,
+                height: 28,
+                fit: BoxFit.cover,
+              ),
+            ),
+            const SizedBox(width: 10),
+            const Text(
+              'FORGE',
+              style: TextStyle(fontWeight: FontWeight.w900, letterSpacing: 4),
+            ),
+          ],
         ),
         actions: [
           PopupMenuButton<String>(

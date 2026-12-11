@@ -341,23 +341,51 @@ class ExerciseTargetDefinition {
     final isVariationAssistance =
         assistance is Map<String, dynamic> &&
         assistance['mode']?.toString() == 'variation';
-    if (value.contains('foot_assisted') ||
+    if (isVariationAssistance ||
+        value.contains('foot_assisted') ||
         value.contains('foot-assisted') ||
-        value.contains('foot assisted')) {
-      if (value.contains('pullup') || value.contains('pull-up')) {
+        value.contains('foot assisted') ||
+        value.contains('band_assisted') ||
+        value.contains('band-assisted') ||
+        value.contains('band assisted')) {
+      if (value.contains('pullup') ||
+          value.contains('pull-up') ||
+          value.contains('muscleup') ||
+          value.contains('muscle-up')) {
         return 'Pull-up bar';
       }
       return 'Bodyweight';
     }
-    if (assistance != null && !isVariationAssistance) {
+    if (assistance != null) {
       return 'Assisted machine';
     }
     if (load != null) {
-      if (value.contains('dumbbell') ||
+      final perHandLoad =
+          load is Map<String, dynamic> && load['dumbbell_per_hand'] == true;
+      if (perHandLoad ||
+          value.contains('dumbbell') ||
           value.contains('goblet') ||
           value.contains('biceps') ||
-          value.contains('lateral raise')) {
+          value.contains('hammer curl') ||
+          value.contains('hammer_curl') ||
+          value.contains('lateral raise') ||
+          value.contains('split_squat') ||
+          value.contains('split squat') ||
+          value.contains('single_leg_rdl') ||
+          value.contains('single-leg rdl') ||
+          value.contains('walking_lunge') ||
+          value.contains('walking lunge')) {
         return 'Dumbbells';
+      }
+      if (value.contains('barbell') ||
+          value.contains('deadlift') ||
+          value.contains('back_squat') ||
+          value.contains('back squat') ||
+          value.contains('overhead_press') ||
+          value.contains('overhead press') ||
+          value.contains('hip_thrust') ||
+          value.contains('hip thrust')) {
+        return 'Barbell';
       }
       if (value.contains('cable') ||
           value.contains('pulldown') ||
@@ -365,7 +393,6 @@ class ExerciseTargetDefinition {
           value.contains('pushdown')) {
         return 'Cable machine';
       }
-      if (value.contains('deadlift')) return 'Barbell';
       return 'Machine';
     }
     if (value.contains('hang') ||

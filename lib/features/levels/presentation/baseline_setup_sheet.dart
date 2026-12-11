@@ -428,8 +428,10 @@ class _BaselineSetupSheetState extends ConsumerState<_BaselineSetupSheet> {
                 child: TextField(
                   controller: draft.setsController,
                   keyboardType: TextInputType.number,
-                  decoration: const InputDecoration(
-                    labelText: 'Ref sets',
+                  decoration: InputDecoration(
+                    labelText: draft.exercise.perSide
+                        ? 'Ref sets (per side)'
+                        : 'Ref sets',
                     isDense: true,
                   ),
                 ),
@@ -439,8 +441,10 @@ class _BaselineSetupSheetState extends ConsumerState<_BaselineSetupSheet> {
                 child: TextField(
                   controller: draft.repsController,
                   keyboardType: TextInputType.number,
-                  decoration: const InputDecoration(
-                    labelText: 'Ref reps',
+                  decoration: InputDecoration(
+                    labelText: draft.exercise.perSide
+                        ? 'Ref reps (per side)'
+                        : 'Ref reps',
                     isDense: true,
                   ),
                 ),

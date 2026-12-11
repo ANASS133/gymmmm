@@ -215,9 +215,10 @@ class _WorkoutSetRowState extends State<WorkoutSetRow> {
     final isUntouchedZero =
         _touched[field] != true && _controllers[field]?.text == '0';
     final colors = Theme.of(context).colorScheme;
+    final narrowScreen = MediaQuery.sizeOf(context).width < 400;
 
     return SizedBox(
-      width: 86,
+      width: narrowScreen ? 72 : 86,
       child: TextField(
         key: ValueKey('set-${widget.set.id}-${field.name}'),
         controller: _controllers[field],
