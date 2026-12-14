@@ -1,11 +1,15 @@
 import 'package:material_ui/material_ui.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 
+import '../../../core/database/app_database.dart';
+import '../../../core/exercises/exercise_identity.dart';
+import '../../../core/database/database_providers.dart';
 import '../../../core/widgets/empty_state.dart';
-import '../../program/presentation/exercise_library_screen.dart';
 import '../../program/presentation/program_actions.dart';
+import '../data/exercise_swap_catalog.dart';
 import '../data/workout_providers.dart';
 import '../data/workout_repository.dart';
+import 'quick_swap_sheet.dart';
 import 'workout_save_queue.dart';
 import 'workout_set_row.dart';
 
@@ -216,14 +220,12 @@ class _WorkoutSessionScreenState extends ConsumerState<WorkoutSessionScreen> {
                                 vertical: 4,
                               ),
                               decoration: BoxDecoration(
-                                color: Theme.of(
-                                  context,
-                                ).colorScheme.primary.withValues(alpha: 0.15),
+                                color: Theme.of(context).colorScheme.primary
+                                    .withValues(alpha: 0.15),
                                 borderRadius: BorderRadius.circular(8),
                                 border: Border.all(
-                                  color: Theme.of(
-                                    context,
-                                  ).colorScheme.primary.withValues(alpha: 0.35),
+                                  color: Theme.of(context).colorScheme.primary
+                                      .withValues(alpha: 0.35),
                                 ),
                               ),
                               child: Text(
@@ -310,12 +312,9 @@ class _WorkoutSessionScreenState extends ConsumerState<WorkoutSessionScreen> {
                         itemBuilder: (context, index) {
                           final exercise = workout.exercises[index];
                           final sets = workout.setsFor(exercise.id);
-                          final previous =
-                              workout.previous[exercise.historyKey ??
-                                  exercise.exerciseId];
-                          final dumbbells = exercise.equipment
-                              .toLowerCase()
-                              .contains('dumbbell');
+                          final previous = workout
+                              .previous[ExerciseIdentity.historyKey(exercise)];
+                          final dumbbells = ExerciseIdentity.perHand(exercise);
                           return Padding(
                             key: ValueKey(exercise.id),
                             padding: const EdgeInsets.only(bottom: 24),
@@ -325,58 +324,250 @@ class _WorkoutSessionScreenState extends ConsumerState<WorkoutSessionScreen> {
                                 child: Column(
                                   crossAxisAlignment: CrossAxisAlignment.start,
                                   children: [
-                                    Row(
-                                      children: [
-                                        if (!isMastery)
-                                          ReorderableDragStartListener(
-                                            index: index,
-                                            enabled: !_closing,
-                                            child: const Padding(
-                                              padding: EdgeInsets.only(right: 12),
-                                              child: Icon(Icons.drag_indicator),
-                                            ),
-                                          ),
-                                        Expanded(
-                                          child: Text(
-                                            exercise.name,
-                                            style: Theme.of(context)
-                                                .textTheme
-                                                .titleLarge,
-                                          ),
-                                        ),
-                                        if (!isMastery)
-                                          IconButton(
-                                            tooltip: 'Remove exercise',
-                                            onPressed: _closing
-                                                ? null
-                                                : () async {
-                                                    if (await confirmDelete(
-                                                      context,
-                                                      'Remove ${exercise.name}?',
-                                                      'This removes its logged sets from this session. Your template is preserved.',
-                                                    )) {
-                                                      final removed = await _saves
-                                                          .run(
-                                                            () => repo
-                                                                .removeExercise(
-                                                                  widget
-                                                                      .sessionId,
-                                                                  exercise.id,
-                                                                ),
+                                    Builder(
+                                      builder: (context) {
+                                        final swapInfo =
+                                            ExerciseSwapInfo.tryParse(
+                                              exercise.notes,
+                                            );
+                                        final theme = Theme.of(context);
+                                        final colors = theme.colorScheme;
+                                        final hasLoggedSets = sets.any(
+                                          (s) =>
+                                              s.isCompleted ||
+                                              s.reps != null ||
+                                              s.weightKg != null ||
+                                              s.assistanceKg != null ||
+                                              s.holdSeconds != null,
+                                        );
+
+                                        Future<void> triggerSwap() async {
+                                          if (hasLoggedSets) {
+                                            ScaffoldMessenger.of(
+                                              context,
+                                            ).showSnackBar(
+                                              SnackBar(
+                                                content: Text(
+                                                  'Sets already logged for ${exercise.name}. Clear logged inputs before swapping to protect your training history.',
+                                                ),
+                                              ),
+                                            );
+                                            return;
+                                          }
+                                          final result =
+                                              await showQuickSwapSheet(
+                                                context: context,
+                                                exercise: exercise,
+                                                prescribedSetsCount:
+                                                    sets.length,
+                                                originalTargetReps: sets
+                                                    .firstOrNull
+                                                    ?.targetReps,
+                                              );
+                                          if (result != null) {
+                                            await _saves.run(
+                                              () => repo.swapExercise(
+                                                sessionId: widget.sessionId,
+                                                sessionExerciseId: exercise.id,
+                                                alternative: result.alternative,
+                                                rememberPreference:
+                                                    result.remember,
+                                              ),
+                                            );
+                                          }
+                                        }
+
+                                        if (swapInfo != null) {
+                                          return Row(
+                                            crossAxisAlignment:
+                                                CrossAxisAlignment.start,
+                                            children: [
+                                              if (!isMastery)
+                                                ReorderableDragStartListener(
+                                                  index: index,
+                                                  enabled: !_closing,
+                                                  child: const Padding(
+                                                    padding: EdgeInsets.only(
+                                                      right: 12,
+                                                      top: 4,
+                                                    ),
+                                                    child: Icon(
+                                                      Icons.drag_indicator,
+                                                    ),
+                                                  ),
+                                                ),
+                                              Expanded(
+                                                child: Column(
+                                                  crossAxisAlignment:
+                                                      CrossAxisAlignment.start,
+                                                  children: [
+                                                    Text(
+                                                      '${swapInfo.originalName} → ${exercise.name}',
+                                                      style: theme
+                                                          .textTheme
+                                                          .titleLarge
+                                                          ?.copyWith(
+                                                            fontWeight:
+                                                                FontWeight.w800,
+                                                          ),
+                                                    ),
+                                                    const SizedBox(height: 4),
+                                                    Container(
+                                                      padding:
+                                                          const EdgeInsets.symmetric(
+                                                            horizontal: 7,
+                                                            vertical: 2,
+                                                          ),
+                                                      decoration: BoxDecoration(
+                                                        color: colors.primary
+                                                            .withValues(
+                                                              alpha: 0.15,
+                                                            ),
+                                                        borderRadius:
+                                                            BorderRadius.circular(
+                                                              6,
+                                                            ),
+                                                        border: Border.all(
+                                                          color: colors.primary
+                                                              .withValues(
+                                                                alpha: 0.35,
+                                                              ),
+                                                        ),
+                                                      ),
+                                                      child: Text(
+                                                        swapInfo.isApproved
+                                                            ? 'Substituted (Approved)'
+                                                            : 'Substituted (Custom)',
+                                                        style: TextStyle(
+                                                          fontSize: 10,
+                                                          fontWeight:
+                                                              FontWeight.w800,
+                                                          color: colors.primary,
+                                                          letterSpacing: 0.5,
+                                                        ),
+                                                      ),
+                                                    ),
+                                                  ],
+                                                ),
+                                              ),
+                                              IconButton(
+                                                tooltip:
+                                                    'Revert to ${swapInfo.originalName}',
+                                                icon: const Icon(
+                                                  Icons.undo,
+                                                  size: 20,
+                                                ),
+                                                onPressed: _closing
+                                                    ? null
+                                                    : () async {
+                                                        if (hasLoggedSets) {
+                                                          ScaffoldMessenger.of(
+                                                            context,
+                                                          ).showSnackBar(
+                                                            SnackBar(
+                                                              content: Text(
+                                                                'Sets already logged for ${exercise.name}. Clear logged inputs before reverting to ${swapInfo.originalName}.',
+                                                              ),
+                                                            ),
                                                           );
-                                                      if (removed) {
-                                                        _saves.forgetSets(
-                                                          sets.map((s) => s.id),
+                                                          return;
+                                                        }
+                                                        await _saves.run(
+                                                          () => repo
+                                                              .undoSwapExercise(
+                                                                sessionId: widget
+                                                                    .sessionId,
+                                                                sessionExerciseId:
+                                                                    exercise.id,
+                                                              ),
                                                         );
-                                                      }
-                                                    }
-                                                  },
-                                            icon: const Icon(
-                                              Icons.delete_outline,
-                                              size: 20,
+                                                      },
+                                              ),
+                                              IconButton(
+                                                tooltip: 'Swap again',
+                                                icon: const Icon(
+                                                  Icons.swap_horiz,
+                                                  size: 22,
+                                                ),
+                                                onPressed: _closing
+                                                    ? null
+                                                    : triggerSwap,
+                                              ),
+                                            ],
+                                          );
+                                        }
+
+                                        return Row(
+                                          children: [
+                                            if (!isMastery)
+                                              ReorderableDragStartListener(
+                                                index: index,
+                                                enabled: !_closing,
+                                                child: const Padding(
+                                                  padding: EdgeInsets.only(
+                                                    right: 12,
+                                                  ),
+                                                  child: Icon(
+                                                    Icons.drag_indicator,
+                                                  ),
+                                                ),
+                                              ),
+                                            Expanded(
+                                              child: Text(
+                                                exercise.name,
+                                                style: Theme.of(context)
+                                                    .textTheme
+                                                    .titleLarge,
+                                              ),
                                             ),
-                                          ),
-                                      ],
+                                            IconButton(
+                                              tooltip: 'Swap exercise',
+                                              icon: const Icon(
+                                                Icons.swap_horiz,
+                                                size: 22,
+                                              ),
+                                              onPressed: _closing
+                                                  ? null
+                                                  : triggerSwap,
+                                            ),
+                                            if (!isMastery)
+                                              IconButton(
+                                                tooltip: 'Remove exercise',
+                                                onPressed: _closing
+                                                    ? null
+                                                    : () async {
+                                                        if (await confirmDelete(
+                                                          context,
+                                                          'Remove ${exercise.name}?',
+                                                          'This removes its logged sets from this session. Your template is preserved.',
+                                                        )) {
+                                                          final removed =
+                                                              await _saves.run(
+                                                                () => repo
+                                                                    .removeExercise(
+                                                                      widget
+                                                                          .sessionId,
+                                                                      exercise
+                                                                          .id,
+                                                                    ),
+                                                              );
+                                                          if (removed) {
+                                                            _saves.forgetSets(
+                                                              sets.map(
+                                                                (s) => s.id,
+                                                              ),
+                                                            );
+                                                          }
+                                                        }
+                                                      },
+                                                icon: const Icon(
+                                                  Icons.delete_outline,
+                                                  size: 20,
+                                                ),
+                                              ),
+                                          ],
+                                        );
+                                      },
                                     ),
                                     const SizedBox(height: 8),
                                     Text(
@@ -393,28 +584,29 @@ class _WorkoutSessionScreenState extends ConsumerState<WorkoutSessionScreen> {
                                         ),
                                       ),
                                     const SizedBox(height: 8),
-                                    if (previous == null)
-                                      const Padding(
-                                        padding: EdgeInsets.symmetric(
-                                          vertical: 12,
+                                    Column(
+                                      crossAxisAlignment:
+                                          CrossAxisAlignment.start,
+                                      children: [
+                                        Text(
+                                          'Last Performance',
+                                          style: Theme.of(context)
+                                              .textTheme
+                                              .labelLarge,
                                         ),
-                                        child: Text(
-                                          'No previous completed performance.',
-                                        ),
-                                      )
-                                    else
-                                      ExpansionTile(
-                                        key: PageStorageKey(
-                                          'previous-${exercise.id}',
-                                        ),
-                                        tilePadding: EdgeInsets.zero,
-                                        title: const Text(
-                                          'Previous performance',
-                                        ),
-                                        subtitle: Text(
-                                          '${previous.completedAt.day}/${previous.completedAt.month}/${previous.completedAt.year} / ${previous.name}',
-                                        ),
-                                        children: [
+                                        const SizedBox(height: 6),
+                                        if (previous == null)
+                                          const Text(
+                                            'No previous completed performance.',
+                                          )
+                                        else ...[
+                                          Text(
+                                            'Last session: ${previous.completedAt.day}/${previous.completedAt.month}/${previous.completedAt.year} · ${previous.name}',
+                                            style: Theme.of(context)
+                                                .textTheme
+                                                .bodySmall,
+                                          ),
+                                          const SizedBox(height: 6),
                                           for (
                                             var i = 0;
                                             i < previous.sets.length;
@@ -422,17 +614,15 @@ class _WorkoutSessionScreenState extends ConsumerState<WorkoutSessionScreen> {
                                           )
                                             Padding(
                                               padding: const EdgeInsets.only(
-                                                bottom: 12,
+                                                bottom: 4,
                                               ),
-                                              child: Align(
-                                                alignment: Alignment.centerLeft,
-                                                child: Text(
-                                                  'Set ${i + 1}: ${actualSetLabel(previous.sets[i], perDumbbell: previous.equipment.toLowerCase().contains('dumbbell')).isEmpty ? 'Completed' : actualSetLabel(previous.sets[i], perDumbbell: previous.equipment.toLowerCase().contains('dumbbell'))}',
-                                                ),
+                                              child: Text(
+                                                'Set ${i + 1}: ${actualSetLabel(previous.sets[i], perDumbbell: previous.perHand)}',
                                               ),
                                             ),
                                         ],
-                                      ),
+                                      ],
+                                    ),
                                     const SizedBox(height: 12),
                                     ReorderableListView.builder(
                                       shrinkWrap: true,
@@ -543,13 +733,28 @@ class _WorkoutSessionScreenState extends ConsumerState<WorkoutSessionScreen> {
                           onPressed: _closing
                               ? null
                               : () async {
-                                  final id = await Navigator.push<int>(
-                                    context,
-                                    MaterialPageRoute(
-                                      builder: (_) =>
-                                          const ExerciseLibraryScreen(
-                                            picker: true,
+                                  final db = ref.read(databaseProvider);
+                                  final exercises = await db
+                                      .select(db.exercises)
+                                      .get();
+                                  exercises.sort(
+                                    (a, b) => a.name.compareTo(b.name),
+                                  );
+                                  if (!context.mounted) return;
+                                  final id = await showDialog<int>(
+                                    context: context,
+                                    builder: (ctx) => SimpleDialog(
+                                      title: const Text('Add exercise'),
+                                      children: [
+                                        for (final ex in exercises)
+                                          SimpleDialogOption(
+                                            onPressed: () =>
+                                                Navigator.pop(ctx, ex.id),
+                                            child: Text(
+                                              '${ex.name} (${ex.equipment})',
+                                            ),
                                           ),
+                                      ],
                                     ),
                                   );
                                   if (id != null && mounted) {

@@ -6,7 +6,6 @@ import '../../core/widgets/empty_state.dart';
 import '../../features/home/home_screen.dart';
 import '../../features/levels/presentation/level_hub_screen.dart';
 import '../../features/history/presentation/history_screen.dart';
-import '../../features/program/presentation/exercise_library_screen.dart';
 import '../../features/program/presentation/weekly_schedule.dart';
 import '../../features/progress/presentation/progress_screen.dart';
 import '../../features/profile/data/profile_providers.dart';
@@ -58,13 +57,6 @@ class AppShell extends ConsumerWidget {
               switch (action) {
                 case 'schedule':
                   showProgramManagementSheet(context);
-                case 'library':
-                  Navigator.push<void>(
-                    context,
-                    MaterialPageRoute(
-                      builder: (_) => const ExerciseLibraryScreen(),
-                    ),
-                  );
                 case 'tracks':
                   Navigator.push<void>(
                     context,
@@ -82,15 +74,6 @@ class AppShell extends ConsumerWidget {
                   contentPadding: EdgeInsets.zero,
                   leading: Icon(Icons.calendar_view_week_rounded, size: 18),
                   title: Text('Schedule & Workout Templates'),
-                ),
-              ),
-              PopupMenuItem(
-                value: 'library',
-                child: ListTile(
-                  dense: true,
-                  contentPadding: EdgeInsets.zero,
-                  leading: Icon(Icons.fitness_center_rounded, size: 18),
-                  title: Text('Exercise Library'),
                 ),
               ),
               PopupMenuItem(

@@ -1,4 +1,6 @@
 import '../../../core/database/app_database.dart';
+import '../../../core/exercises/exercise_identity.dart';
+import '../../workout/data/exercise_swap_catalog.dart';
 import 'gym_weight_progression.dart';
 import 'level_models.dart';
 
@@ -33,7 +35,11 @@ class LevelEvaluator {
     String? firstFailureReason;
 
     for (final targetEx in level.exercises) {
-      final matchingExercises = _matchingSessionExercises(targetEx, exercises);
+      final matchingExercises = _matchingSessionExercises(
+        targetEx,
+        exercises,
+        allowApprovedSwap: !isCandidateSkip,
+      );
       final requiredTargets = targetEx.expandedSetTargets;
 
       if (matchingExercises.isEmpty) {
@@ -74,12 +80,19 @@ class LevelEvaluator {
             });
 
       final referenceTarget = referenceTargetsByExerciseId?[targetEx.id];
+      final isApprovedSwap =
+          !isCandidateSkip &&
+          matchingExercises.any((e) {
+            final swap = ExerciseSwapInfo.tryParse(e.notes);
+            return swap != null && swap.isApproved;
+          });
 
       final matchResult = _matchSetsDeterministically(
         requiredTargets: requiredTargets,
         actualSets: completedSets,
         isCandidateSkip: isCandidateSkip,
         referenceTarget: referenceTarget,
+        isApprovedSwap: isApprovedSwap,
       );
 
       final exPassed = matchResult.matchedCount == requiredTargets.length;
@@ -148,9 +161,7 @@ class LevelEvaluator {
 
     final maxLevelNumber = track.levels.isEmpty
         ? currentLevel.number
-        : track.levels
-              .map((l) => l.number)
-              .reduce((a, b) => a > b ? a : b);
+        : track.levels.map((l) => l.number).reduce((a, b) => a > b ? a : b);
 
     final skipped = <LevelDefinition>[];
     LevelDefinition? nextUnlocked;
@@ -201,9 +212,7 @@ class LevelEvaluator {
 
     final trackCompleted =
         nextUnlocked == null &&
-        (skipped.isNotEmpty
-                ? skipped.last.number
-                : currentLevel.number) >=
+        (skipped.isNotEmpty ? skipped.last.number : currentLevel.number) >=
             maxLevelNumber;
 
     return SmartSkipEvaluation(
@@ -224,12 +233,14 @@ class LevelEvaluator {
 
   /// Strict exercise matching:
   /// 1. Prefer exact match on stable `masteryExerciseId` (`exercise_id`).
-  /// 2. Only when `masteryExerciseId` is absent (legacy sessions/fixtures),
+  /// 2. If [allowApprovedSwap] is true, allow exercises with an approved substitution tag.
+  /// 3. Only when `masteryExerciseId` is absent (legacy sessions/fixtures),
   ///    allow exact normalized name equality. Never use substring matching.
   static List<SessionExercise> _matchingSessionExercises(
     ExerciseTargetDefinition targetEx,
-    List<SessionExercise> exercises,
-  ) {
+    List<SessionExercise> exercises, {
+    bool allowApprovedSwap = false,
+  }) {
     final targetId = targetEx.id.trim();
     if (targetId.isNotEmpty) {
       final idMatches = exercises
@@ -237,11 +248,24 @@ class LevelEvaluator {
             (e) =>
                 e.masteryExerciseId != null &&
                 e.masteryExerciseId!.trim().isNotEmpty &&
-                e.masteryExerciseId!.trim() == targetId,
+                ExerciseIdentity.canonicalId(e) ==
+                    ExerciseIdentity.definitionId(targetId, targetEx.name),
           )
           .toList();
       if (idMatches.isNotEmpty) {
         return idMatches;
+      }
+
+      if (allowApprovedSwap) {
+        final swappedMatches = exercises.where((e) {
+          final swap = ExerciseSwapInfo.tryParse(e.notes);
+          if (swap == null || !swap.isApproved) return false;
+          return swap.originalMasteryId == targetId ||
+              _normalize(swap.originalName) == _normalize(targetEx.name);
+        }).toList();
+        if (swappedMatches.isNotEmpty) {
+          return swappedMatches;
+        }
       }
     }
 
@@ -251,7 +275,13 @@ class LevelEvaluator {
           (e) =>
               (e.masteryExerciseId == null ||
                   e.masteryExerciseId!.trim().isEmpty) &&
-              _normalize(e.name) == normTarget,
+              (_normalize(e.name) == normTarget ||
+                  (ExerciseIdentity.forName(targetEx.name) != null &&
+                      ExerciseIdentity.canonicalId(e) ==
+                          ExerciseIdentity.definitionId(
+                            targetEx.id,
+                            targetEx.name,
+                          ))),
         )
         .toList();
   }
@@ -264,6 +294,7 @@ class LevelEvaluator {
     required List<SessionSet> actualSets,
     required bool isCandidateSkip,
     required ExerciseTargetDefinition? referenceTarget,
+    bool isApprovedSwap = false,
   }) {
     final reqCount = requiredTargets.length;
     final actualCount = actualSets.length;
@@ -288,6 +319,7 @@ class LevelEvaluator {
           req: req,
           isCandidateSkip: isCandidateSkip,
           referenceTarget: referenceTarget,
+          isApprovedSwap: isApprovedSwap,
         );
         if (failure == null) {
           adj[r].add(a);
@@ -326,9 +358,7 @@ class LevelEvaluator {
       if (isUniform && perSetFailureNotes.isNotEmpty) {
         failureNotes.addAll(perSetFailureNotes);
       } else if (!isUniform) {
-        failureNotes.add(
-          'matched $matched of $reqCount required set targets',
-        );
+        failureNotes.add('matched $matched of $reqCount required set targets');
       }
     }
 
@@ -359,31 +389,49 @@ class LevelEvaluator {
     required SetTargetRequirement req,
     required bool isCandidateSkip,
     required ExerciseTargetDefinition? referenceTarget,
+    bool isApprovedSwap = false,
   }) {
     if (!actual.isCompleted) {
       return 'Set $setNumber: incomplete';
     }
 
     // 1. Reps check
-    if (req.targetReps != null) {
+    final requiredReps = isApprovedSwap
+        ? (actual.targetReps ?? req.targetReps)
+        : req.targetReps;
+    if (requiredReps != null) {
       final reps = actual.reps ?? 0;
-      if (reps < req.targetReps!) {
-        return 'Set $setNumber: $reps/${req.targetReps} reps';
+      if (reps < requiredReps) {
+        return 'Set $setNumber: $reps/$requiredReps reps';
       }
     }
 
     // 2. Hold duration check
-    if (req.targetHoldSeconds != null) {
+    final requiredHold = isApprovedSwap
+        ? (actual.targetHoldSeconds ?? req.targetHoldSeconds)
+        : req.targetHoldSeconds;
+    if (requiredHold != null) {
       final hold = actual.holdSeconds ?? 0;
-      if (hold < req.targetHoldSeconds!) {
-        return 'Set $setNumber: ${hold}s/${req.targetHoldSeconds}s hold';
+      if (hold < requiredHold) {
+        return 'Set $setNumber: ${hold}s/${requiredHold}s hold';
       }
     }
 
     // 3. Weight load check
-    if (req.requiresWeight) {
+    final targetWeight = isApprovedSwap
+        ? actual.targetWeightKg
+        : req.targetWeightKg;
+    final requiresWeight = isApprovedSwap
+        ? (actual.targetWeightKg != null)
+        : req.requiresWeight;
+
+    if (requiresWeight) {
       final weight = actual.weightKg;
-      final targetWeight = req.targetWeightKg;
+      if (!isApprovedSwap &&
+          req.isUnconfigured &&
+          (weight == null || weight <= 0)) {
+        return 'Set $setNumber: Calibrate and record working weight on equipment';
+      }
       if (weight == null ||
           weight <= 0 ||
           (targetWeight != null && targetWeight > 0 && weight < targetWeight)) {
@@ -416,8 +464,7 @@ class LevelEvaluator {
           req.assistanceReductionKg != null &&
           targetAssistance == null) {
         final refReduction = referenceTarget?.assistanceReductionKg;
-        if (refReduction == null ||
-            req.assistanceReductionKg! > refReduction) {
+        if (refReduction == null || req.assistanceReductionKg! > refReduction) {
           return 'Set $setNumber: requires greater assistance reduction (-${req.assistanceReductionKg}kg)';
         }
       }

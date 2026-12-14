@@ -1,4 +1,6 @@
 import '../../history/data/training_archive.dart';
+import '../../../core/exercises/exercise_identity.dart';
+import '../../../core/exercises/performance_validity.dart';
 
 class ProgressionExerciseDef {
   const ProgressionExerciseDef({
@@ -447,23 +449,17 @@ ProgressionExerciseStatus evaluateExerciseStatus(
 
   for (final workout in archive.workouts) {
     for (final exercise in workout.exercises) {
-      final isWeightedTarget = def.targetWeightKg != null;
-      final nameMatches = def.matchesName(exercise.name);
-
-      // Support "Push-up" or "Pull-up" with logged weightKg for weighted variations
-      final isMatch =
-          nameMatches ||
-          (isWeightedTarget &&
-              (def.matchesName('Push-up') &&
-                      exercise.name.toLowerCase().contains('push') ||
-                  def.matchesName('Pull-up') &&
-                      exercise.name.toLowerCase().contains('pull')));
+      final targetIdentity = ExerciseIdentity.forName(def.name);
+      final isMatch = targetIdentity != null
+          ? ExerciseIdentity.canonicalId(exercise) == targetIdentity
+          : exercise.masteryExerciseId == null &&
+                def.matchesName(exercise.name);
 
       if (!isMatch) continue;
 
       final sets = workout
           .setsFor(exercise.id)
-          .where((s) => s.isCompleted)
+          .where((s) => isValidRecordedSet(exercise, s))
           .toList();
       if (sets.isEmpty) continue;
 

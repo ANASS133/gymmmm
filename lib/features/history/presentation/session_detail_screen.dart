@@ -4,6 +4,7 @@ import 'package:material_ui/material_ui.dart';
 import '../../../core/database/app_database.dart';
 import '../../../core/theme/forge_theme.dart';
 import '../../../core/widgets/empty_state.dart';
+import '../../workout/data/exercise_swap_catalog.dart';
 import '../../workout/data/workout_exercise_rules.dart';
 import '../data/history_providers.dart';
 import '../data/training_archive.dart';
@@ -445,6 +446,7 @@ class _HistoricalExerciseCard extends StatelessWidget {
   Widget build(BuildContext context) {
     final colors = Theme.of(context).colorScheme;
     final perDumbbell = usesDumbbells(exercise);
+    final swapInfo = ExerciseSwapInfo.tryParse(exercise.notes);
     final passedCount = sets
         .where(
           (s) => evaluateHistoricalSet(exercise, s) == SetEvaluationStatus.passed,
@@ -471,7 +473,9 @@ class _HistoricalExerciseCard extends StatelessWidget {
                   crossAxisAlignment: CrossAxisAlignment.start,
                   children: [
                     Text(
-                      exercise.name,
+                      swapInfo != null
+                          ? '${swapInfo.originalName} → ${exercise.name} (Substituted)'
+                          : exercise.name,
                       style: const TextStyle(
                         fontWeight: FontWeight.w800,
                         fontSize: 15,

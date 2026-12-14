@@ -6,6 +6,7 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 
 import 'app_database.dart';
 import '../../features/program/data/program_repository.dart';
+import '../../features/challenges/data/challenge_repository.dart';
 
 final databaseProvider = Provider<AppDatabase>((ref) {
   final database = AppDatabase();
@@ -20,6 +21,8 @@ final databaseReadyProvider = FutureProvider<void>((ref) async {
     await db.initialize();
     phase = 'initializing defaults';
     await ProgramRepository(db).seedDefaults();
+    phase = 'initializing challenge arena';
+    await ChallengeRepository(db).initialize();
   } catch (error, stackTrace) {
     if (kDebugMode) {
       // Exception messages may contain SQL parameters and personal data.

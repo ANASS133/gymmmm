@@ -107,6 +107,9 @@ class ResolvedExerciseTarget {
     if (isMissingBaseline) {
       return 'Set baseline';
     }
+    if (exercise.isUnconfigured) {
+      return 'Calibrate on equipment';
+    }
     if (resolvedTargetWeightKg != null && resolvedTargetWeightKg! > 0) {
       final kg = GymWeightProgression.formatKg(resolvedTargetWeightKg!);
       if (isWeightedBodyweight) return '+$kg kg added';
@@ -120,6 +123,10 @@ class ResolvedExerciseTarget {
     if (exercise.assistanceDescription != null &&
         exercise.assistanceDescription!.isNotEmpty) {
       return exercise.assistanceDescription!;
+    }
+    if (exercise.loadDescription != null &&
+        exercise.loadDescription!.isNotEmpty) {
+      return exercise.loadDescription!;
     }
     return '';
   }
@@ -264,17 +271,11 @@ class GymWeightProgression {
         (ex.requiresAssistance && ex.assistanceVariation == null)) {
       return ExerciseLoadType.assistedMachine;
     }
-    if (ex.targetWeightKg != null && ex.baselineLoadPercent == null) {
-      return ExerciseLoadType.weightedBodyweight;
-    }
-    if (ex.baselineLoadPercent == null && !ex.requiresWeight) {
-      return ExerciseLoadType.bodyweight;
-    }
     if (ex.loadPerHand) {
       return ExerciseLoadType.dumbbellPerHand;
     }
     final text = '${ex.id} ${ex.name} ${ex.equipment}'.toLowerCase();
-    if (text.contains('goblet') || text.contains('dumbbell')) {
+    if (text.contains('goblet') || (text.contains('dumbbell') && !ex.loadPerHand)) {
       return ExerciseLoadType.dumbbellSingle;
     }
     if (text.contains('barbell') ||
@@ -282,8 +283,26 @@ class GymWeightProgression {
         text.contains('hip_thrust') ||
         text.contains('hip thrust') ||
         text.contains('overhead_press') ||
-        text.contains('overhead press')) {
+        text.contains('overhead press') ||
+        text.contains('back squat') ||
+        (text.contains('squat') && !text.contains('goblet') && !text.contains('hack'))) {
       return ExerciseLoadType.barbell;
+    }
+    if (text.contains('cable') ||
+        text.contains('pulldown') ||
+        text.contains('pushdown') ||
+        text.contains('face pull') ||
+        text.contains('leg press') ||
+        text.contains('leg curl') ||
+        text.contains('hack squat') ||
+        text.contains('seated cable')) {
+      return ExerciseLoadType.machine;
+    }
+    if (ex.targetWeightKg != null && ex.baselineLoadPercent == null) {
+      return ExerciseLoadType.weightedBodyweight;
+    }
+    if (ex.baselineLoadPercent == null && !ex.requiresWeight) {
+      return ExerciseLoadType.bodyweight;
     }
     return ExerciseLoadType.machine;
   }
@@ -315,16 +334,28 @@ class GymWeightProgression {
     final loadType = baseline?.loadType ?? inferLoadType(exercise);
     final requiresBase = needsBaseline(exercise);
 
-    // 1. Absolute added load (e.g., weighted dips / weighted pull-ups)
+    // 1. Explicit fixed weight (e.g. fixed kg in Gym, or absolute added load in calisthenics)
     if (exercise.targetWeightKg != null && exercise.baselineLoadPercent == null) {
       return ResolvedExerciseTarget(
         exercise: exercise,
-        loadType: ExerciseLoadType.weightedBodyweight,
+        loadType: loadType,
         needsBaseline: false,
-        hasBaseline: baseline != null,
+        hasBaseline: true,
         baseline: baseline,
         rawTargetWeightKg: exercise.targetWeightKg,
         resolvedTargetWeightKg: exercise.targetWeightKg,
+      );
+    }
+
+    // 1b. Genuinely unconfigured exercise (e.g. Hack Squat without verified machine resistance)
+    if (exercise.isUnconfigured) {
+      return ResolvedExerciseTarget(
+        exercise: exercise,
+        loadType: loadType,
+        needsBaseline: false,
+        hasBaseline: false,
+        equipmentWarning:
+            'Unverified machine resistance — calibrate weight on equipment',
       );
     }
 

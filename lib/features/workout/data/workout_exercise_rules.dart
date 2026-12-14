@@ -1,4 +1,5 @@
 import '../../../core/database/app_database.dart';
+import '../../../core/exercises/exercise_identity.dart';
 
 enum SetEvaluationStatus { pending, passed, failed }
 
@@ -6,8 +7,8 @@ enum SetEvaluationStatus { pending, passed, failed }
 /// Foot-assisted Pull-ups) where assistance is provided manually by body/feet
 /// rather than a measurable machine counterweight in kilograms.
 bool isBodyweightAssistedExercise(SessionExercise exercise) {
-  final text =
-      '${exercise.masteryExerciseId ?? ''} ${exercise.name}'.toLowerCase();
+  final text = '${exercise.masteryExerciseId ?? ''} ${exercise.name}'
+      .toLowerCase();
   return text.contains('foot_assisted') ||
       text.contains('foot-assisted') ||
       text.contains('foot assisted');
@@ -15,7 +16,7 @@ bool isBodyweightAssistedExercise(SessionExercise exercise) {
 
 bool usesDumbbells(SessionExercise exercise) =>
     !isBodyweightAssistedExercise(exercise) &&
-    exercise.equipment.toLowerCase().contains('dumbbell');
+    ExerciseIdentity.perHand(exercise);
 
 bool usesAssistance(SessionExercise exercise, SessionSet set) {
   if (isBodyweightAssistedExercise(exercise)) return false;
@@ -42,8 +43,8 @@ bool usesExternalLoad(SessionExercise exercise) =>
 
 bool isUnilateralExercise(SessionExercise exercise) {
   if (exercise.notes.contains('[PER_SIDE]')) return true;
-  final lower =
-      '${exercise.masteryExerciseId ?? ''} ${exercise.name}'.toLowerCase();
+  final lower = '${exercise.masteryExerciseId ?? ''} ${exercise.name}'
+      .toLowerCase();
   return RegExp(
     r'side_plank|side plank|archer|one_arm|one-arm|single_arm|single-arm|single_leg|single-leg|pistol|bulgarian|split_squat|split squat|unilateral|per side',
   ).hasMatch(lower);
@@ -58,8 +59,7 @@ String formatSetLabel(
   int? totalSets,
 }) {
   final unilateral =
-      isUnilateralExercise(exercise) &&
-      (totalSets == null || totalSets.isEven);
+      isUnilateralExercise(exercise) && (totalSets == null || totalSets.isEven);
   if (!unilateral) {
     return 'Set ${zeroBasedIndex + 1}';
   }

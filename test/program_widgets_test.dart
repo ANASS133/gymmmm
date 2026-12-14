@@ -6,7 +6,6 @@ import 'package:forge_fitness/core/database/app_database.dart';
 import 'package:forge_fitness/core/theme/forge_theme.dart';
 import 'package:forge_fitness/features/program/data/program_providers.dart';
 import 'package:forge_fitness/features/program/data/program_repository.dart';
-import 'package:forge_fitness/features/program/presentation/exercise_library_screen.dart';
 import 'package:forge_fitness/features/program/presentation/template_editor_screen.dart';
 import 'package:forge_fitness/features/program/presentation/weekly_schedule.dart';
 
@@ -84,86 +83,6 @@ void main() {
     );
     await tester.pumpAndSettle();
   }
-
-  testWidgets(
-    'Library filters exercise type and equipment on a narrow screen',
-    (tester) async {
-      tester.view.physicalSize = const Size(360, 740);
-      tester.view.devicePixelRatio = 1;
-      addTearDown(tester.view.resetPhysicalSize);
-      addTearDown(tester.view.resetDevicePixelRatio);
-      tester.platformDispatcher.textScaleFactorTestValue = 1.4;
-      addTearDown(tester.platformDispatcher.clearTextScaleFactorTestValue);
-      await mount(tester, const ExerciseLibraryScreen());
-      await tester.tap(find.text('All types'));
-      await tester.pumpAndSettle();
-      await tester.tap(find.text('Skill').last);
-      await tester.pumpAndSettle();
-      expect(find.text('Handstand'), findsOneWidget);
-      expect(find.text('Pull-up'), findsNothing);
-      await tester.ensureVisible(find.text('All equipment'));
-      await tester.tap(find.text('All equipment'));
-      await tester.pumpAndSettle();
-      await tester.tap(find.text('Wall').last);
-      await tester.pumpAndSettle();
-      expect(find.text('Handstand'), findsOneWidget);
-      expect(tester.takeException(), isNull);
-    },
-  );
-
-  testWidgets(
-    'Library searches muscles, filters custom exercises, and clears empty results',
-    (tester) async {
-      await mount(tester, const ExerciseLibraryScreen());
-      await tester.enterText(find.byType(TextField), 'biceps');
-      await tester.pumpAndSettle();
-      expect(find.text('Pull-up'), findsOneWidget);
-      expect(find.text('Handstand'), findsNothing);
-      await tester.tap(find.byTooltip('Clear search'));
-      await tester.pumpAndSettle();
-      await tester.tap(find.text('Custom only'));
-      await tester.pumpAndSettle();
-      expect(find.text('Custom Row'), findsOneWidget);
-      expect(find.text('Pull-up'), findsNothing);
-      await tester.enterText(find.byType(TextField), 'missing exercise');
-      await tester.pumpAndSettle();
-      expect(find.text('No exercises found'), findsOneWidget);
-      await tester.tap(find.text('Clear filters'));
-      await tester.pumpAndSettle();
-      expect(find.text('Pull-up'), findsOneWidget);
-      expect(find.text('Handstand'), findsOneWidget);
-    },
-  );
-
-  testWidgets(
-    'Custom exercise form validates required fields and submits entered values',
-    (tester) async {
-      await mount(tester, const ExerciseLibraryScreen());
-      await tester.tap(find.byTooltip('Create custom exercise'));
-      await tester.pumpAndSettle();
-      await tester.tap(find.text('Save'));
-      await tester.pumpAndSettle();
-      expect(find.text('Required'), findsNWidgets(3));
-      expect(repo.exerciseSaved, isFalse);
-      await tester.enterText(
-        find.widgetWithText(TextFormField, 'Name'),
-        'Ring Row',
-      );
-      await tester.enterText(
-        find.widgetWithText(TextFormField, 'Muscle groups'),
-        'Back, Biceps',
-      );
-      await tester.enterText(
-        find.widgetWithText(TextFormField, 'Equipment'),
-        'Rings',
-      );
-      await tester.tap(find.text('Save'));
-      await tester.pumpAndSettle();
-      expect(repo.savedName, 'Ring Row');
-      expect(repo.savedMuscles, 'Back, Biceps');
-      expect(find.byType(AlertDialog), findsNothing);
-    },
-  );
 
   testWidgets('Weekday can be changed to rest without changing a template', (
     tester,

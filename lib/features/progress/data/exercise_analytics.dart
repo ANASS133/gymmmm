@@ -1,6 +1,8 @@
 import 'dart:math' as math;
 
 import '../../../core/database/app_database.dart';
+import '../../../core/exercises/exercise_identity.dart';
+import '../../../core/exercises/performance_validity.dart';
 import '../../history/data/training_archive.dart';
 import '../../workout/data/workout_exercise_rules.dart';
 
@@ -51,10 +53,14 @@ class AnalyticsExercise {
     required this.equipment,
     required this.category,
     required this.names,
+    this.loadConvention,
   });
   final String key, name, equipment, category;
   final Set<String> names;
-  bool get perDumbbell => equipment.toLowerCase().contains('dumbbell');
+  final String? loadConvention;
+  bool get perDumbbell => loadConvention == null
+      ? equipment.toLowerCase().contains('dumbbell')
+      : loadConvention == 'per_hand_kg';
   bool matches(String query) => '${names.join(' ')} $equipment $category'
       .toLowerCase()
       .contains(query.toLowerCase().trim());
@@ -79,12 +85,13 @@ List<AnalyticsExercise> analyticsExercises(TrainingArchive archive) {
         equipment: entry.value.equipment,
         category: entry.value.category,
         names: names[entry.key]!,
+        loadConvention: ExerciseIdentity.convention(entry.value),
       ),
   ]..sort((a, b) => a.name.compareTo(b.name));
 }
 
 bool isWeightedResult(SessionExercise exercise, SessionSet set) =>
-    set.isCompleted &&
+    isValidRecordedSet(exercise, set) &&
     exercise.category.toLowerCase() != 'cardio' &&
     !usesHold(exercise, set) &&
     !usesAssistance(exercise, set) &&
@@ -193,16 +200,21 @@ ExerciseAnalytics calculateAnalytics(
     through: trainingDay(now),
   )) {
     final pairs = <({SessionExercise exercise, SessionSet set})>[];
+    final seenSets = <int>{};
     for (final exercise in workout.exercises.where(
       (e) => exerciseHistoryKey(e) == key,
     )) {
-      for (final set in workout.setsFor(exercise.id).where(
-        (s) =>
-            s.isCompleted &&
-            ((s.reps ?? 0) > 0 ||
-                (s.holdSeconds ?? 0) > 0 ||
-                exercise.category.toLowerCase() == 'cardio'),
-      )) {
+      for (final set
+          in workout
+              .setsFor(exercise.id)
+              .where(
+                (s) =>
+                    isValidRecordedSet(exercise, s) &&
+                    seenSets.add(s.id) &&
+                    ((s.reps ?? 0) > 0 ||
+                        (s.holdSeconds ?? 0) > 0 ||
+                        exercise.category.toLowerCase() == 'cardio'),
+              )) {
         pairs.add((exercise: exercise, set: set));
       }
     }

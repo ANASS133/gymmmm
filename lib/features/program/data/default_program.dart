@@ -38,6 +38,7 @@ const defaultExercises = [
   ExerciseSeed('Barbell Row', 'Back, Biceps', 'Barbell'),
   ExerciseSeed('Lat Pulldown', 'Back, Biceps', 'Cable'),
   ExerciseSeed('Face Pull', 'Rear shoulders, Upper back', 'Cable'),
+  ExerciseSeed('Dumbbell Rear Delt Fly', 'Rear shoulders, Upper back', 'Dumbbells'),
   ExerciseSeed('Dumbbell Curl', 'Biceps', 'Dumbbells'),
   ExerciseSeed('Inverted Row', 'Back, Biceps', 'Low bar', type: 'Calisthenics'),
   ExerciseSeed(

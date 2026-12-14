@@ -1,13 +1,13 @@
 {
-  "version": "3.1.0",
+  "version": "4.0.0",
   "changes": {
-    "gym_push": "All 80 levels: 3 sets triceps_pushdown + 2 sets overhead_triceps_extension.",
-    "gym_pull": "All 80 levels: 3 sets original curl plus 2 sets complementary curl."
+    "gym_push": "Converted all weighted exercises to fixed personalized KG targets stored directly in JSON. Dumbbell bench/incline starting at 12.5 kg/hand, shoulder press/lateral raise at 10 kg/hand, barbell bench/incline at 25 kg, overhead press at 20 kg, overhead triceps at 12.5 kg, pushdown at 15 kg provisional.",
+    "gym_pull": "Converted all weighted exercises to fixed personalized KG targets stored directly in JSON. Replaced reverse_pec_deck with dumbbell_rear_delt_fly (provisional 2.5 kg/hand). Configured chest_supported_row as dumbbells (7.5 kg/hand). Lat pulldown and cable row at 40 kg, dumbbell row at 20 kg/hand, curls at 7.5 kg/hand, barbell row at 30 kg.",
+    "gym_legs": "Converted all weighted exercises to fixed provisional KG targets. Hack squat marked as unconfigured (calibration required, no invented weight). Calf raises configured as bodyweight without external machine load."
   },
   "unchanged_tracks": [
     "home_pushups",
-    "home_pullups",
-    "gym_legs"
+    "home_pullups"
   ],
-  "migration_warning": "Do not retroactively replace completed level definitions or overwrite active session targets."
+  "migration_warning": "Fixed KG targets eliminate mandatory baseline configuration while preserving historical attempt snapshots."
 }

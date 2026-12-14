@@ -1,6 +1,8 @@
 import 'package:drift/drift.dart';
 
 import '../../../core/database/app_database.dart';
+import '../../challenges/data/challenge_repository.dart';
+import '../../workout/data/workout_repository.dart';
 import '../../workout/data/workout_exercise_rules.dart';
 import 'training_archive.dart';
 
@@ -115,33 +117,36 @@ class HistoryRepository {
       }
     }
 
-    final allWorkouts = <CompletedWorkout>[
-      for (final session in sessions)
-        () {
-          final att = attemptBySession[session.id];
-          final combinedSkipped = <String, LevelProgressRecord>{
-            for (final r in skippedBySession[session.id] ?? const [])
-              '${r.trackId}_${r.levelId}': r,
-            if (att != null)
-              for (final r in skippedByAttempt[att.id] ?? const [])
-                '${r.trackId}_${r.levelId}': r,
-          };
-          final skippedList = combinedSkipped.values.toList()
-            ..sort((a, b) => a.levelNumber.compareTo(b.levelNumber));
-          return CompletedWorkout(
-            session: session,
-            exercises: exercisesBySession[session.id] ?? [],
-            sets: setsBySession[session.id] ?? [],
-            attempt: att,
-            autoSkippedLevels: skippedList,
-          );
-        }(),
-    ]..sort((a, b) {
-      final dateCmp = b.effectiveDate.compareTo(a.effectiveDate);
-      return dateCmp != 0 ? dateCmp : b.session.id.compareTo(a.session.id);
-    });
+    final allWorkouts =
+        <CompletedWorkout>[
+          for (final session in sessions)
+            () {
+              final att = attemptBySession[session.id];
+              final combinedSkipped = <String, LevelProgressRecord>{
+                for (final r in skippedBySession[session.id] ?? const [])
+                  '${r.trackId}_${r.levelId}': r,
+                if (att != null)
+                  for (final r in skippedByAttempt[att.id] ?? const [])
+                    '${r.trackId}_${r.levelId}': r,
+              };
+              final skippedList = combinedSkipped.values.toList()
+                ..sort((a, b) => a.levelNumber.compareTo(b.levelNumber));
+              return CompletedWorkout(
+                session: session,
+                exercises: exercisesBySession[session.id] ?? [],
+                sets: setsBySession[session.id] ?? [],
+                attempt: att,
+                autoSkippedLevels: skippedList,
+              );
+            }(),
+        ]..sort((a, b) {
+          final dateCmp = b.effectiveDate.compareTo(a.effectiveDate);
+          return dateCmp != 0 ? dateCmp : b.session.id.compareTo(a.session.id);
+        });
 
-    final completedOnly = allWorkouts.where((w) => w.isFinished).toList();
+    final completedOnly = allWorkouts
+        .where((w) => w.isFinished && !(w.attempt?.isAbandoned ?? false))
+        .toList();
     return TrainingArchive(completedOnly, allWorkouts: allWorkouts);
   });
 
@@ -251,6 +256,8 @@ class HistoryRepository {
                 : const Value.absent(),
           ),
         );
+    await ChallengeRepository(db).refresh(sessionId: current.session.id);
+    WorkoutRepository.invalidatePrevious(db);
   });
 
   Future<void> deleteSession(int id) => db.transaction(() async {
@@ -264,6 +271,8 @@ class HistoryRepository {
     await (db.delete(
       db.workoutSessions,
     )..where((s) => s.id.equals(id) & s.completedAt.isNotNull())).go();
+    await ChallengeRepository(db).refresh(sessionId: id);
+    WorkoutRepository.invalidatePrevious(db);
   });
 
   bool _sameVersion(CompletedWorkout a, CompletedWorkout b) =>

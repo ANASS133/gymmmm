@@ -332,13 +332,18 @@ class LevelJsonParser {
       );
     }
     final mode = load['mode'];
-    if (mode == 'absolute_added_kg') {
+    if (mode == 'absolute_added_kg' || mode == 'absolute_kg') {
       final kg = load['kg'];
       if (kg is! num || !kg.isFinite || kg <= 0) {
         throw LevelValidationException(
           'Exercise "$exerciseId" in level "$levelId" requires a positive absolute load',
         );
       }
+      return;
+    }
+    if (mode == 'unconfigured' ||
+        mode == 'calibration_required' ||
+        mode == 'bodyweight') {
       return;
     }
     if (mode == 'baseline_percentage') {

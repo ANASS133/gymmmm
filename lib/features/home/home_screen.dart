@@ -3,7 +3,8 @@ import 'package:material_ui/material_ui.dart';
 
 import '../../core/database/database_providers.dart';
 import '../levels/presentation/level_hub_screen.dart';
-import '../program/presentation/exercise_library_screen.dart';
+import '../challenges/presentation/challenge_arena_screen.dart';
+import '../challenges/data/challenge_providers.dart';
 import '../program/presentation/weekly_schedule.dart';
 import '../workout/presentation/workout_launcher.dart';
 
@@ -50,19 +51,10 @@ class HomeScreen extends ConsumerWidget {
               switch (action) {
                 case 'schedule':
                   showProgramManagementSheet(context);
-                case 'library':
-                  Navigator.push<void>(
-                    context,
-                    MaterialPageRoute(
-                      builder: (_) => const ExerciseLibraryScreen(),
-                    ),
-                  );
                 case 'tracks':
                   Navigator.push<void>(
                     context,
-                    MaterialPageRoute(
-                      builder: (_) => const LevelHubScreen(),
-                    ),
+                    MaterialPageRoute(builder: (_) => const LevelHubScreen()),
                   );
               }
             },
@@ -77,15 +69,6 @@ class HomeScreen extends ConsumerWidget {
                 ),
               ),
               PopupMenuItem(
-                value: 'library',
-                child: ListTile(
-                  dense: true,
-                  contentPadding: EdgeInsets.zero,
-                  leading: Icon(Icons.fitness_center_rounded, size: 18),
-                  title: Text('Exercise Library & Custom Exercises'),
-                ),
-              ),
-              PopupMenuItem(
                 value: 'tracks',
                 child: ListTile(
                   dense: true,
@@ -97,6 +80,39 @@ class HomeScreen extends ConsumerWidget {
             ],
           ),
           child: const WorkoutLauncher(),
+        ),
+        const SizedBox(height: 14),
+        _Panel(
+          title: 'Challenge Arena',
+          icon: Icons.emoji_events_outlined,
+          child: Row(
+            children: [
+              Expanded(
+                child: ref
+                    .watch(challengeArenaProvider)
+                    .when(
+                      data: (arena) => Text(
+                        arena.medals.isEmpty
+                            ? '25 challenges available. Find your first medal.'
+                            : '${arena.medals.length} historical medals · ${arena.verifiedMedals} verified',
+                      ),
+                      loading: () => const Text('Your bodyweight challenges'),
+                      error: (_, _) =>
+                          const Text('Explore 25 bodyweight challenges'),
+                    ),
+              ),
+              const SizedBox(width: 12),
+              FilledButton.tonal(
+                onPressed: () => Navigator.push<void>(
+                  context,
+                  MaterialPageRoute(
+                    builder: (_) => const ChallengeArenaScreen(),
+                  ),
+                ),
+                child: const Text('View Arena'),
+              ),
+            ],
+          ),
         ),
         const SizedBox(height: 14),
         _Panel(

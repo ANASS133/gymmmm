@@ -80,6 +80,22 @@ class AppDatabase extends _$AppDatabase {
     },
     beforeOpen: (_) async {
       await customStatement('PRAGMA foreign_keys = ON');
+      // Non-destructive lookup indexes also apply to existing installations.
+      await customStatement(
+        'CREATE INDEX IF NOT EXISTS session_exercise_mastery_identity ON session_exercises (mastery_exercise_id)',
+      );
+      await customStatement(
+        'CREATE INDEX IF NOT EXISTS session_exercise_name_identity ON session_exercises (LOWER(name))',
+      );
+      await customStatement(
+        'CREATE INDEX IF NOT EXISTS session_exercise_history_identity ON session_exercises (history_key)',
+      );
+      await customStatement(
+        'CREATE INDEX IF NOT EXISTS session_exercise_library_identity ON session_exercises (exercise_id)',
+      );
+      await customStatement(
+        'CREATE INDEX IF NOT EXISTS session_set_exercise_lookup ON session_sets (session_exercise_id)',
+      );
     },
   );
 

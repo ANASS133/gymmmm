@@ -1,4 +1,5 @@
 import '../../../core/database/app_database.dart';
+import '../../../core/exercises/exercise_identity.dart';
 import '../../levels/data/level_models.dart';
 import '../../workout/data/workout_exercise_rules.dart';
 import '../../workout/data/workout_repository.dart';
@@ -28,12 +29,7 @@ String trainingDateLabel(DateTime value) {
 }
 
 String exerciseHistoryKey(SessionExercise exercise) {
-  final id = exercise.historyKey ?? exercise.exerciseId;
-  final identity = id == null
-      ? 'legacy:${exercise.name.toLowerCase()}'
-      : 'id:$id';
-  // Different equipment conventions (especially per-dumbbell loads) never mix.
-  return '$identity/${exercise.equipment.toLowerCase()}/${exercise.category.toLowerCase()}';
+  return ExerciseIdentity.historyKey(exercise);
 }
 
 enum WorkoutHistoryStatus {
@@ -160,8 +156,7 @@ class CompletedWorkout {
       sets.where((s) => s.sessionExerciseId == id).toList()
         ..sort((a, b) => a.position.compareTo(b.position));
 
-  bool get isMastery =>
-      attempt != null || isMasterySession(session, exercises);
+  bool get isMastery => attempt != null || isMasterySession(session, exercises);
 
   String? get trackId {
     if (attempt != null && attempt!.trackId.isNotEmpty) {
@@ -303,10 +298,8 @@ class CompletedWorkout {
 }
 
 class TrainingArchive {
-  const TrainingArchive(
-    this.workouts, {
-    List<CompletedWorkout>? allWorkouts,
-  }) : _allWorkouts = allWorkouts;
+  const TrainingArchive(this.workouts, {List<CompletedWorkout>? allWorkouts})
+    : _allWorkouts = allWorkouts;
 
   /// Finished workouts (`session.completedAt != null`), used by Progress charts
   /// and personal records.

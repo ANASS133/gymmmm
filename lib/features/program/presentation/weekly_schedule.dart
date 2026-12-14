@@ -8,13 +8,12 @@ import '../../workout/presentation/workout_launcher.dart';
 import '../data/default_program.dart';
 import '../data/program_providers.dart';
 import '../data/program_repository.dart';
-import 'exercise_library_screen.dart';
 import 'program_actions.dart';
 import 'program_dialogs.dart';
 import 'template_editor_screen.dart';
 
-/// Opens a modal sheet providing direct access to Weekly Schedule editing,
-/// Workout Templates (and `TemplateEditorScreen`), and `ExerciseLibraryScreen`.
+/// Opens a modal sheet providing direct access to Weekly Schedule editing and
+/// Workout Templates (and `TemplateEditorScreen`).
 Future<void> showProgramManagementSheet(BuildContext context) {
   return showModalBottomSheet<void>(
     context: context,
@@ -80,19 +79,6 @@ class _ProgramManagementSheet extends ConsumerWidget {
                     spacing: 8,
                     runSpacing: 8,
                     children: [
-                      FilledButton.tonalIcon(
-                        onPressed: () {
-                          Navigator.pop(context);
-                          Navigator.push<void>(
-                            context,
-                            MaterialPageRoute(
-                              builder: (_) => const ExerciseLibraryScreen(),
-                            ),
-                          );
-                        },
-                        icon: const Icon(Icons.fitness_center_rounded, size: 16),
-                        label: const Text('Exercise Library'),
-                      ),
                       OutlinedButton.icon(
                         onPressed: () async {
                           final id = await editTemplate(context, repo);

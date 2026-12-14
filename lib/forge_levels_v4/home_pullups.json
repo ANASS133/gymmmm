@@ -1,24 +1,23 @@
 {
   "schema_version": 1,
-  "program_version": "3.0.0",
+  "program_version": "3.2.0",
   "track_id": "home_pullups",
   "title": "Home Pullups",
   "environment": "home",
   "suggested_schedule": [
-    "tuesday",
-    "friday_optional_light"
+    "wednesday"
   ],
   "level_count": 80,
   "sections": [
     {
       "id": "home_pullups_S01",
-      "title": "Grip & Assisted Base",
+      "title": "Strict Pull-up Foundation (2–4 Reps Baseline)",
       "start_level": 1,
       "end_level": 10
     },
     {
       "id": "home_pullups_S02",
-      "title": "Strict Pull-up Foundation",
+      "title": "Strict Pull-ups & Chin-up Strength",
       "start_level": 11,
       "end_level": 20
     },
@@ -42,13 +41,13 @@
     },
     {
       "id": "home_pullups_S06",
-      "title": "Explosive & Transition",
+      "title": "Explosive Pull & Straight-bar Dips",
       "start_level": 51,
       "end_level": 60
     },
     {
       "id": "home_pullups_S07",
-      "title": "Muscle-up Development",
+      "title": "Unassisted Muscle-up Development",
       "start_level": 61,
       "end_level": 70
     },
@@ -95,16 +94,13 @@
           }
         },
         {
-          "exercise_id": "foot_assisted_pullup",
-          "name": "Foot-assisted Pull-ups",
-          "sets": 3,
+          "exercise_id": "strict_pullup",
+          "name": "Strict Pull-ups",
+          "sets": 2,
           "target": {
-            "reps_per_set": 4,
-            "assistance": {
-              "mode": "variation",
-              "variation": "foot_assisted"
-            }
-          }
+            "reps_per_set": 2
+          },
+          "technique_note": "Start each set fresh; stop at strict technical failure. If you cannot satisfy both sets, repeat this level after recovery; no bands or foot help."
         },
         {
           "exercise_id": "negative_pullup",
@@ -112,7 +108,8 @@
           "sets": 2,
           "target": {
             "reps_per_set": 2
-          }
+          },
+          "technique_note": "Controlled eccentric lowering; reach top position safely without using assisted reps as part of the prescribed movement."
         },
         {
           "exercise_id": "hollow_hold",
@@ -151,16 +148,13 @@
           }
         },
         {
-          "exercise_id": "foot_assisted_pullup",
-          "name": "Foot-assisted Pull-ups",
-          "sets": 3,
+          "exercise_id": "strict_pullup",
+          "name": "Strict Pull-ups",
+          "sets": 2,
           "target": {
-            "reps_per_set": 4,
-            "assistance": {
-              "mode": "variation",
-              "variation": "foot_assisted"
-            }
-          }
+            "reps_per_set": 2
+          },
+          "technique_note": "Start each set fresh; stop at strict technical failure. If you cannot satisfy both sets, repeat this level after recovery; no bands or foot help."
         },
         {
           "exercise_id": "negative_pullup",
@@ -168,7 +162,8 @@
           "sets": 2,
           "target": {
             "reps_per_set": 2
-          }
+          },
+          "technique_note": "Controlled eccentric lowering; reach top position safely without using assisted reps as part of the prescribed movement."
         },
         {
           "exercise_id": "hollow_hold",
@@ -207,16 +202,13 @@
           }
         },
         {
-          "exercise_id": "foot_assisted_pullup",
-          "name": "Foot-assisted Pull-ups",
-          "sets": 3,
+          "exercise_id": "strict_pullup",
+          "name": "Strict Pull-ups",
+          "sets": 2,
           "target": {
-            "reps_per_set": 5,
-            "assistance": {
-              "mode": "variation",
-              "variation": "foot_assisted"
-            }
-          }
+            "reps_per_set": 2
+          },
+          "technique_note": "Start each set fresh; stop at strict technical failure. If you cannot satisfy both sets, repeat this level after recovery; no bands or foot help."
         },
         {
           "exercise_id": "negative_pullup",
@@ -224,7 +216,8 @@
           "sets": 2,
           "target": {
             "reps_per_set": 2
-          }
+          },
+          "technique_note": "Controlled eccentric lowering; reach top position safely without using assisted reps as part of the prescribed movement."
         },
         {
           "exercise_id": "hollow_hold",
@@ -263,24 +256,22 @@
           }
         },
         {
-          "exercise_id": "foot_assisted_pullup",
-          "name": "Foot-assisted Pull-ups",
-          "sets": 3,
+          "exercise_id": "strict_pullup",
+          "name": "Strict Pull-ups",
+          "sets": 2,
           "target": {
-            "reps_per_set": 5,
-            "assistance": {
-              "mode": "variation",
-              "variation": "foot_assisted"
-            }
-          }
+            "reps_per_set": 2
+          },
+          "technique_note": "Start each set fresh; stop at strict technical failure. If you cannot satisfy both sets, repeat this level after recovery; no bands or foot help."
         },
         {
           "exercise_id": "negative_pullup",
           "name": "Negative Pull-ups",
           "sets": 2,
           "target": {
-            "reps_per_set": 3
-          }
+            "reps_per_set": 2
+          },
+          "technique_note": "Controlled eccentric lowering; reach top position safely without using assisted reps as part of the prescribed movement."
         },
         {
           "exercise_id": "hollow_hold",
@@ -319,16 +310,13 @@
           }
         },
         {
-          "exercise_id": "foot_assisted_pullup",
-          "name": "Foot-assisted Pull-ups",
-          "sets": 3,
+          "exercise_id": "strict_pullup",
+          "name": "Strict Pull-ups",
+          "sets": 2,
           "target": {
-            "reps_per_set": 5,
-            "assistance": {
-              "mode": "variation",
-              "variation": "foot_assisted"
-            }
-          }
+            "reps_per_set": 3
+          },
+          "technique_note": "Start each set fresh; stop at strict technical failure. If you cannot satisfy both sets, repeat this level after recovery; no bands or foot help."
         },
         {
           "exercise_id": "negative_pullup",
@@ -336,7 +324,8 @@
           "sets": 2,
           "target": {
             "reps_per_set": 3
-          }
+          },
+          "technique_note": "Controlled eccentric lowering; reach top position safely without using assisted reps as part of the prescribed movement."
         },
         {
           "exercise_id": "hollow_hold",
@@ -375,16 +364,13 @@
           }
         },
         {
-          "exercise_id": "foot_assisted_pullup",
-          "name": "Foot-assisted Pull-ups",
-          "sets": 3,
+          "exercise_id": "strict_pullup",
+          "name": "Strict Pull-ups",
+          "sets": 2,
           "target": {
-            "reps_per_set": 6,
-            "assistance": {
-              "mode": "variation",
-              "variation": "foot_assisted"
-            }
-          }
+            "reps_per_set": 3
+          },
+          "technique_note": "Start each set fresh; stop at strict technical failure. If you cannot satisfy both sets, repeat this level after recovery; no bands or foot help."
         },
         {
           "exercise_id": "negative_pullup",
@@ -392,7 +378,8 @@
           "sets": 2,
           "target": {
             "reps_per_set": 3
-          }
+          },
+          "technique_note": "Controlled eccentric lowering; reach top position safely without using assisted reps as part of the prescribed movement."
         },
         {
           "exercise_id": "hollow_hold",
@@ -431,16 +418,13 @@
           }
         },
         {
-          "exercise_id": "foot_assisted_pullup",
-          "name": "Foot-assisted Pull-ups",
-          "sets": 3,
+          "exercise_id": "strict_pullup",
+          "name": "Strict Pull-ups",
+          "sets": 2,
           "target": {
-            "reps_per_set": 6,
-            "assistance": {
-              "mode": "variation",
-              "variation": "foot_assisted"
-            }
-          }
+            "reps_per_set": 3
+          },
+          "technique_note": "Start each set fresh; stop at strict technical failure. If you cannot satisfy both sets, repeat this level after recovery; no bands or foot help."
         },
         {
           "exercise_id": "negative_pullup",
@@ -448,7 +432,8 @@
           "sets": 2,
           "target": {
             "reps_per_set": 3
-          }
+          },
+          "technique_note": "Controlled eccentric lowering; reach top position safely without using assisted reps as part of the prescribed movement."
         },
         {
           "exercise_id": "hollow_hold",
@@ -487,24 +472,22 @@
           }
         },
         {
-          "exercise_id": "foot_assisted_pullup",
-          "name": "Foot-assisted Pull-ups",
-          "sets": 3,
+          "exercise_id": "strict_pullup",
+          "name": "Strict Pull-ups",
+          "sets": 2,
           "target": {
-            "reps_per_set": 6,
-            "assistance": {
-              "mode": "variation",
-              "variation": "foot_assisted"
-            }
-          }
+            "reps_per_set": 3
+          },
+          "technique_note": "Start each set fresh; stop at strict technical failure. If you cannot satisfy both sets, repeat this level after recovery; no bands or foot help."
         },
         {
           "exercise_id": "negative_pullup",
           "name": "Negative Pull-ups",
           "sets": 2,
           "target": {
-            "reps_per_set": 4
-          }
+            "reps_per_set": 3
+          },
+          "technique_note": "Controlled eccentric lowering; reach top position safely without using assisted reps as part of the prescribed movement."
         },
         {
           "exercise_id": "hollow_hold",
@@ -543,16 +526,13 @@
           }
         },
         {
-          "exercise_id": "foot_assisted_pullup",
-          "name": "Foot-assisted Pull-ups",
-          "sets": 3,
+          "exercise_id": "strict_pullup",
+          "name": "Strict Pull-ups",
+          "sets": 2,
           "target": {
-            "reps_per_set": 7,
-            "assistance": {
-              "mode": "variation",
-              "variation": "foot_assisted"
-            }
-          }
+            "reps_per_set": 4
+          },
+          "technique_note": "Start each set fresh; stop at strict technical failure. If you cannot satisfy both sets, repeat this level after recovery; no bands or foot help."
         },
         {
           "exercise_id": "negative_pullup",
@@ -560,7 +540,8 @@
           "sets": 2,
           "target": {
             "reps_per_set": 4
-          }
+          },
+          "technique_note": "Controlled eccentric lowering; reach top position safely without using assisted reps as part of the prescribed movement."
         },
         {
           "exercise_id": "hollow_hold",
@@ -599,16 +580,13 @@
           }
         },
         {
-          "exercise_id": "foot_assisted_pullup",
-          "name": "Foot-assisted Pull-ups",
-          "sets": 3,
+          "exercise_id": "strict_pullup",
+          "name": "Strict Pull-ups",
+          "sets": 2,
           "target": {
-            "reps_per_set": 7,
-            "assistance": {
-              "mode": "variation",
-              "variation": "foot_assisted"
-            }
-          }
+            "reps_per_set": 4
+          },
+          "technique_note": "Start each set fresh; stop at strict technical failure. If you cannot satisfy both sets, repeat this level after recovery; no bands or foot help."
         },
         {
           "exercise_id": "negative_pullup",
@@ -616,7 +594,8 @@
           "sets": 2,
           "target": {
             "reps_per_set": 4
-          }
+          },
+          "technique_note": "Controlled eccentric lowering; reach top position safely without using assisted reps as part of the prescribed movement."
         },
         {
           "exercise_id": "hollow_hold",
@@ -638,16 +617,13 @@
       "focus": "Strict Pull-up Foundation",
       "exercises": [
         {
-          "exercise_id": "band_assisted_pullup",
-          "name": "Band-assisted Pull-ups",
-          "sets": 3,
+          "exercise_id": "chinup",
+          "name": "Strict Chin-ups",
+          "sets": 2,
           "target": {
-            "reps_per_set": 5,
-            "assistance": {
-              "mode": "variation",
-              "variation": "band_assisted"
-            }
-          }
+            "reps_per_set": 2
+          },
+          "technique_note": "Supinated-grip unassisted chin-ups. No band or foot assistance; use full controlled range."
         },
         {
           "exercise_id": "negative_pullup",
@@ -692,16 +668,13 @@
       "focus": "Strict Pull-up Foundation",
       "exercises": [
         {
-          "exercise_id": "band_assisted_pullup",
-          "name": "Band-assisted Pull-ups",
-          "sets": 3,
+          "exercise_id": "chinup",
+          "name": "Strict Chin-ups",
+          "sets": 2,
           "target": {
-            "reps_per_set": 6,
-            "assistance": {
-              "mode": "variation",
-              "variation": "band_assisted"
-            }
-          }
+            "reps_per_set": 2
+          },
+          "technique_note": "Supinated-grip unassisted chin-ups. No band or foot assistance; use full controlled range."
         },
         {
           "exercise_id": "negative_pullup",
@@ -746,16 +719,13 @@
       "focus": "Strict Pull-up Foundation",
       "exercises": [
         {
-          "exercise_id": "band_assisted_pullup",
-          "name": "Band-assisted Pull-ups",
-          "sets": 3,
+          "exercise_id": "chinup",
+          "name": "Strict Chin-ups",
+          "sets": 2,
           "target": {
-            "reps_per_set": 6,
-            "assistance": {
-              "mode": "variation",
-              "variation": "band_assisted"
-            }
-          }
+            "reps_per_set": 2
+          },
+          "technique_note": "Supinated-grip unassisted chin-ups. No band or foot assistance; use full controlled range."
         },
         {
           "exercise_id": "negative_pullup",
@@ -800,16 +770,13 @@
       "focus": "Strict Pull-up Foundation",
       "exercises": [
         {
-          "exercise_id": "band_assisted_pullup",
-          "name": "Band-assisted Pull-ups",
-          "sets": 3,
+          "exercise_id": "chinup",
+          "name": "Strict Chin-ups",
+          "sets": 2,
           "target": {
-            "reps_per_set": 6,
-            "assistance": {
-              "mode": "variation",
-              "variation": "band_assisted"
-            }
-          }
+            "reps_per_set": 3
+          },
+          "technique_note": "Supinated-grip unassisted chin-ups. No band or foot assistance; use full controlled range."
         },
         {
           "exercise_id": "negative_pullup",
@@ -854,16 +821,13 @@
       "focus": "Strict Pull-up Foundation",
       "exercises": [
         {
-          "exercise_id": "band_assisted_pullup",
-          "name": "Band-assisted Pull-ups",
-          "sets": 3,
+          "exercise_id": "chinup",
+          "name": "Strict Chin-ups",
+          "sets": 2,
           "target": {
-            "reps_per_set": 6,
-            "assistance": {
-              "mode": "variation",
-              "variation": "band_assisted"
-            }
-          }
+            "reps_per_set": 3
+          },
+          "technique_note": "Supinated-grip unassisted chin-ups. No band or foot assistance; use full controlled range."
         },
         {
           "exercise_id": "negative_pullup",
@@ -908,16 +872,13 @@
       "focus": "Strict Pull-up Foundation",
       "exercises": [
         {
-          "exercise_id": "band_assisted_pullup",
-          "name": "Band-assisted Pull-ups",
-          "sets": 3,
+          "exercise_id": "chinup",
+          "name": "Strict Chin-ups",
+          "sets": 2,
           "target": {
-            "reps_per_set": 7,
-            "assistance": {
-              "mode": "variation",
-              "variation": "band_assisted"
-            }
-          }
+            "reps_per_set": 3
+          },
+          "technique_note": "Supinated-grip unassisted chin-ups. No band or foot assistance; use full controlled range."
         },
         {
           "exercise_id": "negative_pullup",
@@ -962,16 +923,13 @@
       "focus": "Strict Pull-up Foundation",
       "exercises": [
         {
-          "exercise_id": "band_assisted_pullup",
-          "name": "Band-assisted Pull-ups",
-          "sets": 3,
+          "exercise_id": "chinup",
+          "name": "Strict Chin-ups",
+          "sets": 2,
           "target": {
-            "reps_per_set": 7,
-            "assistance": {
-              "mode": "variation",
-              "variation": "band_assisted"
-            }
-          }
+            "reps_per_set": 3
+          },
+          "technique_note": "Supinated-grip unassisted chin-ups. No band or foot assistance; use full controlled range."
         },
         {
           "exercise_id": "negative_pullup",
@@ -1016,16 +974,13 @@
       "focus": "Strict Pull-up Foundation",
       "exercises": [
         {
-          "exercise_id": "band_assisted_pullup",
-          "name": "Band-assisted Pull-ups",
-          "sets": 3,
+          "exercise_id": "chinup",
+          "name": "Strict Chin-ups",
+          "sets": 2,
           "target": {
-            "reps_per_set": 7,
-            "assistance": {
-              "mode": "variation",
-              "variation": "band_assisted"
-            }
-          }
+            "reps_per_set": 4
+          },
+          "technique_note": "Supinated-grip unassisted chin-ups. No band or foot assistance; use full controlled range."
         },
         {
           "exercise_id": "negative_pullup",
@@ -1070,16 +1025,13 @@
       "focus": "Strict Pull-up Foundation",
       "exercises": [
         {
-          "exercise_id": "band_assisted_pullup",
-          "name": "Band-assisted Pull-ups",
-          "sets": 3,
+          "exercise_id": "chinup",
+          "name": "Strict Chin-ups",
+          "sets": 2,
           "target": {
-            "reps_per_set": 8,
-            "assistance": {
-              "mode": "variation",
-              "variation": "band_assisted"
-            }
-          }
+            "reps_per_set": 4
+          },
+          "technique_note": "Supinated-grip unassisted chin-ups. No band or foot assistance; use full controlled range."
         },
         {
           "exercise_id": "negative_pullup",
@@ -1124,16 +1076,13 @@
       "focus": "Strict Pull-up Foundation",
       "exercises": [
         {
-          "exercise_id": "band_assisted_pullup",
-          "name": "Band-assisted Pull-ups",
-          "sets": 3,
+          "exercise_id": "chinup",
+          "name": "Strict Chin-ups",
+          "sets": 2,
           "target": {
-            "reps_per_set": 9,
-            "assistance": {
-              "mode": "variation",
-              "variation": "band_assisted"
-            }
-          }
+            "reps_per_set": 4
+          },
+          "technique_note": "Supinated-grip unassisted chin-ups. No band or foot assistance; use full controlled range."
         },
         {
           "exercise_id": "negative_pullup",
@@ -2764,17 +2713,13 @@
           }
         },
         {
-          "exercise_id": "muscleup_transition_assisted",
-          "name": "Assisted Muscle-up Transitions",
+          "exercise_id": "straight_bar_dip",
+          "name": "Strict Straight-bar Dips",
           "sets": 2,
           "target": {
-            "reps_per_set": 3,
-            "assistance": {
-              "mode": "variation",
-              "variation": "band_or_foot_assisted"
-            }
+            "reps_per_set": 2
           },
-          "technique_note": "Use secure low bar/assistance; no uncontrolled jumping."
+          "technique_note": "Unassisted controlled straight-bar dip strength for muscle-up transition; no band or foot assistance."
         },
         {
           "exercise_id": "strict_pullup",
@@ -2819,17 +2764,13 @@
           }
         },
         {
-          "exercise_id": "muscleup_transition_assisted",
-          "name": "Assisted Muscle-up Transitions",
+          "exercise_id": "straight_bar_dip",
+          "name": "Strict Straight-bar Dips",
           "sets": 2,
           "target": {
-            "reps_per_set": 3,
-            "assistance": {
-              "mode": "variation",
-              "variation": "band_or_foot_assisted"
-            }
+            "reps_per_set": 2
           },
-          "technique_note": "Use secure low bar/assistance; no uncontrolled jumping."
+          "technique_note": "Unassisted controlled straight-bar dip strength for muscle-up transition; no band or foot assistance."
         },
         {
           "exercise_id": "strict_pullup",
@@ -2874,17 +2815,13 @@
           }
         },
         {
-          "exercise_id": "muscleup_transition_assisted",
-          "name": "Assisted Muscle-up Transitions",
+          "exercise_id": "straight_bar_dip",
+          "name": "Strict Straight-bar Dips",
           "sets": 2,
           "target": {
-            "reps_per_set": 4,
-            "assistance": {
-              "mode": "variation",
-              "variation": "band_or_foot_assisted"
-            }
+            "reps_per_set": 2
           },
-          "technique_note": "Use secure low bar/assistance; no uncontrolled jumping."
+          "technique_note": "Unassisted controlled straight-bar dip strength for muscle-up transition; no band or foot assistance."
         },
         {
           "exercise_id": "strict_pullup",
@@ -2929,17 +2866,13 @@
           }
         },
         {
-          "exercise_id": "muscleup_transition_assisted",
-          "name": "Assisted Muscle-up Transitions",
+          "exercise_id": "straight_bar_dip",
+          "name": "Strict Straight-bar Dips",
           "sets": 2,
           "target": {
-            "reps_per_set": 4,
-            "assistance": {
-              "mode": "variation",
-              "variation": "band_or_foot_assisted"
-            }
+            "reps_per_set": 2
           },
-          "technique_note": "Use secure low bar/assistance; no uncontrolled jumping."
+          "technique_note": "Unassisted controlled straight-bar dip strength for muscle-up transition; no band or foot assistance."
         },
         {
           "exercise_id": "strict_pullup",
@@ -2984,17 +2917,13 @@
           }
         },
         {
-          "exercise_id": "muscleup_transition_assisted",
-          "name": "Assisted Muscle-up Transitions",
+          "exercise_id": "straight_bar_dip",
+          "name": "Strict Straight-bar Dips",
           "sets": 2,
           "target": {
-            "reps_per_set": 4,
-            "assistance": {
-              "mode": "variation",
-              "variation": "band_or_foot_assisted"
-            }
+            "reps_per_set": 3
           },
-          "technique_note": "Use secure low bar/assistance; no uncontrolled jumping."
+          "technique_note": "Unassisted controlled straight-bar dip strength for muscle-up transition; no band or foot assistance."
         },
         {
           "exercise_id": "strict_pullup",
@@ -3039,17 +2968,13 @@
           }
         },
         {
-          "exercise_id": "muscleup_transition_assisted",
-          "name": "Assisted Muscle-up Transitions",
+          "exercise_id": "straight_bar_dip",
+          "name": "Strict Straight-bar Dips",
           "sets": 2,
           "target": {
-            "reps_per_set": 5,
-            "assistance": {
-              "mode": "variation",
-              "variation": "band_or_foot_assisted"
-            }
+            "reps_per_set": 3
           },
-          "technique_note": "Use secure low bar/assistance; no uncontrolled jumping."
+          "technique_note": "Unassisted controlled straight-bar dip strength for muscle-up transition; no band or foot assistance."
         },
         {
           "exercise_id": "strict_pullup",
@@ -3094,17 +3019,13 @@
           }
         },
         {
-          "exercise_id": "muscleup_transition_assisted",
-          "name": "Assisted Muscle-up Transitions",
+          "exercise_id": "straight_bar_dip",
+          "name": "Strict Straight-bar Dips",
           "sets": 2,
           "target": {
-            "reps_per_set": 5,
-            "assistance": {
-              "mode": "variation",
-              "variation": "band_or_foot_assisted"
-            }
+            "reps_per_set": 3
           },
-          "technique_note": "Use secure low bar/assistance; no uncontrolled jumping."
+          "technique_note": "Unassisted controlled straight-bar dip strength for muscle-up transition; no band or foot assistance."
         },
         {
           "exercise_id": "strict_pullup",
@@ -3149,17 +3070,13 @@
           }
         },
         {
-          "exercise_id": "muscleup_transition_assisted",
-          "name": "Assisted Muscle-up Transitions",
+          "exercise_id": "straight_bar_dip",
+          "name": "Strict Straight-bar Dips",
           "sets": 2,
           "target": {
-            "reps_per_set": 5,
-            "assistance": {
-              "mode": "variation",
-              "variation": "band_or_foot_assisted"
-            }
+            "reps_per_set": 4
           },
-          "technique_note": "Use secure low bar/assistance; no uncontrolled jumping."
+          "technique_note": "Unassisted controlled straight-bar dip strength for muscle-up transition; no band or foot assistance."
         },
         {
           "exercise_id": "strict_pullup",
@@ -3204,17 +3121,13 @@
           }
         },
         {
-          "exercise_id": "muscleup_transition_assisted",
-          "name": "Assisted Muscle-up Transitions",
+          "exercise_id": "straight_bar_dip",
+          "name": "Strict Straight-bar Dips",
           "sets": 2,
           "target": {
-            "reps_per_set": 6,
-            "assistance": {
-              "mode": "variation",
-              "variation": "band_or_foot_assisted"
-            }
+            "reps_per_set": 4
           },
-          "technique_note": "Use secure low bar/assistance; no uncontrolled jumping."
+          "technique_note": "Unassisted controlled straight-bar dip strength for muscle-up transition; no band or foot assistance."
         },
         {
           "exercise_id": "strict_pullup",
@@ -3259,17 +3172,13 @@
           }
         },
         {
-          "exercise_id": "muscleup_transition_assisted",
-          "name": "Assisted Muscle-up Transitions",
+          "exercise_id": "straight_bar_dip",
+          "name": "Strict Straight-bar Dips",
           "sets": 2,
           "target": {
-            "reps_per_set": 6,
-            "assistance": {
-              "mode": "variation",
-              "variation": "band_or_foot_assisted"
-            }
+            "reps_per_set": 4
           },
-          "technique_note": "Use secure low bar/assistance; no uncontrolled jumping."
+          "technique_note": "Unassisted controlled straight-bar dip strength for muscle-up transition; no band or foot assistance."
         },
         {
           "exercise_id": "strict_pullup",
@@ -3298,16 +3207,13 @@
       "focus": "Muscle-up Development",
       "exercises": [
         {
-          "exercise_id": "assisted_muscleup",
-          "name": "Assisted Bar Muscle-ups",
-          "sets": 3,
+          "exercise_id": "high_pullup",
+          "name": "High Pull-ups",
+          "sets": 2,
           "target": {
-            "reps_per_set": 2,
-            "assistance": {
-              "mode": "variation",
-              "variation": "band_or_foot_assisted"
-            }
-          }
+            "reps_per_set": 2
+          },
+          "technique_note": "Unassisted high pull-up; pull explosively without kipping. Muscle-up practice elsewhere in this level remains separate."
         },
         {
           "exercise_id": "explosive_pullup",
@@ -3354,16 +3260,13 @@
       "focus": "Muscle-up Development",
       "exercises": [
         {
-          "exercise_id": "assisted_muscleup",
-          "name": "Assisted Bar Muscle-ups",
-          "sets": 3,
+          "exercise_id": "high_pullup",
+          "name": "High Pull-ups",
+          "sets": 2,
           "target": {
-            "reps_per_set": 3,
-            "assistance": {
-              "mode": "variation",
-              "variation": "band_or_foot_assisted"
-            }
-          }
+            "reps_per_set": 2
+          },
+          "technique_note": "Unassisted high pull-up; pull explosively without kipping. Muscle-up practice elsewhere in this level remains separate."
         },
         {
           "exercise_id": "explosive_pullup",
@@ -3410,16 +3313,13 @@
       "focus": "Muscle-up Development",
       "exercises": [
         {
-          "exercise_id": "assisted_muscleup",
-          "name": "Assisted Bar Muscle-ups",
-          "sets": 3,
+          "exercise_id": "high_pullup",
+          "name": "High Pull-ups",
+          "sets": 2,
           "target": {
-            "reps_per_set": 3,
-            "assistance": {
-              "mode": "variation",
-              "variation": "band_or_foot_assisted"
-            }
-          }
+            "reps_per_set": 2
+          },
+          "technique_note": "Unassisted high pull-up; pull explosively without kipping. Muscle-up practice elsewhere in this level remains separate."
         },
         {
           "exercise_id": "explosive_pullup",
@@ -3466,16 +3366,13 @@
       "focus": "Muscle-up Development",
       "exercises": [
         {
-          "exercise_id": "assisted_muscleup",
-          "name": "Assisted Bar Muscle-ups",
-          "sets": 3,
+          "exercise_id": "high_pullup",
+          "name": "High Pull-ups",
+          "sets": 2,
           "target": {
-            "reps_per_set": 3,
-            "assistance": {
-              "mode": "variation",
-              "variation": "band_or_foot_assisted"
-            }
-          }
+            "reps_per_set": 3
+          },
+          "technique_note": "Unassisted high pull-up; pull explosively without kipping. Muscle-up practice elsewhere in this level remains separate."
         },
         {
           "exercise_id": "explosive_pullup",
@@ -3522,16 +3419,13 @@
       "focus": "Muscle-up Development",
       "exercises": [
         {
-          "exercise_id": "assisted_muscleup",
-          "name": "Assisted Bar Muscle-ups",
-          "sets": 3,
+          "exercise_id": "high_pullup",
+          "name": "High Pull-ups",
+          "sets": 2,
           "target": {
-            "reps_per_set": 3,
-            "assistance": {
-              "mode": "variation",
-              "variation": "band_or_foot_assisted"
-            }
-          }
+            "reps_per_set": 3
+          },
+          "technique_note": "Unassisted high pull-up; pull explosively without kipping. Muscle-up practice elsewhere in this level remains separate."
         },
         {
           "exercise_id": "explosive_pullup",
@@ -3578,16 +3472,13 @@
       "focus": "Muscle-up Development",
       "exercises": [
         {
-          "exercise_id": "assisted_muscleup",
-          "name": "Assisted Bar Muscle-ups",
-          "sets": 3,
+          "exercise_id": "high_pullup",
+          "name": "High Pull-ups",
+          "sets": 2,
           "target": {
-            "reps_per_set": 4,
-            "assistance": {
-              "mode": "variation",
-              "variation": "band_or_foot_assisted"
-            }
-          }
+            "reps_per_set": 3
+          },
+          "technique_note": "Unassisted high pull-up; pull explosively without kipping. Muscle-up practice elsewhere in this level remains separate."
         },
         {
           "exercise_id": "explosive_pullup",
@@ -3634,16 +3525,13 @@
       "focus": "Muscle-up Development",
       "exercises": [
         {
-          "exercise_id": "assisted_muscleup",
-          "name": "Assisted Bar Muscle-ups",
-          "sets": 3,
+          "exercise_id": "high_pullup",
+          "name": "High Pull-ups",
+          "sets": 2,
           "target": {
-            "reps_per_set": 4,
-            "assistance": {
-              "mode": "variation",
-              "variation": "band_or_foot_assisted"
-            }
-          }
+            "reps_per_set": 3
+          },
+          "technique_note": "Unassisted high pull-up; pull explosively without kipping. Muscle-up practice elsewhere in this level remains separate."
         },
         {
           "exercise_id": "explosive_pullup",
@@ -3690,16 +3578,13 @@
       "focus": "Muscle-up Development",
       "exercises": [
         {
-          "exercise_id": "assisted_muscleup",
-          "name": "Assisted Bar Muscle-ups",
-          "sets": 3,
+          "exercise_id": "high_pullup",
+          "name": "High Pull-ups",
+          "sets": 2,
           "target": {
-            "reps_per_set": 4,
-            "assistance": {
-              "mode": "variation",
-              "variation": "band_or_foot_assisted"
-            }
-          }
+            "reps_per_set": 4
+          },
+          "technique_note": "Unassisted high pull-up; pull explosively without kipping. Muscle-up practice elsewhere in this level remains separate."
         },
         {
           "exercise_id": "explosive_pullup",
@@ -3746,16 +3631,13 @@
       "focus": "Muscle-up Development",
       "exercises": [
         {
-          "exercise_id": "assisted_muscleup",
-          "name": "Assisted Bar Muscle-ups",
-          "sets": 3,
+          "exercise_id": "high_pullup",
+          "name": "High Pull-ups",
+          "sets": 2,
           "target": {
-            "reps_per_set": 5,
-            "assistance": {
-              "mode": "variation",
-              "variation": "band_or_foot_assisted"
-            }
-          }
+            "reps_per_set": 4
+          },
+          "technique_note": "Unassisted high pull-up; pull explosively without kipping. Muscle-up practice elsewhere in this level remains separate."
         },
         {
           "exercise_id": "explosive_pullup",
@@ -3802,16 +3684,13 @@
       "focus": "Muscle-up Development",
       "exercises": [
         {
-          "exercise_id": "assisted_muscleup",
-          "name": "Assisted Bar Muscle-ups",
-          "sets": 3,
+          "exercise_id": "high_pullup",
+          "name": "High Pull-ups",
+          "sets": 2,
           "target": {
-            "reps_per_set": 6,
-            "assistance": {
-              "mode": "variation",
-              "variation": "band_or_foot_assisted"
-            }
-          }
+            "reps_per_set": 4
+          },
+          "technique_note": "Unassisted high pull-up; pull explosively without kipping. Muscle-up practice elsewhere in this level remains separate."
         },
         {
           "exercise_id": "explosive_pullup",
@@ -4407,6 +4286,8 @@
     "recovery": "Do not attempt a level every day by default. Friday home practice should be light before Saturday gym push. Failure does not mandate an immediate retry.",
     "equipment": "Home handstand/planche skills require secure wall, mat/parallettes and safe exits. Muscle-ups require secure bar; weighted movements require proper belt or vest.",
     "unlock": "All required sets of all exercises must pass in a single explicitly completed session.",
-    "non_repetition": "Every level has a unique complete session prescription; each corrected repeated level advances at least one real per-set repetition or hold requirement, usually two. Exercise continuity is intentional for progressive overload."
+    "non_repetition": "Every level has a unique complete session prescription; each corrected repeated level advances at least one real per-set repetition or hold requirement, usually two. Exercise continuity is intentional for progressive overload.",
+    "v3_2_user_baseline": "2–4 strict pull-ups maximal set; early levels begin with low-rep strict pull-ups, no assistance.",
+    "v3_2": "Removed assisted prescriptions. Preserve old workout targets and attempts."
   }
 }

@@ -3,6 +3,9 @@ import 'dart:convert';
 import 'package:drift/drift.dart';
 
 import '../../../core/database/app_database.dart';
+import '../../challenges/data/challenge_repository.dart';
+import '../../workout/data/workout_repository.dart';
+import '../../workout/data/exercise_swap_catalog.dart';
 import '../../../core/database/connection/connection.dart';
 
 class BackupValidationException implements Exception {
@@ -221,7 +224,12 @@ class BackupService {
   Future<void> restore(Uint8List bytes) async {
     final document = _decodeDocument(bytes);
     await validate(bytes);
-    await _replaceDatabase(db, document.tables);
+    await db.transaction(() async {
+      await _replaceDatabase(db, document.tables);
+      await ChallengeRepository(db).refresh();
+      WorkoutRepository.invalidatePrevious(db);
+      ExerciseSwapPreferencesService.instance.invalidateCache();
+    });
   }
 
   _BackupDocument _decodeDocument(Uint8List bytes) {

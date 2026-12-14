@@ -1,7 +1,11 @@
 import 'package:drift/drift.dart';
 
 import '../../../core/database/app_database.dart';
+import '../../../core/exercises/exercise_identity.dart';
+import '../../../core/exercises/performance_validity.dart';
+import 'exercise_swap_catalog.dart';
 import 'workout_exercise_rules.dart';
+import '../../challenges/data/challenge_repository.dart';
 
 enum SetField { reps, weightKg, assistanceKg, holdSeconds }
 
@@ -11,11 +15,13 @@ class PreviousPerformance {
     required this.equipment,
     required this.completedAt,
     required this.sets,
+    this.perHand = false,
   });
   final String name;
   final String equipment;
   final DateTime completedAt;
   final List<SessionSet> sets;
+  final bool perHand;
 }
 
 class WorkoutSnapshot {
@@ -28,7 +34,7 @@ class WorkoutSnapshot {
   final WorkoutSession session;
   final List<SessionExercise> exercises;
   final List<SessionSet> sets;
-  final Map<int, PreviousPerformance> previous;
+  final Map<Object, PreviousPerformance> previous;
   bool get isActive => session.completedAt == null;
   int get completedCount => sets.where((s) => s.isCompleted).length;
   bool get isMastery => isMasterySession(session, exercises);
@@ -46,7 +52,11 @@ bool isMasterySession(
     return true;
   }
   return exercises.any(
-    (e) => e.masteryExerciseId != null && e.masteryExerciseId!.trim().isNotEmpty,
+    (e) =>
+        e.historyKey == null &&
+        e.exerciseId == null &&
+        e.masteryExerciseId != null &&
+        e.masteryExerciseId!.trim().isNotEmpty,
   );
 }
 
@@ -55,9 +65,8 @@ int? masteryLevelNumberForSession(WorkoutSession session) {
   if (nameMatch != null) {
     return int.tryParse(nameMatch.group(1)!);
   }
-  final notesMatch = RegExp(r'Level ID:\s*\S+?_L?0*(\d+)\b').firstMatch(
-    session.notes,
-  );
+  final notesMatch = RegExp(r'Level ID:\s*\S+?_L?0*(\d+)\b')
+      .firstMatch(session.notes);
   if (notesMatch != null) {
     return int.tryParse(notesMatch.group(1)!);
   }
@@ -192,18 +201,23 @@ class WorkoutRepository {
         else
           s,
     ];
-    final previous = <int, PreviousPerformance>{};
-    for (final key
-        in exercises
-            .map((e) => e.historyKey ?? e.exerciseId)
-            .whereType<int>()
-            .toSet()) {
-      final performance = await previousFor(
-        key,
-        before: session.startedAt,
-        excluding: id,
-      );
-      if (performance != null) previous[key] = performance;
+    final previous = <Object, PreviousPerformance>{};
+    for (final exercise in exercises) {
+      final key = ExerciseIdentity.historyKey(exercise);
+      if (!previous.containsKey(key)) {
+        final performance = await previousFor(
+          exercise,
+          before: session.startedAt,
+          excluding: id,
+        );
+        if (performance != null) previous[key] = performance;
+      }
+      // Compatibility for callers still reading numeric library keys.
+      final numeric = exercise.historyKey ?? exercise.exerciseId;
+      if (numeric != null &&
+          previous[key] != null &&
+          ExerciseSwapInfo.tryParse(exercise.notes) == null)
+        previous[numeric] = previous[key]!;
     }
     return WorkoutSnapshot(
       session: session,
@@ -213,12 +227,80 @@ class WorkoutRepository {
     );
   });
 
-  // Only explicitly completed sets in finished sessions qualify as performance.
+  static final _previousCaches =
+      Expando<Map<String, Future<PreviousPerformance?>>>();
+
+  static void invalidatePrevious(AppDatabase db) =>
+      _previousCaches[db]?.clear();
+
+  // Compatibility accepts a legacy library ID, while new callers pass the
+  // actual session snapshot (including replacement identity and load units).
   Future<PreviousPerformance?> previousFor(
-    int historyKey, {
+    Object identity, {
     required DateTime before,
     int? excluding,
   }) async {
+    SessionExercise exercise;
+    if (identity is SessionExercise) {
+      exercise = identity;
+    } else if (identity is int) {
+      final library = await (db.select(
+        db.exercises,
+      )..where((e) => e.id.equals(identity))).getSingleOrNull();
+      if (library == null) return null;
+      exercise = SessionExercise(
+        id: -identity,
+        sessionId: 0,
+        exerciseId: identity,
+        historyKey: identity,
+        name: library.name,
+        equipment: library.equipment,
+        category: library.category,
+        notes: '',
+        position: 0,
+      );
+    } else {
+      throw ArgumentError('Pass an exercise snapshot or library ID.');
+    }
+    final cache = _previousCaches[db] ??= {};
+    final cacheKey =
+        '${ExerciseIdentity.historyKey(exercise)}|${before.microsecondsSinceEpoch}|$excluding';
+    if (cache.length > 128) cache.clear();
+    final cached = cache[cacheKey];
+    if (cached != null) return cached;
+    final future = _findPrevious(
+      exercise,
+      before: before,
+      excluding: excluding,
+    );
+    cache[cacheKey] = future;
+    try {
+      return await future;
+    } catch (_) {
+      cache.remove(cacheKey);
+      rethrow;
+    }
+  }
+
+  Future<PreviousPerformance?> _findPrevious(
+    SessionExercise exercise, {
+    required DateTime before,
+    int? excluding,
+  }) async {
+    final canonical = ExerciseIdentity.canonicalId(exercise);
+    final names = {
+      ...ExerciseIdentity.namesFor(canonical).map((n) => n.toLowerCase()),
+      exercise.name.toLowerCase(),
+    };
+    final numeric = exercise.historyKey ?? exercise.exerciseId;
+    var candidates =
+        db.sessionExercises.masteryExerciseId.equals(canonical) |
+        db.sessionExercises.name.lower().isIn(names);
+    if (numeric != null)
+      candidates =
+          candidates |
+          db.sessionExercises.historyKey.equals(numeric) |
+          db.sessionExercises.exerciseId.equals(numeric);
     final query =
         db.select(db.sessionSets).join([
           innerJoin(
@@ -230,34 +312,49 @@ class WorkoutRepository {
             db.workoutSessions.id.equalsExp(db.sessionExercises.sessionId),
           ),
         ])..where(
-          db.sessionSets.isCompleted.equals(true) &
+          candidates &
+              db.sessionSets.isCompleted.equals(true) &
               db.workoutSessions.completedAt.isNotNull() &
-              db.workoutSessions.completedAt.isSmallerOrEqualValue(before) &
-              (db.sessionExercises.historyKey.equals(historyKey) |
-                  (db.sessionExercises.historyKey.isNull() &
-                      db.sessionExercises.exerciseId.equals(historyKey))),
+              db.workoutSessions.completedAt.isSmallerOrEqualValue(before),
         );
-    if (excluding != null) {
+    if (excluding != null)
       query.where(db.workoutSessions.id.equals(excluding).not());
-    }
+    query.where(
+      const CustomExpression<bool>(
+        'NOT EXISTS (SELECT 1 FROM level_attempts a '
+        'WHERE a.session_id = workout_sessions.id AND a.is_abandoned = 1)',
+      ),
+    );
     query.orderBy([
       OrderingTerm.desc(db.workoutSessions.completedAt),
       OrderingTerm.desc(db.workoutSessions.id),
       OrderingTerm.asc(db.sessionExercises.position),
       OrderingTerm.asc(db.sessionSets.position),
+      OrderingTerm.asc(db.sessionSets.id),
     ]);
-    final rows = await query.get();
-    if (rows.isEmpty) return null;
-    final last = rows.first.readTable(db.workoutSessions);
+    final key = ExerciseIdentity.historyKey(exercise);
+    WorkoutSession? latest;
+    SessionExercise? performed;
+    final sets = <SessionSet>[];
+    for (final row in await query.get()) {
+      final ex = row.readTable(db.sessionExercises);
+      final set = row.readTable(db.sessionSets);
+      final session = row.readTable(db.workoutSessions);
+      if (ExerciseIdentity.historyKey(ex) != key ||
+          !isValidRecordedSet(ex, set))
+        continue;
+      if (latest != null && latest.id != session.id) break;
+      latest ??= session;
+      performed ??= ex;
+      sets.add(set);
+    }
+    if (latest == null) return null;
     return PreviousPerformance(
-      name: last.name,
-      equipment: rows.first.readTable(db.sessionExercises).equipment,
-      completedAt: last.completedAt!,
-      sets: [
-        for (final row in rows)
-          if (row.readTable(db.workoutSessions).id == last.id)
-            row.readTable(db.sessionSets),
-      ],
+      name: latest.name,
+      equipment: performed!.equipment,
+      perHand: ExerciseIdentity.perHand(performed),
+      completedAt: latest.completedAt!,
+      sets: sets,
     );
   }
 
@@ -349,6 +446,8 @@ class WorkoutRepository {
         activeSlot: const Value(null),
       ),
     );
+    await ChallengeRepository(db).refresh(sessionId: sessionId);
+    invalidatePrevious(db);
   });
 
   Future<void> discard(int sessionId) => db.transaction(() async {
@@ -414,6 +513,184 @@ class WorkoutRepository {
       return id;
     },
   );
+
+  static bool _hasRecordedPerformance(List<SessionSet> sets) => sets.any(
+    (s) =>
+        s.isCompleted ||
+        s.reps != null ||
+        s.weightKg != null ||
+        s.assistanceKg != null ||
+        s.holdSeconds != null,
+  );
+
+  Future<void> swapExercise({
+    required int sessionId,
+    required int sessionExerciseId,
+    required ExerciseSwapAlternative alternative,
+    bool rememberPreference = false,
+  }) => db.transaction(() async {
+    await _requireActive(sessionId);
+    final exercise = await _requireExercise(sessionId, sessionExerciseId);
+    final sets =
+        await (db.select(db.sessionSets)
+              ..where((s) => s.sessionExerciseId.equals(sessionExerciseId))
+              ..orderBy([(s) => OrderingTerm.asc(s.position)]))
+            .get();
+
+    if (_hasRecordedPerformance(sets)) {
+      throw StateError(
+        'Cannot swap ${exercise.name} after sets have been logged. Clear logged sets first to protect your training history.',
+      );
+    }
+
+    // 1. Capture or preserve original targets & metadata
+    final existingSwap = ExerciseSwapInfo.tryParse(exercise.notes);
+    final ExerciseSwapInfo swapInfo;
+    if (existingSwap != null) {
+      swapInfo = existingSwap.copyWith(
+        currentAlternativeId: alternative.id,
+        currentAlternativeName: alternative.name,
+        isApproved: alternative.isApproved,
+      );
+    } else {
+      final origId =
+          exercise.masteryExerciseId != null &&
+              exercise.masteryExerciseId!.trim().isNotEmpty
+          ? exercise.masteryExerciseId!.trim()
+          : ExerciseIdentity.canonicalId(exercise);
+      swapInfo = ExerciseSwapInfo(
+        originalActualMasteryId: exercise.masteryExerciseId,
+        hasIdentitySnapshot: true,
+        originalMasteryId: origId,
+        originalName: exercise.name,
+        originalEquipment: exercise.equipment,
+        originalCategory: exercise.category,
+        originalNotes: exercise.notes,
+        currentAlternativeId: alternative.id,
+        currentAlternativeName: alternative.name,
+        isApproved: alternative.isApproved,
+        originalSetTargets: [
+          for (final s in sets)
+            OriginalSetTarget(
+              position: s.position,
+              targetReps: s.targetReps,
+              targetRepsMax: s.targetRepsMax,
+              targetWeightKg: s.targetWeightKg,
+              targetAssistanceKg: s.targetAssistanceKg,
+              targetHoldSeconds: s.targetHoldSeconds,
+            ),
+        ],
+      );
+    }
+
+    // 2. Update SessionExercise
+    final newNotes = ExerciseSwapInfo.embedInNotes(
+      swapInfo.originalNotes,
+      swapInfo,
+    );
+    await (db.update(
+      db.sessionExercises,
+    )..where((e) => e.id.equals(sessionExerciseId))).write(
+      SessionExercisesCompanion(
+        name: Value(alternative.name),
+        masteryExerciseId: Value(alternative.id),
+        equipment: Value(alternative.equipment),
+        category: Value(alternative.category),
+        notes: Value(newNotes),
+      ),
+    );
+
+    // 3. Update SessionSets targets (never transfer arbitrary weights from previous exercise)
+    final isBw =
+        alternative.equipment.toLowerCase().contains('bodyweight') ||
+        alternative.equipment.toLowerCase().contains('pull-up bar');
+    for (final s in sets) {
+      final newWeight = alternative.targetWeightKg ?? (isBw ? null : 0.0);
+      final newReps = alternative.targetReps ?? s.targetReps;
+      final newHold = alternative.targetHoldSeconds;
+
+      await (db.update(
+        db.sessionSets,
+      )..where((set) => set.id.equals(s.id))).write(
+        SessionSetsCompanion(
+          targetReps: Value(newReps),
+          targetRepsMax: const Value(null),
+          targetAssistanceKg: const Value(null),
+          targetWeightKg: Value(newWeight),
+          targetHoldSeconds: Value(newHold),
+        ),
+      );
+    }
+
+    if (rememberPreference) {
+      await ExerciseSwapPreferencesService.instance.setPreferredAlternative(
+        db,
+        swapInfo.originalMasteryId,
+        alternative.id,
+      );
+    }
+  });
+
+  Future<void> undoSwapExercise({
+    required int sessionId,
+    required int sessionExerciseId,
+  }) => db.transaction(() async {
+    await _requireActive(sessionId);
+    final exercise = await _requireExercise(sessionId, sessionExerciseId);
+    final swapInfo = ExerciseSwapInfo.tryParse(exercise.notes);
+    if (swapInfo == null) return;
+
+    final sets = await (db.select(
+      db.sessionSets,
+    )..where((s) => s.sessionExerciseId.equals(sessionExerciseId))).get();
+
+    if (_hasRecordedPerformance(sets)) {
+      throw StateError(
+        'Cannot undo swap after sets have been logged for ${exercise.name}. Clear logged sets first.',
+      );
+    }
+
+    // Restore SessionExercise
+    await (db.update(
+      db.sessionExercises,
+    )..where((e) => e.id.equals(sessionExerciseId))).write(
+      SessionExercisesCompanion(
+        name: Value(swapInfo.originalName),
+        masteryExerciseId: Value(
+          swapInfo.hasIdentitySnapshot
+              ? swapInfo.originalActualMasteryId
+              : (exercise.historyKey != null
+                    ? null
+                    : swapInfo.originalMasteryId),
+        ),
+        equipment: Value(swapInfo.originalEquipment),
+        category: Value(swapInfo.originalCategory),
+        notes: Value(swapInfo.originalNotes),
+      ),
+    );
+
+    // Restore SessionSets targets
+    final targetMap = {
+      for (final t in swapInfo.originalSetTargets) t.position: t,
+    };
+
+    for (final s in sets) {
+      final orig = targetMap[s.position];
+      if (orig != null) {
+        await (db.update(
+          db.sessionSets,
+        )..where((set) => set.id.equals(s.id))).write(
+          SessionSetsCompanion(
+            targetReps: Value(orig.targetReps),
+            targetRepsMax: Value(orig.targetRepsMax),
+            targetWeightKg: Value(orig.targetWeightKg),
+            targetAssistanceKg: Value(orig.targetAssistanceKg),
+            targetHoldSeconds: Value(orig.targetHoldSeconds),
+          ),
+        );
+      }
+    }
+  });
 
   Future<void> removeExercise(int sessionId, int entryId) =>
       db.transaction(() async {

@@ -42,6 +42,8 @@ class SetTargetRequirement {
     this.baselineLoadPercent,
     this.assistanceReductionKg,
     this.assistanceVariation,
+    this.isUnconfigured = false,
+    this.loadStatus,
   });
 
   final int? targetReps;
@@ -53,6 +55,8 @@ class SetTargetRequirement {
   final double? baselineLoadPercent;
   final double? assistanceReductionKg;
   final String? assistanceVariation;
+  final bool isUnconfigured;
+  final String? loadStatus;
 
   Map<String, dynamic> toJson() => {
     if (targetReps != null) 'targetReps': targetReps,
@@ -67,6 +71,8 @@ class SetTargetRequirement {
       'assistanceReductionKg': assistanceReductionKg,
     if (assistanceVariation != null)
       'assistanceVariation': assistanceVariation,
+    if (isUnconfigured) 'isUnconfigured': true,
+    if (loadStatus != null) 'loadStatus': loadStatus,
   };
 
   factory SetTargetRequirement.fromJson(Map<String, dynamic> json) {
@@ -89,6 +95,10 @@ class SetTargetRequirement {
     final assistanceReductionKg =
         (json['assistanceReductionKg'] as num?)?.toDouble();
     final assistanceVariation = json['assistanceVariation'] as String?;
+    final isUnconfigured = (json['isUnconfigured'] as bool?) ??
+        (json['is_unconfigured'] as bool?) ??
+        false;
+    final loadStatus = json['loadStatus'] as String?;
 
     return SetTargetRequirement(
       targetReps: targetReps,
@@ -97,13 +107,15 @@ class SetTargetRequirement {
       targetAssistanceKg: targetAssistanceKg,
       requiresWeight:
           (json['requiresWeight'] as bool?) ??
-          (targetWeightKg != null || baselineLoadPercent != null),
+          (targetWeightKg != null || baselineLoadPercent != null || isUnconfigured),
       requiresAssistance:
           (json['requiresAssistance'] as bool?) ??
           (targetAssistanceKg != null || assistanceReductionKg != null),
       baselineLoadPercent: baselineLoadPercent,
       assistanceReductionKg: assistanceReductionKg,
       assistanceVariation: assistanceVariation,
+      isUnconfigured: isUnconfigured,
+      loadStatus: loadStatus,
     );
   }
 }
@@ -128,6 +140,8 @@ class ExerciseTargetDefinition {
     this.assistanceReductionKg,
     this.assistanceVariation,
     this.setTargets,
+    this.isUnconfigured = false,
+    this.loadStatus,
   });
 
   final String id;
@@ -148,10 +162,13 @@ class ExerciseTargetDefinition {
   final double? assistanceReductionKg;
   final String? assistanceVariation;
   final List<SetTargetRequirement>? setTargets;
+  final bool isUnconfigured;
+  final String? loadStatus;
 
   bool get requiresWeight =>
       targetWeightKg != null ||
       baselineLoadPercent != null ||
+      isUnconfigured ||
       (loadDescription?.isNotEmpty ?? false);
   bool get requiresAssistance =>
       targetAssistanceKg != null || assistanceReductionKg != null;
@@ -175,6 +192,8 @@ class ExerciseTargetDefinition {
       baselineLoadPercent: baselineLoadPercent,
       assistanceReductionKg: assistanceReductionKg,
       assistanceVariation: assistanceVariation,
+      isUnconfigured: isUnconfigured,
+      loadStatus: loadStatus,
     );
     return List<SetTargetRequirement>.filled(count, uniform);
   }
@@ -194,6 +213,8 @@ class ExerciseTargetDefinition {
     if (loadDescription != null) 'loadDescription': loadDescription,
     if (assistanceDescription != null)
       'assistanceDescription': assistanceDescription,
+    if (isUnconfigured) 'isUnconfigured': true,
+    if (loadStatus != null) 'loadStatus': loadStatus,
   };
 
   factory ExerciseTargetDefinition.fromJson(Map<String, dynamic> json) {
@@ -232,6 +253,8 @@ class ExerciseTargetDefinition {
     String? loadDescription;
     double? baselineLoadPercent;
     bool loadPerHand = false;
+    bool isUnconfigured = false;
+    String? loadStatus;
     final rawLoad =
         targetMap['load'] ??
         json['targetWeightKg'] ??
@@ -241,11 +264,25 @@ class ExerciseTargetDefinition {
       targetWeightKg = rawLoad.toDouble();
     } else if (rawLoad is Map<String, dynamic>) {
       final mode = rawLoad['mode']?.toString();
+      loadStatus = rawLoad['status']?.toString();
       if (mode == 'absolute_added_kg') {
         targetWeightKg = (rawLoad['kg'] as num?)?.toDouble();
         if (targetWeightKg != null && targetWeightKg > 0) {
           loadDescription = '+$targetWeightKg kg';
         }
+      } else if (mode == 'absolute_kg') {
+        targetWeightKg = (rawLoad['kg'] as num?)?.toDouble();
+        loadPerHand = rawLoad['dumbbell_per_hand'] == true;
+        if (targetWeightKg != null && targetWeightKg > 0) {
+          final kgStr = (targetWeightKg.truncateToDouble() == targetWeightKg)
+              ? targetWeightKg.toInt().toString()
+              : targetWeightKg.toString();
+          final perHand = loadPerHand ? ' per hand' : '';
+          loadDescription = '$kgStr kg$perHand';
+        }
+      } else if (mode == 'unconfigured' || mode == 'calibration_required') {
+        isUnconfigured = true;
+        loadDescription = 'Calibrate on equipment';
       } else if (mode == 'baseline_percentage') {
         baselineLoadPercent = (rawLoad['percent'] as num?)?.toDouble() ?? 100.0;
         loadPerHand = rawLoad['dumbbell_per_hand'] == true;
@@ -356,7 +393,9 @@ class ExerciseTargetDefinition {
       if (value.contains('dumbbell') ||
           value.contains('goblet') ||
           value.contains('biceps') ||
-          value.contains('lateral raise')) {
+          value.contains('lateral raise') ||
+          value.contains('rear delt') ||
+          value.contains('fly')) {
         return 'Dumbbells';
       }
       if (value.contains('cable') ||

@@ -1,29 +1,40 @@
-# FORGE 400 Levels — V3 (no duplicate sessions)
+# FORGE V4.0.0 — Fixed Personalized KG Progression
 
-- 5 tracks × 80 levels = 400 levels.
-- Full 4–7 exercise sessions; same-attempt completion and the existing sequential unlock rules retained.
-- 51 identical adjacent level prescriptions from V2 were corrected.
-- Every level now has a unique exercise + sets + target prescription within its track.
-- Changes mostly increase repetitions on one or two exercises, or hold durations; existing exercise IDs, exercise order, sets, assists, and load percentages are preserved.
-- Exercise reuse across levels is intentional: it supports measuring real progress and Smart Skipping. A different challenge is not necessarily a different exercise.
+- All 5 tracks retain 80 levels each (400 levels in total).
+- Replaced percentage-based gym progression with **fixed, personalized target weights in kilograms** directly in the mastery JSON definitions.
+- Gym Push starting references:
+  - `dumbbell_bench_press`: 12.5 kg per hand (Dumbbells)
+  - `incline_dumbbell_press`: 12.5 kg per hand (Dumbbells)
+  - `shoulder_press`: 10 kg per hand (Dumbbells)
+  - `lateral_raise`: 10 kg per hand (Dumbbells)
+  - `triceps_pushdown`: 15 kg total (cable stack — provisional)
+  - `overhead_triceps_extension`: 12.5 kg cable stack
+  - `barbell_bench_press`: 25 kg total including bar
+  - `overhead_press`: 20 kg total including bar
+  - `incline_barbell_press`: 25 kg total including bar
+- Gym Pull starting references:
+  - `lat_pulldown`: 40 kg machine stack
+  - `seated_cable_row`: 40 kg machine stack
+  - `one_arm_dumbbell_row`: 20 kg per hand (Dumbbells)
+  - `face_pull`: 10 kg cable stack (provisional)
+  - `biceps_curl`: 7.5 kg per hand (Dumbbells)
+  - `hammer_curl`: 7.5 kg per hand (Dumbbells)
+  - `chest_supported_row`: 7.5 kg per hand (Dumbbells)
+  - `dumbbell_rear_delt_fly`: 2.5 kg per hand (Dumbbells — provisional, replaces unsupported reverse_pec_deck)
+  - `barbell_row`: 30 kg total including bar
+- Gym Legs starting references:
+  - `leg_press`: 40 kg machine (provisional)
+  - `goblet_squat`: 10 kg single dumbbell (provisional)
+  - `romanian_deadlift`: 20 kg total including bar (provisional)
+  - `leg_curl`: 10 kg machine (provisional)
+  - `calf_raise`: Bodyweight (Standing / Single-leg, no external machine weight)
+  - `hack_squat`: Unverified machine resistance (unconfigured — calibration required, no invented weight)
+  - `barbell_back_squat`: 20 kg total including bar (provisional)
+  - `seated_leg_curl`: 10 kg machine (provisional)
+  - `hip_thrust`: 20 kg total including bar (provisional)
+  - `bulgarian_split_squat`: 5 kg per hand (provisional)
+  - `single_leg_rdl`: 5 kg per hand (provisional)
+  - `walking_lunge`: 5 kg per hand (provisional)
+- All progression increments follow realistic equipment increments (2.5 kg steps for dumbbells, 2.5 kg total for barbells, 2.5 kg for machine stacks).
+- Mandatory baseline configuration gates are removed for fixed-KG exercises. Levels display their actual target weights immediately.
 
-## Important: actual gym kg
-Gym exercise load fields remain `baseline_percentage`, because no personal per-exercise starting weights were supplied. A 100% prescription is the athlete's verified working baseline, **not 0 kg**. App must ask for the baseline of each weighted exercise and calculate `target_kg = baseline_kg * percent / 100`, rounding to realistic available gym increments. Show actual kg in the UI, including whether a dumbbell amount is per hand. Reevaluate after rounding; distinct percentage targets can resolve to the same available weight, but session target differences are preserved.
-
-## Compatibility and imports
-- `schema_version` is still 1; `program_version` is 3.0.0.
-- Treat this as a new program version; do not silently replace completed workout snapshots or reset progress.
-- Smart Skipping is an app-side behavior; these JSON files alone do not implement it.
-- These JSONs do not prescribe individual safe weights or assure advanced skill achievement.
-
-## Validation
-All files were JSON parsed; checked 80 sequential levels per track, 4–7 exercises each, unique target signatures within each track, and unchanged exercise IDs/sets/load structures versus V2.
-
-
-## V3.1 arm-volume update
-- `gym_push.json`: Triceps Pushdown 3 sets plus Overhead Cable Triceps Extension 2 sets per level (5 direct triceps isolation sets).
-- `gym_pull.json`: existing Biceps/Hammer Curl 3 sets plus the complementary curl variation 2 sets per level (5 direct biceps isolation sets).
-- 7 prescribed exercises per Gym Push/Pull level; other 3 tracks unchanged from V3.
-- Each exercise uses its own user-verified baseline. New exercise: `overhead_triceps_extension` (add to Flutter exercise library if missing).
-- Gym Push/Gym Pull program version 3.1.0; do not silently override active/historical sessions or prior level requirements.
-- This is a proposed volume increase; adjust if recovery or joints do not tolerate it.
